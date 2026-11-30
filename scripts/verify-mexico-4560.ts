@@ -117,7 +117,15 @@ try {
   assert.ok(premium.items.length>=feed.items.length);assert.ok(premium.currentItems!.length>=30&&premium.currentItems!.length<=100);
   assert.deepEqual(await fingerprint(),before,"Feed reads cannot change articles, base scores, source/scan/usage rows or account documents");
   for(const [query,id,score,status] of [["Coconut Training",routine.id,routine.score,"selected"],["18,816 Jobs",jobs.id,22,"held"]] as const) {
-    const result=await searchWorkspace(ids.a,"NO","free",parseWorkspaceSearch({query})!,app),item=result.items.find(item=>item.id===`workspace:${id}`);
+    let result=await searchWorkspace(ids.a,"NO","free",parseWorkspaceSearch({query})!,app);
+    let item=result.items.find(item=>item.id===`workspace:${id}`);
+    const cursors=new Set<string>();
+    // Repeated runs share public publishers. Synthetic guard stories may fill the first page.
+    while(!item&&result.nextCursor&&cursors.size<20){
+      assert.ok(!cursors.has(result.nextCursor),"Search pagination must advance");cursors.add(result.nextCursor);
+      result=await searchWorkspace(ids.a,"NO","free",parseWorkspaceSearch({query,cursor:result.nextCursor})!,app);
+      item=result.items.find(item=>item.id===`workspace:${id}`);
+    }
     assert.ok(item,"Filtered and recovered news remain searchable");assert.equal(item.workspace_relevance,score);assert.equal(item.workspace_selection,status);
   }
   assert.deepEqual(await fingerprint(),before,"Search retains original assessments and saved documents");
