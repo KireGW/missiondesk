@@ -1,0 +1,156 @@
+{
+  "asOf": "2026-11-30T15:51:12.248Z",
+  "current": [
+    {
+      "id": "workspace:05060b5924ea38ff4b37f312218ca289b03f81bc4eb643f580f697fae6107af2",
+      "score": 64,
+      "category": "security"
+    },
+    {
+      "id": "workspace:4fd028873d9e16946d094f26260d291f71ac675a0b1ff4d4a606d50735e411d6",
+      "score": 60,
+      "category": "energy"
+    },
+    {
+      "id": "workspace:52910fc13262e778fd7196e2fa154fbad497e2d62403afb7fc790a61bd69ea0f",
+      "score": 62,
+      "category": "migration"
+    },
+    {
+      "id": "workspace:b3c9e464c21e4b4c92074e899c93869fe64c868c3c6159e46df30f4de5e88b32",
+      "score": 58,
+      "category": "foreign_policy"
+    },
+    {
+      "id": "workspace:a4e6d8fe5a9dcb1a27e6648b488aff978863b2aa3a003bb32f7a72965a63dd4e",
+      "score": 56,
+      "category": "economy"
+    },
+    {
+      "id": "workspace:a4020b3ca631d902eda9d0ab764025e459449105f99393d1f26afc0d03aac297",
+      "score": 68,
+      "category": "security"
+    },
+    {
+      "id": "workspace:55efc33fd936a46d466a650df5d4866a380de644181318386e8244cd6f7e1633",
+      "score": 60,
+      "category": "security"
+    },
+    {
+      "id": "workspace:06f541d648f6b545d80d629757b61caadc43ddd1f2922e862b0ebb23ff14fce0",
+      "score": 66,
+      "category": "security"
+    },
+    {
+      "id": "workspace:726d0a3310b58e7ff8702edd94a967bc95c8e247aaf63d791adfd18814cf6e50",
+      "score": 58,
+      "category": "domestic_politics"
+    },
+    {
+      "id": "workspace:5f58727c235618506878bc1567d28c5db2bba210e7f192b82e86fd9cee7bf082",
+      "score": 58,
+      "category": "security"
+    },
+    {
+      "id": "workspace:a40437edeaf1181bddf9dc5a294e1dec50cd85f15947f4375072396112bc4ff0",
+      "score": 52,
+      "category": "security"
+    },
+    {
+      "id": "workspace:3a97ca4ec36c9ac958b67072d441eef9b743d179aed40a720dc78530a3f52282",
+      "score": 54,
+      "category": "foreign_policy"
+    },
+    {
+      "id": "workspace:e056da99ff3eb2c6568d395d23dfceec861d5c24b6456a9cd47f98c4c10d85af",
+      "score": 66,
+      "category": "security"
+    },
+    {
+      "id": "workspace:4c4f54d14507db6e9020a164dc00329f2bc3f5544b132e432746ee5a0fa53e98",
+      "score": 54,
+      "category": "domestic_politics"
+    },
+    {
+      "id": "workspace:e3fd0b480e08bdeec4d9b6fa5507c8142943addfd658f15c85d0f23afc4e94ce",
+      "score": 54,
+      "category": "energy"
+    },
+    {
+      "id": "workspace:d7bf3c8deacf9c0c8de051f5697e58de296480f85de27f9edcab72fb58447633",
+      "score": 52,
+      "category": "trade"
+    },
+    {
+      "id": "workspace:7b35ded78d1d9e397cabdc5c5163180f2ce2c5f869984be9056e631efb6db20b",
+      "score": 60,
+      "category": "migration"
+    },
+    {
+      "id": "workspace:7b53563fd384779ea7f1683676bdecd110f1b444497c81ae2e1319479f4312ae",
+      "score": 56,
+      "category": "society"
+    },
+    {
+      "id": "workspace:688000ae17ed721853095423dc33d477904d8ec49dc11363a3a7c30d6a3b61ef",
+      "score": 58,
+      "category": "society"
+    },
+    {
+      "id": "workspace:b6db098338dd7656d7f18023e34c54849498ee3bb6e5c3cf4ba9f32d6aae5813",
+      "score": 56,
+      "category": "economy"
+    },
+    {
+      "id": "workspace:dd493fcbb02cbccca45747d63a64f40049afcbd6eb468e8746c3d9ced244a101",
+      "score": 56,
+      "category": "economy"
+    },
+    {
+      "id": "workspace:af34ff99463aa55e0e33d6fef728a0a6ff6aeb13e6f862d52cd688292bcfc302",
+      "score": 56,
+      "category": "investment_climate"
+    },
+    {
+      "id": "workspace:417a5a86c1674271496da167dfe0d06ee9444ee5ccf7ed35b448c90ba34186ba",
+      "score": 54,
+      "category": "foreign_policy"
+    },
+    {
+      "id": "workspace:39c62fef8b2926d553477c3d65481205bb3eda365fba018ba3ea2a922c08a15b",
+      "score": 56,
+      "category": "energy"
+    },
+    {
+      "id": "workspace:1e0ea26dab5987eb0dd3c529eb4ed674603bccaac7fd26f8c1ee7a3bf784bef1",
+      "score": 52,
+      "category": "security"
+    },
+    {
+      "id": "workspace:093cc16241ccfa83b64d2d37c97aef40403f4de219986018f4594e2bae00d3b0",
+      "score": 48,
+      "category": "domestic_politics"
+    },
+    {
+      "id": "workspace:0ec2eb5c4ba1e218380edca98a3c609b06b55120d12542240ca84aca72aa075d",
+      "score": 48,
+      "category": "domestic_politics"
+    },
+    {
+      "id": "workspace:5f78ad580bc9cf35868d2df25fc2264673f1559c15a303c1ba5697ffb68cbe64",
+      "score": 48,
+      "category": "economy"
+    },
+    {
+      "id": "workspace:693a8374fe4aad9dfbf6c415e13336e36f09a5c896749bb7eae3b69d5b4ceecd",
+      "score": 46,
+      "category": "society"
+    },
+    {
+      "id": "workspace:a6f4b2e400430f58924992c5863d64233ef3305a8c032170f653465b3701a00e",
+      "score": 54,
+      "category": "security"
+    }
+  ],
+  "scope": "Reviewed 45/60 after applying Current-only opinion/byline filter, with historical response preserved."
+}

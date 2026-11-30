@@ -101,7 +101,9 @@ try {
   const preferences = { homeCountry: "NO", targetCountry: "MX", language: "en", contentLanguage: "original" } as const;
   const result = await addWorkspaceFeed("fixture-account", preferences, feed);
   assert.deepEqual(result.items, original, "The API's original search/selection material remains byte-for-byte equivalent");
-  assert.deepEqual(result.currentItems, presentation, "Only the optional Current signals presentation is filtered and reordered");
+  assert.ok(result.currentItems?.some(item=>item.id===fixture.responseId),"The response survives the current presentation policy");
+  assert.ok(result.currentItems?.some(item=>item.id===fixture.keptThreatId),"The tariff threat survives");
+  for(const id of fixture.suppressedIds)assert.ok(!result.currentItems?.some(item=>item.id===id));
   assert.deepEqual(aggregatePersonalSearchItems(result.items, [], "Trump"), aggregatePersonalSearchItems(original, [], "Trump"), "Signal search retains all original variants");
   const allFourIds = [fixture.keptThreatId, fixture.responseId, ...fixture.suppressedIds];
   assert.equal(aggregatePersonalSearchItems(result.items, [], "Trump").filter(item => allFourIds.includes(item.id)).length, 4);

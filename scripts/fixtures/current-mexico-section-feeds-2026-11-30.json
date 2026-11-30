@@ -1,0 +1,2210 @@
+{
+  "at": "2026-11-30T15:51:41.923Z",
+  "databaseWrites": 0,
+  "activeRefreshes": 0,
+  "sourceConfigChanges": 0,
+  "modelCalls": 0,
+  "auditOnly": true,
+  "logicalFeeds": 6,
+  "httpRequests": 6,
+  "results": [
+    {
+      "id": "el-financiero",
+      "auditId": "el-financiero-nacional",
+      "section": "nacional",
+      "url": "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/category/nacional/?outputType=xml",
+      "available": 21,
+      "first20": 20,
+      "first60": 21,
+      "truncated20": true,
+      "extraAfter20": [
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/27/fgr-va-contra-presunta-red-de-corrupcion-en-contratos-del-ine-investigan-a-mas-de-50-personas/",
+          "title": "FGR va contra presunta red de corrupción en contratos del INE: Investigan a más de 50 personas",
+          "excerpt": "La FGR integra 16 carpetas de investigación por posibles irregularidades en contratos del INE y organismos electorales locales, conocidos como OPLEs.",
+          "publishedAt": "2026-11-28T17:18:24.000Z",
+          "contentKind": "news",
+          "id": "38512235cda8f1883ab6339d3ed74bf0ed0dff6cbe39cd715b43a4a2ab3d6cdb",
+          "contentHash": "942a3ae46578d4e646474e1ca670ee9fc7f6ddb3b4b28b8d5c4ad3ad028e5901",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        }
+      ],
+      "first20Items": [
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/30/claudia-sheinbaum-mananera-temas-hoy-30-de-noviembre-de-2026-en-vivo/",
+          "title": "‘Empezamos movidos’: Sheinbaum da reporte por sismo magnitud 6.8 con epicentro en Chiapas",
+          "excerpt": "De acuerdo con el último reporte de la Coordinación Nacional de Protección Civil, el epicentro del sismo magnitud 6.8 se ubicó al noreste de Arriaga, Chiapas, y se descartó cualquier alerta por tsunami.",
+          "publishedAt": "2026-11-30T15:45:04.000Z",
+          "contentKind": "news",
+          "id": "984328fd3337f88e157434afa81c5af8ef6c787bbb4fa0d69a3a97222ad3fa62",
+          "contentHash": "5dfcd2d403a11c6d2bacc186e7051c63c85ab99ef2507c92be23a10c9bfe5404",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 28,
+            "reason": "review_needed"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/30/moreno-y-norona-chocan-por-el-dinero-de-los-impuestos-a-ellos-nos-debemos/",
+          "title": "Moreno y Noroña chocan por el dinero de los impuestos: ‘A ellos nos debemos’",
+          "excerpt": "",
+          "publishedAt": "2026-11-30T10:42:19.000Z",
+          "contentKind": "news",
+          "id": "288cd722d3328d1120e68eaa14b20253225d92fe10cefbd8d6836cd57e6ce122",
+          "contentHash": "20da386dfb095b0bc92d82058282a776d04cfad69decb5790b0159e5946738bd",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/30/ladrillo-por-ladrillo-sheinbaum-presume-que-construir-casas-y-carreteras-impulsa-la-economia-de-mexico/",
+          "title": "‘Ladrillo por ladrillo’: Sheinbaum presume que construir casas y carreteras impulsa la economía de México",
+          "excerpt": "Sheinbaum consideró que los que la critican “tienen odio en el corazón; nosotros puro amor”",
+          "publishedAt": "2026-11-30T06:11:01.000Z",
+          "contentKind": "news",
+          "id": "5f78ad580bc9cf35868d2df25fc2264673f1559c15a303c1ba5697ffb68cbe64",
+          "contentHash": "f6cbe80cf14c5a921b069b613c88f0b247e25c45ca87fcad415333c0c3f247b7",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 48,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/ine-pone-sobre-la-mesa-el-reparto-de-diputados-plurinominales-que-reglas-discutira-este-lunes/",
+          "title": "INE pone sobre la mesa el reparto de diputados plurinominales: ¿Qué reglas discutirá este lunes?",
+          "excerpt": "El INE analizará cómo será el reparto de diputados plurinominales para las elecciones de 2027, ante los reclamos de oposición y la propuesta de Morena de eliminarlos.",
+          "publishedAt": "2026-11-30T05:01:19.000Z",
+          "contentKind": "news",
+          "id": "4c4f54d14507db6e9020a164dc00329f2bc3f5544b132e432746ee5a0fa53e98",
+          "contentHash": "64a777d4aa9ef56f3fe541b9b78fed3b1d8683caef2793e3685dfbecd6b2a4d4",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/el-ine-no-descansa-en-domingo-votara-reglas-para-repartir-curules-en-2027/",
+          "title": "El INE no descansa en domingo: Votará reglas para repartir curules en 2027",
+          "excerpt": "",
+          "publishedAt": "2026-11-30T03:09:48.000Z",
+          "contentKind": "news",
+          "id": "fe4bcb85f0e257df75c003647131e1f70e9a00be5580c69f41bde89d6d93cea0",
+          "contentHash": "3eaaa4ba6e5a07685faa84e75034ff0965d21191653e61354c6d5217d7148268",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/video-ernesto-zedillo-muestra-su-faceta-ciclista-a-sus-74-anos-esta-por-cumplir-75/",
+          "title": "VIDEO: Ernesto Zedillo muestra su faceta ciclista a sus 74 años; está por cumplir 75",
+          "excerpt": "El expresidente de México fue captado por su hijo mientras practicaba ciclismo de montaña. Zedillo cumplirá 75 años el próximo 27 de diciembre.",
+          "publishedAt": "2026-11-30T01:35:30.000Z",
+          "contentKind": "news",
+          "id": "c595adbee1e023c5328738463841e8d3bcfb5d77fc8ef33ad93f5c0fdaeb8839",
+          "contentHash": "602d9390ca22da3eb878e40cb765590c2abf578bc75e7a12a770703e800fa03a",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 10,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/mexico-espera-dos-frentes-frios-esta-semana-asi-estara-el-pronostico-de-heladas-y-lluvias/",
+          "title": "¿Prohibido bañarse esta semana? Dos frentes fríos afectarán a México con lluvias y heladas de -10 grados",
+          "excerpt": "Las bajas temperaturas en México afectarán especialmente a estados del norte y con costas en el Golfo de México.",
+          "publishedAt": "2026-11-30T01:21:58.000Z",
+          "contentKind": "news",
+          "id": "db9fc8a0a187cd3b05123993e92a1f87670c2a027e76660d0065d5d936a19262",
+          "contentHash": "1a2fdc65cd981ef24973626e973629824bd7f7e272975a86a43ab4830898f888",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/tengo-el-recibo-norona-acusa-a-alcalde-de-las-choapas-por-dejarle-cuenta-de-restaurante-de-mil-950-pesos/",
+          "title": "‘Tengo el recibo’: Noroña acusa a alcalde de Las Choapas por dejarle cuenta de restaurante de mil 950 pesos",
+          "excerpt": "Noroña difundió un video del incidente ocurrido en Cerro Gordo, Veracruz, y anunció que presentará una queja ante la Comisión Nacional de Honestidad y Justicia de Morena.",
+          "publishedAt": "2026-11-29T23:33:49.000Z",
+          "contentKind": "news",
+          "id": "47db652609ce32141ef9e81e5d23e0ae2c0b6f8c3a6cec2534583ad3fea2978f",
+          "contentHash": "ed218362d3b629444f995b3aaa58969ae473dd26771312365d64d8e681d866b5",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 34,
+            "reason": "review_needed"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/iglesia-pide-al-ine-evitar-sobrerrepresentacion-en-el-congreso-no-conoce-la-constitucion-norona/",
+          "title": "Iglesia pide al INE evitar sobrerrepresentación en el Congreso; ‘No conoce la Constitución’: Noroña",
+          "excerpt": "La Iglesia pidió al Consejo General del INE establecer reglas que eviten una mayoría legislativa superior a la respaldada en las urnas; Noroña acusó a la institución de intervenir en política.",
+          "publishedAt": "2026-11-29T23:02:47.000Z",
+          "contentKind": "news",
+          "id": "29833017ff0bba64a4c921c5e08015a5407041de12c033702e98baa57d129672",
+          "contentHash": "c3846643a70051c0b5fc3ec8dd571aa09b73e677a486d05dfcd06a3f7cbf8ee4",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/segob-garantiza-libre-paso-al-ezln-por-que-se-retraso-la-caravana-a-la-cdmx/",
+          "title": "Segob garantiza libre paso al EZLN: ¿Por qué se retrasó la caravana a la CDMX?",
+          "excerpt": "La Segob garantizó libre tránsito, reunión y libertad de expresión a la caravana del EZLN, que viajará de Chiapas a la Ciudad de México.",
+          "publishedAt": "2026-11-29T20:42:09.000Z",
+          "contentKind": "news",
+          "id": "693a8374fe4aad9dfbf6c415e13336e36f09a5c896749bb7eae3b69d5b4ceecd",
+          "contentHash": "b8d8c22ccb1db5b8f024280bcf68bbf7f1a9097298acf4d506b99380b13ed389",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 46,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/quienes-son-y-como-entrenan-los-lobos-fuerza-elite-del-ejercito-mexicano/",
+          "title": "‘Es difícil estar lejos de la familia’: Así entrenan Los Lobos, fuerza élite que tumbó al ‘Chapo Isidro’",
+          "excerpt": "¿Quiénes son los Lobos de la Guardia Nacional? Conoce qué es la FERI, cómo entrenan y qué papel tuvieron en el operativo contra ‘El Chapo Isidro’ en Guasave, Sinaloa",
+          "publishedAt": "2026-11-29T14:42:49.000Z",
+          "contentKind": "news",
+          "id": "b04f12bdcf49fef27a2dfacc41e6d08c25d3248ccdbd3eaa52584dac97a5e777",
+          "contentHash": "20f4fec840d27ace6085f4b458b324137ea171c661232b4372d176d266d01eac",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 10,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/28/exdirector-de-la-dea-pide-a-mexico-enviar-a-el-chapo-isidro-y-a-rocha-moya-a-eu-welcome-to-america/",
+          "title": "‘Welcome to America’: Exdirector de la DEA pide a México entregar a ‘Chapo Isidro’ y Rocha Moya a EU",
+          "excerpt": "El exdirector interino de la DEA, Derek Maltz, pidió enviar a Rubén Rocha Moya y ‘El Chapo Isidro’ a Estados Unidos para enfrentar cargos federales.",
+          "publishedAt": "2026-11-29T03:25:25.000Z",
+          "contentKind": "news",
+          "id": "9a216b95b8d3227d58540cec81a51d4472e5260202390b32440640bec9646e9f",
+          "contentHash": "d94890dade66e4c1c43cc7924b01efcf9e58c1f4de498034f68aec744c62c442",
+          "countries": [
+            "MX",
+            "US"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/28/el-chapo-isidro-seguira-preso-en-mexico-es-vinculado-a-proceso-por-narcotrafico-y-posesion-de-armas/",
+          "title": "‘El Chapo Isidro’ se queda preso en México: Es vinculado a proceso por narcotráfico y posesión de armas",
+          "excerpt": "'El Chapo isidro' fue detenido en Guasave y será vinculado a proceso por los delitos de posesión de arma de fuego, cartuchos y cargadores todos de uso exclusivo de las fuerzas armadas.",
+          "publishedAt": "2026-11-29T03:22:37.000Z",
+          "contentKind": "news",
+          "id": "55efc33fd936a46d466a650df5d4866a380de644181318386e8244cd6f7e1633",
+          "contentHash": "037240d8d22ffd61a338968cca7868013aeda84b9932dd20b28be6ee7b3251d5",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 60,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/28/felipe-calderon-jala-las-orejas-al-pan-por-elegir-candidatos-a-modo-perdera-simpatias/",
+          "title": "Felipe Calderón ‘jala las orejas’ al PAN por elegir candidatos a modo rumbo a 2027: ‘Perderá simpatías’",
+          "excerpt": "Felipe Calderón cuestionó los criterios de selección de candidatos del PAN, mientras el partido analiza la posibilidad de no competir en las elecciones de 2027",
+          "publishedAt": "2026-11-29T00:40:33.000Z",
+          "contentKind": "news",
+          "id": "0366e90a049a3ebb719d8236af8441a3c4a343e019a3bec1a75c7daea17ae207",
+          "contentHash": "89a48287b635f0c53ad48608ebefc72a23606f2c2b57730824fef39a9a5d3d63",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/28/mas-y-mas-frio-cuando-termina-la-primera-tormenta-invernal-en-mexico/",
+          "title": "Más y más frío: ¿Cuándo termina la primera tormenta invernal en México?",
+          "excerpt": "Aunque la tormenta invernal ‘se retira’ habrá estos efectos: lluvias puntuales muy fuertes en Yucatán y Quintana Roo.",
+          "publishedAt": "2026-11-29T00:40:31.000Z",
+          "contentKind": "news",
+          "id": "33a36d795d1192462454bcbf52bc25c45b281d77c48b4fecb7094f74583d473f",
+          "contentHash": "e3c2b2da867b876fa740f6fc6b066f1abf36f177d4b1854b74e90771c763ce8a",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/28/mexico-captura-a-cuatro-personas-presuntamente-ligadas-al-trafico-de-personas-en-queretaro-y-tijuana/",
+          "title": "México captura a cuatro individuos presuntamente ligados al tráfico de personas en Querétaro y Tijuana",
+          "excerpt": "Las personas arrestadas, junto con lo asegurado, fueron puestas a disposición del agente del Ministerio Público, quien continuará con las investigaciones y determinará su situación jurídica.",
+          "publishedAt": "2026-11-28T23:40:29.000Z",
+          "contentKind": "news",
+          "id": "e1823607ab521278a690a308f2decb2bc7045efec917e20d91a9445bfde4befa",
+          "contentHash": "2d4d357ec564ddbd8f0760e6812be9edcdd0dd26601d95aa7d08a6e96d9a1620",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/28/rescatamos-a-pemex-sheinbaum-preve-que-deuda-de-la-petrolera-sea-menor-a-70-mdd-al-cierre-de-2026/",
+          "title": "‘Rescatamos a Pemex’: Sheinbaum prevé que deuda de la petrolera sea menor a 70 mdd al cierre de 2026",
+          "excerpt": "Claudia Sheinbaum afirmó que Pemex reducirá su deuda financiera a menos de 70 mil millones de dólares al cierre de 2026, frente a los 90 mil millones de dólares que registraba anteriormente.",
+          "publishedAt": "2026-11-28T22:46:05.000Z",
+          "contentKind": "news",
+          "id": "39c62fef8b2926d553477c3d65481205bb3eda365fba018ba3ea2a922c08a15b",
+          "contentHash": "f0214f0e84d032129b3976be7f25740cdaf82f2826b3f7949ef92d883d6472b5",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 56,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/28/fgr-asegura-4-casas-ligadas-a-taddei-y-a-presunta-red-de-corrupcion-del-ine-en-cdmx-esto-encontraron/",
+          "title": "FGR asegura 4 casas ligadas a Taddei y a presunta red de corrupción del INE en CDMX: Esto encontraron",
+          "excerpt": "La FGR aseguró cuatro inmuebles en la Ciudad de México como parte de las investigaciones por posibles irregularidades en contratos del INE.",
+          "publishedAt": "2026-11-28T21:59:24.000Z",
+          "contentKind": "news",
+          "id": "7cb24e6565003b6fd570bf1e04a8921afa94c182215544386294485285809fc0",
+          "contentHash": "aa18dbb2e311e05dc3a494f011eafef40a9f50bad860ad362423c78bc57abf03",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 48,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/28/iluminan-como-un-laser-asi-son-y-trabajan-las-balas-trazadoras-que-usaron-contra-el-chapo-isidro/",
+          "title": "Iluminan como un láser: Así son y trabajan las balas trazadoras que usaron contra ‘El Chapo Isidro’",
+          "excerpt": "Durante el operativo para detener a ‘El Chapo Isidro’ en Sinaloa, las ráfagas desde helicópteros Black Hawk sorprendieron; así funcionan las balas trazadoras.",
+          "publishedAt": "2026-11-28T19:20:08.000Z",
+          "contentKind": "news",
+          "id": "5cd36ed8081752cc32ad7d833ee4f80357d00d03d4165736867c9628254c55bd",
+          "contentHash": "aebcb1992292107c3ef711d497f14101ef522c2b01f828d64ed0dd9cd278fc07",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 10,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/nacional/2026/11/28/tormenta-invernal-frente-frio-y-otros-5-fenomenos-meteorologicos-congelaran-el-pais-este-sabado/",
+          "title": "Tormenta invernal, frente frío y otros 5 fenómenos meteorológicos congelarán el país este sábado",
+          "excerpt": "La primera tormenta invernal, una vaguada polar y el frente frío número 8 provocan bajas temperaturas, heladas, lluvias y posible caída de nieve en varios estados de México.",
+          "publishedAt": "2026-11-28T17:34:20.000Z",
+          "contentKind": "news",
+          "id": "b7829d0380bd3b1acb5f6cd184ae8f7f84fb1451262c70ad784aacdd60d4d93b",
+          "contentHash": "7444e5a4929ef0124d66640b25dc474f5f1aa8763e009a9e5dd3bbf5f4c26b51",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 16,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        }
+      ]
+    },
+    {
+      "id": "el-financiero",
+      "auditId": "el-financiero-economia",
+      "section": "economia",
+      "url": "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/category/economia/?outputType=xml",
+      "available": 4,
+      "first20": 4,
+      "first60": 4,
+      "truncated20": false,
+      "extraAfter20": [],
+      "first20Items": [
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/economia/2026/11/30/exportaciones-mexicanas-anotan-maximo-y-crecen-30-por-ciento/",
+          "title": "Exportaciones mexicanas anotan máximo y crecen 30 por ciento",
+          "excerpt": "Pendiente, acotar la incertidumbre en las negociaciones con Estados Unidos.",
+          "publishedAt": "2026-11-30T09:14:26.000Z",
+          "contentKind": "news",
+          "id": "d7bf3c8deacf9c0c8de051f5697e58de296480f85de27f9edcab72fb58447633",
+          "contentHash": "f1231bb2e4170e6b1a79d142b4cfcd54a2d4e260c4ffb0466a8f89d4665dcd32",
+          "countries": [
+            "MX",
+            "US"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 52,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/economia/2026/11/30/sin-la-pension-del-bienestar-la-pobreza-entre-adultos-mayores-se-duplicaria-cepal/",
+          "title": "Sin la pensión del Bienestar, la pobreza entre adultos mayores se duplicaría: Cepal",
+          "excerpt": "En México, el gasto en proyección social alcanza el 5.8 por ciento del PIB.",
+          "publishedAt": "2026-11-30T09:13:27.000Z",
+          "contentKind": "news",
+          "id": "d2ee507cc9601c2aceaeb4692451bd301afc43b621e3c02485be3f145c7d32cf",
+          "contentHash": "bbebe04b754e6a15a43758dd2bb758329dd5c4d9f7bf503bb71b93793047b2fb",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 38,
+            "reason": "review_needed"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/economia/2026/11/28/no-traes-morralla-hacienda-aclara-que-pagos-con-efectivo-en-gasolineras-seguiran-luego-de-diciembre/",
+          "title": "¿No traes ‘morralla’? Hacienda aclara que pagos con efectivo en gasolineras seguirán luego de diciembre",
+          "excerpt": "La Secretaría de Hacienda explicó que los pagos digitales en gasolineras y casetas se implementarán de forma gradual durante 2027.",
+          "publishedAt": "2026-11-29T02:49:05.000Z",
+          "contentKind": "news",
+          "id": "b6db098338dd7656d7f18023e34c54849498ee3bb6e5c3cf4ba9f32d6aae5813",
+          "contentHash": "96eb6561657319267149dfd215de5ec6169330e93b72302e23842cc6aeb00156",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-financiero",
+          "url": "https://www.elfinanciero.com.mx/economia/2026/11/28/se-enfria-el-negocio-de-la-ia-restricciones-de-eu-a-chips-frenan-prestamos-bancarios-para-centros-de-datos/",
+          "title": "¿Se ‘enfría’ el negocio de la IA? Restricciones de EU a chips frenan préstamos para centros de datos",
+          "excerpt": "Los bancos frenan operaciones millonarias para financiar centros de datos en Asia ante el riesgo de que las nuevas restricciones de EU a los chips de inteligencia artificial afecten a sus clientes.",
+          "publishedAt": "2026-11-28T21:33:24.000Z",
+          "contentKind": "news",
+          "id": "dab05da5b1f15950b68e33da4d55bb5637946eaf6607491dea50271ea020bbd5",
+          "contentHash": "c797bafe5e9d44c240aaec98cc306f7bed345a27973753ec17bd90f12518fc95",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        }
+      ]
+    },
+    {
+      "id": "el-universal-national",
+      "auditId": "el-universal-national-nacion",
+      "section": "nacion",
+      "url": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/category/nacion/?outputType=xml",
+      "available": 62,
+      "first20": 20,
+      "first60": 60,
+      "truncated20": true,
+      "extraAfter20": [
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/detectan-tres-piezas-arqueologicas-en-paquete-procedente-de-eu-en-el-aicm-inah-confirma-que-son-patrimonio-nacional/",
+          "title": "Detectan tres piezas arqueológicas en paquete procedente de EU en el AICM; INAH confirma que son patrimonio nacional",
+          "excerpt": "",
+          "publishedAt": "2026-11-29T23:51:06.000Z",
+          "contentKind": "news",
+          "id": "be24bc19b40bb1f55ef80fbede3eeac00f868867e7eb8e631ffd37dfd3567329",
+          "contentHash": "6465c187aed25a255ed7d3e44077521f6c85da3ab0889cf3b8ea825a59ab96ba",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/comision-de-hacienda-defiende-cambios-a-seguros-de-gastos-medicos-mayores-busca-proteger-economia-de-las-familias/",
+          "title": "Comisión de Hacienda defiende cambios a seguros de gastos médicos mayores; busca proteger economía de las familias",
+          "excerpt": "Carol Antonio Altamirano afirmó que la reforma avanzará pese a las solicitudes de la AMIS para frenar el dictamen y regular las pólizas médicas",
+          "publishedAt": "2026-11-29T23:25:26.000Z",
+          "contentKind": "news",
+          "id": "161b15765696538bb55fe311d6fe9f558511efa2b382f05adb576019830ab2ad",
+          "contentHash": "c5b07952fc6ad6840ecbfc5a6f5e20731ef9d6251a398425d0d0b6487b17da2d",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/norona-acusa-a-alcalde-de-las-choapas-de-cargarle-cuenta-de-restaurante-pedira-su-expulsion-de-morena/",
+          "title": "Noroña acusa a alcalde de Las Choapas de cargarle cuenta de restaurante; pedirá su expulsión de Morena",
+          "excerpt": "El senador acusó al alcalde Jesús Uribe Esquivel de dejarle una cuenta de mil 590 pesos durante una visita a Veracruz",
+          "publishedAt": "2026-11-29T23:22:12.000Z",
+          "contentKind": "news",
+          "id": "0490890d1030aff617098dc5a1b22bc206134e2cca1f04a8a720801865ebacb5",
+          "contentHash": "b79179eb7815d1ca826cb058c0c72d3ee3b2136f468d9e6f6358c3f0e59bceea",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 10,
+            "reason": "review_needed"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/laura-ballesteros-acusa-a-morena-de-preparar-fraude-para-mantener-sobrerrepresentacion-pide-al-ine-frenar-campanas-anticipadas/",
+          "title": "Laura Ballesteros acusa a Morena de preparar fraude para mantener sobrerrepresentación; pide al INE frenar campañas anticipadas",
+          "excerpt": "La diputada de MC afirmó que su partido fue el más afectado por la asignación de plurinominales y pidió al INE frenar las campañas anticipadas",
+          "publishedAt": "2026-11-29T23:04:45.000Z",
+          "contentKind": "news",
+          "id": "b4128c6bca22832cedb0cc0f9b2d8ffb378a1e8103fc3b1e306d1a3b4ff3bb92",
+          "contentHash": "cfa6505478444da36af892d736c81ad77652135a24a9811e841a29165b9ab6d9",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/fgr-incinera-mas-de-300-kilos-de-narcoticos-en-el-edomex-110-era-de-metanfetamina/",
+          "title": "FGR incinera más de 300 kilos de narcóticos en el Edomex; 110 era de metanfetamina",
+          "excerpt": "Además, fueron destruidos otros narcóticos relacionados con la integración de 246 investigaciones",
+          "publishedAt": "2026-11-29T21:52:36.000Z",
+          "contentKind": "news",
+          "id": "0556856553da782586106f85b69a97ff10842f576a0053f69d51fd1732a3ef49",
+          "contentHash": "e9092c9f258aeb98e60e8e2769f2d78b01803bb783a280007203ecaccb7b8727",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/ine-promueve-valores-democraticos-entre-ninas-y-ninos-en-la-fil-guadalajara-presenta-libros-inspirados-en-la-cultura-maya/",
+          "title": "INE promueve valores democráticos entre niñas y niños en la FIL Guadalajara; presenta libros inspirados en la cultura maya",
+          "excerpt": "El stand del INE ofrece actividades interactivas inspiradas en la tradición maya para acercar a niñas y niños a sus derechos y obligaciones",
+          "publishedAt": "2026-11-29T20:54:11.000Z",
+          "contentKind": "news",
+          "id": "7d9e2532eac235f65ca0534ceec6094ab73c3bf5d95d596ae91d1a875d768738",
+          "contentHash": "762430ca0eb3423e34fa3262b4c5ee2d439b9460687d8f3b6e0d817ee475db8d",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 36,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/niega-morena-sobrerrepresentacion-legislativa-nosotros-no-pusimos-las-reglas-defiende-ariadna-montiel/",
+          "title": "Niega Morena sobrerrepresentación legislativa; nosotros no pusimos las reglas, defiende Ariadna Montiel",
+          "excerpt": "“La democracia exige respetar las mismas reglas cuando se gana y cuando se pierde”, expresó la dirigente morenista",
+          "publishedAt": "2026-11-29T20:51:19.000Z",
+          "contentKind": "news",
+          "id": "9511f2ce6eb1e6135229c214b09fc7cb1f18cbd52b6edaf0667718550659fa90",
+          "contentHash": "da8d2d26fbd294c8bf7160086078bce28d0e0f9ebf75d47ec9a51cf1b7e9f578",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/cch-azcapotzalco-mantiene-clases-en-linea-por-brote-de-varicela-cuando-se-reanudaran-las-clases-presenciales/",
+          "title": "CCH Azcapotzalco mantiene clases en línea por brote de varicela; ¿cuándo se reanudarán las clases presenciales?",
+          "excerpt": "La escuela destacó que esta medida permitirá fortalecer las acciones de prevención y vigilancia epidemiológica",
+          "publishedAt": "2026-11-29T20:41:15.000Z",
+          "contentKind": "news",
+          "id": "890f09d56e683f8f507422bc54b8a479031deb3566bd5b56ae22d13790d54d7f",
+          "contentHash": "741e5e8b90a729c783d388aac145454a31135d86df54438bd018048bb49227dc",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/fgr-catea-casas-de-hermanos-hernandez-casillas-concluye-diligencias-5-domicilios-relacionados-al-clan-taddei/",
+          "title": "FGR catea casas de hermanos Hernández Casillas; concluye diligencias 5 domicilios relacionados al clan Taddei",
+          "excerpt": "De acuerdo con las autoridades ministeriales, los inmuebles están relacionados con los contratistas José Alfredo y Raymundo Hernández Casillas",
+          "publishedAt": "2026-11-29T01:13:38.000Z",
+          "contentKind": "news",
+          "id": "3626a79d9a3be7201b56f2809b60e5f8a973ca895b529ff5344b5c28703e29dd",
+          "contentHash": "3888f96e327071e264e1f1ba6874fc72e36b955ed544adea6b0f7c6c6bee5da4",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/organizaciones-civiles-denuncian-sobrerrepresentacion-de-morena-condenan-mayoria-artificial-en-el-congreso/",
+          "title": "Organizaciones civiles denuncian \"sobrerrepresentación\" de Morena; condenan \"mayoría artificial\" en el Congreso",
+          "excerpt": "Las asociaciones, como el Frente Amplio Democrático y Marea Rosa, exhortaron al INE a que se ciña al orden constitucional mexicano",
+          "publishedAt": "2026-11-29T20:37:32.000Z",
+          "contentKind": "news",
+          "id": "7f769a19e07286636b4ea8cd5f0be8e714d9395fb124a1f3ff5c8f68fa8356c2",
+          "contentHash": "a7ce8b629eaca7c5302f0dc372c7426aaa47208e007893221fc24e4f8cd70cc4",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 36,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/imss-autoriza-instalacion-de-338-maquinas-despachadoras-en-farmacias-del-bienestar-contaran-con-22-claves-de-medicamentos/",
+          "title": "IMSS autoriza instalación de 338 máquinas despachadoras en Farmacias del Bienestar; contarán con 22 claves de medicamentos",
+          "excerpt": "Zoé Robledo explicó que el programa Salud Casa por Casa no está dirigido exclusivamente a personas sin seguridad social",
+          "publishedAt": "2026-11-29T20:23:49.000Z",
+          "contentKind": "news",
+          "id": "9c390a5fe92bd98d226149514eff59bcff98ad18a66b45f7eeeb1c2242e5cc58",
+          "contentHash": "8ca405f66d9598a648a0487fe0ada6864ff3dce7f2699f2924bf4dd85ad20626",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/pan-propone-tipificar-abandono-prenatal-como-delito-en-el-codigo-penal-federal-pide-hasta-tres-anos-de-carcel/",
+          "title": "PAN propone tipificar abandono prenatal como delito en el Código Penal Federal; pide hasta tres años de cárcel",
+          "excerpt": "Los senadores panistas destacaron que en México existen más de cuatro millones 180 mil hogares sin presencia paterna",
+          "publishedAt": "2026-11-29T20:23:08.000Z",
+          "contentKind": "news",
+          "id": "0902c25c55fa3110d020ab43344c5af40c0c20045f2de3b4d9bc057c5c5fb144",
+          "contentHash": "b0e7a37f6250659fb788607c18511720e96de7881efdb38cc42313b535fb2b94",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 10,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/adios-frio-en-mexico-primera-tormenta-invernal-comienza-a-debilitarse-proteccion-civil-mantiene-alerta/",
+          "title": "¿Adiós frío en México? Primera tormenta invernal comienza a debilitarse; Protección Civil mantiene alerta",
+          "excerpt": "La CNPC exhortó a la ciudadanía a abrigarse en capas utilizando ropa gruesa",
+          "publishedAt": "2026-11-29T20:20:43.000Z",
+          "contentKind": "news",
+          "id": "2a0ef39dbddf9447d5ad1f5c1e0ee182535863869a8677058897c278093621ea",
+          "contentHash": "84ef37c1250f649dace9aa9a735eb060e9653499e951a983b1593c5ba9a56194",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/mas-de-cien-vehiculos-fueron-incendiados-y-vandalizados-en-captura-del-chapo-isidro-asi-luce-guasave-tras-la-caida-del-capo/",
+          "title": "Más de cien vehículos fueron incendiados y vandalizados en captura del “Chapo Isidro”; así luce Guasave tras la caída del capo",
+          "excerpt": "Algunas unidades, principalmente automóviles, se encuentran afuera de pensiones",
+          "publishedAt": "2026-11-29T20:09:25.000Z",
+          "contentKind": "news",
+          "id": "3ffd18608a991eab59bbacecea6bc6875c98b75f99ed7608b4bd5bc65a1691b5",
+          "contentHash": "35e18fb244251ca25205ee46b6f538ecef46ce033437111bc82a4835a2693686",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/sobrerrepresentacion-legislativa-realmente-morena-tiene-mas-diputados-de-los-que-merece-aca-te-explicamos/",
+          "title": "Sobrerrepresentación legislativa: ¿Realmente Morena tiene más diputados de los que merece?; acá te explicamos",
+          "excerpt": "En la elección federal de 2024, Morena alcanzó un 45.27% de la votación nacional y, en la actual legislatura, tiene 254 diputados",
+          "publishedAt": "2026-11-29T20:00:29.000Z",
+          "contentKind": "news",
+          "id": "46bd15de7777357231a2cf1fde18cc948635e8fc98a713ec8b8991d00d2fd611",
+          "contentHash": "be839c4d1310a67d366b473342a79e84e5b1db26f5c018a623d681dd2bc5ed24",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/vivienda-para-el-bienestar-impulsa-la-economia-asegura-sheinbaum-esta-jalando-cerca-de-un-punto-del-pib-dice/",
+          "title": "Vivienda para el Bienestar impulsa la economía, asegura Sheinbaum; \"está jalando cerca de un punto del PIB\", dice",
+          "excerpt": "La Presidenta aseguró que la oposición tiene odio en el corazón, mientras que el movimiento de la 4T \"puro amor\"",
+          "publishedAt": "2026-11-29T19:58:05.000Z",
+          "contentKind": "news",
+          "id": "ab4da70db52031eb49dd4fe0118a924bb6408856d3e678278fc6065839d3854f",
+          "contentHash": "02cda4ff1bd2be33d53afae165851d3a174011be5844312209d1d75d421bc74d",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 50,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/fgr-asegura-en-texcoco-mas-de-mil-200-pares-de-tenis-pirata-reporta-valor-aproximado-de-38-mdp/",
+          "title": "FGR asegura en Texcoco más de mil 200 pares de tenis pirata; reporta valor aproximado de 3.8 mdp",
+          "excerpt": "El valor estimado fue calculado con base en precios promedio de comercialización de productos originales",
+          "publishedAt": "2026-11-29T19:57:12.000Z",
+          "contentKind": "news",
+          "id": "a0bd557d83d4370c3298a61b8dc9e1eb3c01a26c4d548dddee89fbbdf9d85fba",
+          "contentHash": "20341f18490c5ed7ce0921d9c40cd92338d00751073d9e34bc41727219ee0650",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/preocupa-a-iglesia-bebes-abandonados-en-via-publica-en-mexico-llama-a-defender-su-vida-y-reconocer-su-dignidad/",
+          "title": "Preocupa a Iglesia bebés abandonados en vía pública en México; llama a defender su vida y reconocer su dignidad",
+          "excerpt": "La Iglesia católica llamó a implementar políticas públicas para acompañar a las mujeres que enfrentan un embarazo en circunstancias difíciles",
+          "publishedAt": "2026-11-29T16:41:31.000Z",
+          "contentKind": "news",
+          "id": "aab06b911c061a01d4f809e589e1df65f14ef8396d524613cdd1ea904149494e",
+          "contentHash": "b2a0784c31d9d99d8dd0c693071e79cb75265a9df143c9830901b7c4def9ad22",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/el-taller-de-los-maniquies-que-se-niega-a-morir/",
+          "title": "El taller de los maniquíes que se niega a morir",
+          "excerpt": "Fotorreportaje",
+          "publishedAt": "2026-11-29T09:08:26.000Z",
+          "contentKind": "news",
+          "id": "ecda62bc592d3b2e6a7c2713787f2c44410eeba6d1ba4899ccd2bcaa98aed93d",
+          "contentHash": "59396df4111aeb5e870457d44f0746051b495d760f3877a29bb8af5f8ee0df2b",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/temen-que-en-guasave-termine-la-pax-narca/",
+          "title": "Temen que en Guasave termine la pax narca",
+          "excerpt": "Tras una semana de la detención de El Chapo Isidro, en este y otros municipios aledaños suman ocho asesinatos; el capo es vinculado a proceso y permanece en El Altiplano",
+          "publishedAt": "2026-11-29T08:24:02.000Z",
+          "contentKind": "news",
+          "id": "6618ac60e350d95f2df606fd303afd455757fa064006f5c8ffe5040178fba070",
+          "contentHash": "b8af9b6db8435336b2048ceaadb40194e329aa65706db685c9dc44d7b320c5e0",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/taddei-es-morena-por-eso-el-cerco-de-impunidad-dice-alito-moreno-critica-falta-de-orden-de-aprehension/",
+          "title": "“Taddei es Morena, por eso el cerco de impunidad”, dice Alito Moreno; critica falta de orden de aprehensión",
+          "excerpt": "N-A19-:Adelantos HARD 26-1Se ha perdido la confianza en el INE y las elecciones de 2027 están en riesgo; Morena quiere capturar al instituto, no hay certeza ni piso parejo, subraya",
+          "publishedAt": "2026-11-29T08:07:04.000Z",
+          "contentKind": "news",
+          "id": "63144ef1a9cde1ab44cf3a14b8de391d68544f901464c29c27ac36edd0976bc4",
+          "contentHash": "bedd8f7754b522c1f02bc55bdf9e5f6c287d95fcc25a0eaf8a9e5b646e0a3c06",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/ine-alista-gasto-de-200-mdp-para-bonos-y-festejos-licitan-para-celebrar-dia-de-reyes-del-nino-de-la-madre-en-2027/",
+          "title": "INE alista gasto de 200 mdp para bonos y festejos; licitan para celebrar Día de Reyes, del Niño, de la Madre en 2027",
+          "excerpt": "En medio de escándalos de corrupción, el instituto licita prestaciones para trabajadores; incluye celebraciones de Día de Reyes, del Niño, de la Madre y del Padre en 2027",
+          "publishedAt": "2026-11-29T07:55:31.000Z",
+          "contentKind": "news",
+          "id": "693754e0ebabf480a91b2bcfb2b5d851bb3e17086fb6e4138dd70b6bef540693",
+          "contentHash": "326cdbf3059da07563a058a697d42ed354ae6e51b1ffc7034f9ca8681627ea9a",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/que-la-regla-sea-justa-y-que-cada-voto-pese-lo-mismo-iglesia-levanta-la-voz-y-pide-al-ine-evitar-sobrerrepresentacion/",
+          "title": "\"Que la regla sea justa y que cada voto pese lo mismo\"; Iglesia “levanta la voz” y pide al INE evitar sobrerrepresentación",
+          "excerpt": "",
+          "publishedAt": "2026-11-29T07:24:58.000Z",
+          "contentKind": "news",
+          "id": "d46021c04c33ff38ec7164fe1509f312356a697f61a202a28e023d2a97724112",
+          "contentHash": "08c491bef2d6f533b75ae81ffc7fc3117c8ccabaf13a522f7fa7843aeb0e41b0",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/calderon-exige-al-pan-candidatos-a-la-altura-intereses-cupulares-haran-perder-a-votantes-dice/",
+          "title": "Calderón exige al PAN candidatos a la altura rumbo a elección 2027; intereses cupulares harán perder votantes, dice",
+          "excerpt": "A través de redes sociales, el expresidente de México afirmó que si el PAN postula a candidatos \"que no estén a la altura\", continuará perdiendo simpatías",
+          "publishedAt": "2026-11-29T02:45:05.000Z",
+          "contentKind": "news",
+          "id": "23cded10ae6904e6484c5c567f273e4feae28e15dc71273d2532fd99d3aadc1f",
+          "contentHash": "5b3ffacf89a1b93c76b0e747bdf853c8144353566233d3a01921fce9432e42d9",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 36,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/segob-garantiza-libre-transito-a-delegacion-del-ezln-en-cdmx-caravana-se-reunira-con-buscadoras/",
+          "title": "Segob garantiza libre tránsito a delegación del EZLN en CDMX; caravana se reunirá con buscadoras",
+          "excerpt": "Por medio de un comunicado, la dependencia a cargo de Rosa Icela Rodríguez indicó como prioridad la protección de los derechos humanos",
+          "publishedAt": "2026-11-29T03:33:16.000Z",
+          "contentKind": "news",
+          "id": "2cabf8dc3afb7a1fa1caa8fd6c54de2a855a86bae3966c193b8e6b108e344de8",
+          "contentHash": "a9030d5d5a126bc5e8586a9e0ba1c72382f3e963dbd968a2a2a6c9c70d8bc6c1",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 56,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/hugo-aguilar-presenta-libro-en-la-fil-guadalajara-no-basta-con-haber-sido-votados-fallos-deben-impactar-positivamente-dice/",
+          "title": "Hugo Aguilar presenta libro en la FIL Guadalajara; \"no basta con haber sido votados, fallos deben impactar positivamente\", dice",
+          "excerpt": "El ministro presidente de la Suprema Corte de Justicia de la Nación acudió a la FIL Guadalajara a presentar el libro \"El Nuevo Diseño Institucional de la SCJN\"",
+          "publishedAt": "2026-11-29T03:19:36.000Z",
+          "contentKind": "news",
+          "id": "00e95cd2fadf36eae6d2baa0b66de2335bf280d95089043aa32f89a7d62d850c",
+          "contentHash": "87c73537b859c8d6bc99affd51b58faba147bdb106c8a43feec3a4f376157171",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 38,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/embajador-lazzeri-reconoce-valor-de-la-cooperacion-con-eu-tras-captura-de-el-chapo-isidro-senala-respeto-a-la-soberania/",
+          "title": "Embajador Lazzeri reconoce \"valor de la cooperación\" con EU tras captura de \"El Chapo Isidro\"; señala respeto a la soberanía",
+          "excerpt": "El diplomático aseguró que México sigue \"firmemente comprometido\" en la lucha contra el crimen organizado",
+          "publishedAt": "2026-11-28T19:42:08.000Z",
+          "contentKind": "news",
+          "id": "9f81d9b7896dba49ee0369734b9118793e4ba0276fc8b0ead70ccf518d4b296f",
+          "contentHash": "96824a7f03b3ef460391014da0d3f994e393f0f949870b409b129f3095bbf5c0",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 40,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/vinculan-a-proceso-al-chapo-isidro-es-acusado-de-delincuencia-organizada-y-narcotrafico/",
+          "title": "Vinculan a proceso al \"Chapo Isidro\"; es acusado de delincuencia organizada y narcotráfico",
+          "excerpt": "Después de 10 horas de audiencia, una jueza federal les ratificó a Fausto \"N\", Germán \"N\" y José \"N\" prisión preventiva oficiosa en El Altiplano",
+          "publishedAt": "2026-11-29T01:59:51.000Z",
+          "contentKind": "news",
+          "id": "cd01634d7374171d4ec486ab6c33ab28a3587d2aebd477d7509032008c68bfb2",
+          "contentHash": "cebe567d84a6318b2409121ecbc9b46d10a5f8429dc9496e12fa700bea2c8152",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/prefiero-morir-de-tristeza-padre-buscador-abandona-busqueda-de-su-hijo-desaparecido-en-lagos-de-moreno-jalisco/",
+          "title": "\"Prefiero morir de tristeza\"; padre buscador abandona búsqueda de su hijo desaparecido en Lagos de Moreno en 2023",
+          "excerpt": "A través de Facebook, Armando Olmeda afirmó estar cansado y agredeció a la sociedad por ayudar a buscarlo",
+          "publishedAt": "2026-11-29T01:51:30.000Z",
+          "contentKind": "news",
+          "id": "fe62b4152b0d27766dc53155d26abc2e6423d13a161c527ebff0cdcd0c663f2f",
+          "contentHash": "0b34f0fbfba75de5cab54a32e413750ffb08e2b229fa059e651da632ac681908",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/el-mejor-presidente-del-siglo-xxi-es-amlo-sheinbaum-tabasquenos-deben-estar-orgullosos-dice/",
+          "title": "\"El mejor presidente del siglo XXI es AMLO\": Sheinbaum; \"tabasqueños deben estar orgullosos\", dice",
+          "excerpt": "En Villahermosa, Tabasco, la presidenta de México entregó Becas para el Bienestar \"Benito Juárez\"",
+          "publishedAt": "2026-11-29T01:10:28.000Z",
+          "contentKind": "news",
+          "id": "15d2fcb2c2a4eaef30868c14660468b3df6cfad3fe84a6528bac5b9b8b0e5974",
+          "contentHash": "41e4d605908374dd3e2cf71d4edb4ce07423a10d7b96847c0fec47a193948845",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 28,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/somos-competira-en-elecciones-de-2027-sin-alianzas-va-por-la-presidencia-en-2030-dice-acosta-naranjo/",
+          "title": "Somos competirá en elecciones de 2027 sin alianzas; va por la Presidencia en 2030, dice Acosta Naranjo",
+          "excerpt": "Durante una asamblea ciudadana, el dirigente nacional adelantó que convocará a un Acuerdo Nacional con miras a la Presidencia de la República en 2030",
+          "publishedAt": "2026-11-29T00:01:04.000Z",
+          "contentKind": "news",
+          "id": "6f3a7faae6187ee0abcfe91aa4386e29f020615c3bae0f5706a1cecf2ee03b61",
+          "contentHash": "2a968044de706bffe119a424fd1e65557ca88e93a619994a9958ae1d6ff75c0b",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/pemex-produce-14-millones-de-barriles-diarios-asegura-sheinbaum-cerrara-2026-con-20-mil-mdd-menos-de-deuda-afirma/",
+          "title": "Pemex procesa 1.4 millones de barriles diarios, asegura Sheinbaum; cerrará 2026 con 20 mil mdd menos de deuda, afirma",
+          "excerpt": "En Teapa, Tabasco, la presidenta de México supervisó el Proyecto Agave",
+          "publishedAt": "2026-11-28T23:42:25.000Z",
+          "contentKind": "news",
+          "id": "829aa4032f373b34084796a8194e241d7c6a104e97c5ef00047e536003c88f95",
+          "contentHash": "aaec3a9d58ea77c2a4ca769c92a33d6d6bd9719000a682d11b8ab296df548622",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 56,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/dan-17-anos-de-carcel-a-7-de-los-salazar-sicarios-del-cartel-de-sinaloa-almacenaban-armamento-exclusivo-del-ejercito/",
+          "title": "Dan 17 años de cárcel a 7 de \"Los Salazar\", sicarios del Cártel de Sinaloa; almacenaban armamento exclusivo del ejército",
+          "excerpt": "Los detenidos fueron arrestados en 2023 en un fraccionamiento de Santa Fe, Ciudad Álvaro Obregón por elemento de la Policía Estatal",
+          "publishedAt": "2026-11-28T23:09:22.000Z",
+          "contentKind": "news",
+          "id": "1ded7abd77a2adb9ed88e739c98fab221df70a9bcaa47e2964c8e5f62a989ada",
+          "contentHash": "0fa5de376def01a86478116633eae20862c12e893ce4974a8d040b42a65a2989",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 62,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/se-apuntan-38-para-dirigir-la-fiscalia-general-de-michoacan-sustituyen-al-precandidato-de-morena-carlos-torres/",
+          "title": "Se apuntan 38 para dirigir la Fiscalía General de Michoacán; sustituyen al precandidato de Morena, Carlos Torres",
+          "excerpt": "De acuerdo con el Congreso estatal, 11 mujeres y 27 hombres acabaron las comparecencias ante la Comisión de Justicia, 10 avanzarán y formarán una terna",
+          "publishedAt": "2026-11-28T23:04:29.000Z",
+          "contentKind": "news",
+          "id": "66991c00e3e727d34b286658f5039094231486cfb2469eac23b6d3a0f7c624c7",
+          "contentHash": "b51d0c4459d4bad14a6574ef89db00f3a568fec4c93f211a55e2c5bffdd5cb21",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 48,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-da-banderazo-a-plataformas-maritimas-en-dos-bocas-petroleo-y-energia-nunca-mas-al-servicio-de-intereses-ajenos-dice/",
+          "title": "Sheinbaum da banderazo a plataformas marítimas en Dos Bocas; petróleo y energía, nunca más al servicio de intereses ajenos, dice",
+          "excerpt": "Desde Tabasco, la titular del Ejecutivo, destacó la soberanía energética del país",
+          "publishedAt": "2026-11-28T19:08:36.000Z",
+          "contentKind": "news",
+          "id": "866c0816bdcc7166701c4af834e4412103fd284f9a8c32fb176561db7f0d65c6",
+          "contentHash": "7c7b00f2577ccadb951fa5bdef9a5629e48aec1e2c70bc7b61403c9c159c8fca",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 56,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/exhortan-al-pan-a-garantizar-paridad-de-genero-en-candidaturas-municipales-mujeres-aspirantes-piden-estrategia-inmediata/",
+          "title": "Exhortan al PAN a garantizar paridad de género en candidaturas municipales; mujeres aspirantes piden estrategia inmediata",
+          "excerpt": "Mujeres panistas que aspiran a candidaturas acusaron que hasta ahora Acción Nacional no cuenta con una estrategia definida para empoderarlas",
+          "publishedAt": "2026-11-28T18:45:59.000Z",
+          "contentKind": "news",
+          "id": "789cac308e62d0649347ceba03addf9c2c33212612ed4121be85f8716926d7e4",
+          "contentHash": "ac78d7a47f2f2b75201bfc65bf930a2956c2bbff727f67152abc3a3f388a9c48",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/profepa-busca-repatriar-a-26-tortugas-traficadas-desde-mexico-a-paises-bajos-ejemplares-estaban-envueltos-en-cinta-adhesiva/",
+          "title": "Profepa busca repatriar a 26 tortugas traficadas desde México a Países Bajos; ejemplares estaban envueltos en cinta adhesiva",
+          "excerpt": "La autoridad ambiental informó que las especies fueron halladas en el equipaje de un sujeto, quien finamente fue detenido en dicho país",
+          "publishedAt": "2026-11-28T18:04:20.000Z",
+          "contentKind": "news",
+          "id": "71d8b37e2f4e8c4976b2da9a6b7233d2d3b93c04894a00ccbe70a18d86097e1d",
+          "contentHash": "0d23436ccd0346088f8f5fd450da51767a18689728b625337d5a4c9abebe2ccf",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 28,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/marx-arriaga-acusa-a-la-sep-de-recurrir-a-triquinuelas-para-desacreditarlo-arremete-contra-mario-delgado/",
+          "title": "Marx Arriaga acusa a la SEP de recurrir a \"triquiñuelas\" para desacreditarlo; arremete contra Mario Delgado",
+          "excerpt": "El exdirector de Materiales Educativos aseguró que la SEP \"lava la cara de algunos\" y \"ensucia la de otros\"",
+          "publishedAt": "2026-11-28T18:03:12.000Z",
+          "contentKind": "news",
+          "id": "7437dd53cfbf813c73b8081fcf0cde696597b71b1cc6f68675dfa2b1b4893aaf",
+          "contentHash": "3274e6beb95b179224d3b18568a4772d0873aa959852098e293a544f1d7ce157",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/detienen-en-queretaro-a-chefona-lider-de-organizacion-ligada-al-trafico-de-personas-de-brasil-a-eu-operaba-con-documentos-falsos/",
+          "title": "Detienen en Querétaro a \"Chefona\", líder de organización ligada al tráfico de personas de Brasil a EU; operaba con documentos falsos",
+          "excerpt": "También fueron detenidos en Querétaro y Baja California otros tres integrantes de la misma célula delictiva",
+          "publishedAt": "2026-11-28T17:48:06.000Z",
+          "contentKind": "news",
+          "id": "d249d07b581c5bcb7e65f82316a1a42c1e215720fb2511db570c267dd9c76fe9",
+          "contentHash": "aa9a2253eda587e1ec6788b334cb3a3562db625ad9c72bb4503309020baf593b",
+          "countries": [
+            "BR",
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 28,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/reanudan-audiencia-contra-el-chapo-isidro-en-el-altiplano-este-sabado-definen-si-es-vinculado-por-delincuencia-organizada/",
+          "title": "Reanudan audiencia contra \"El Chapo Isidro\" en el Altiplano; este sábado definen si es vinculado por delincuencia organizada",
+          "excerpt": "Fausto Isidro Meza Flores, \"El Chapo Isidro\", es identificado como líder del Cártel de Guasave y heredero de \"Los Beltrán Leyva\"",
+          "publishedAt": "2026-11-28T17:19:29.000Z",
+          "contentKind": "news",
+          "id": "c2e291cb6a4b3321ed219eb92d3c6eacd71f0ccf9aee8ce69a411aff4eb76d5d",
+          "contentHash": "9600a671beeda53710085102781e36d72efb30325479be9a1aa586d0b26e51df",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        }
+      ],
+      "first20Items": [
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/no-respondo-a-provocaciones-sheinbaum-opina-sobre-peticion-de-exjefe-de-la-dea-de-extraditar-a-rocha-y-al-chapo-isidro/",
+          "title": "\"No respondo a provocaciones\"; Sheinbaum opina sobre petición de exjefe de la DEA de extraditar a Rocha y al \"Chapo Isidro\"",
+          "excerpt": "La Presidenta insistió en que cualquier solicitud de extradición debe contar con elementos probatorios",
+          "publishedAt": "2026-11-30T15:50:41.000Z",
+          "contentKind": "news",
+          "id": "cef762d6c2a380348111a4188a7f5f9e4cc0f85a3b1611ea11089f51901bf7cb",
+          "contentHash": "764066983f7a784f804f2bcfd40a95fb1523e820657edb68305dee7d590f584a",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-mexico-respeta-resultados-electorales-en-espana-garantiza-continuidad-de-relacion-bilateral/",
+          "title": "Sheinbaum: México respeta resultados electorales en España; garantiza continuidad de relación bilateral",
+          "excerpt": "La Presidenta dijo que es una decisión autónoma de autodeterminación del pueblo español",
+          "publishedAt": "2026-11-30T15:46:08.000Z",
+          "contentKind": "news",
+          "id": "b3c9e464c21e4b4c92074e899c93869fe64c868c3c6159e46df30f4de5e88b32",
+          "contentHash": "6b1643168cb46b0a98cb279580c9eb96cf36068c9b10370b759324669be0c631",
+          "countries": [
+            "MX",
+            "ES"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 58,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-rechaza-vision-de-guerra-contra-el-narco-en-su-gobierno-destaca-reduccion-de-delincuencia-organizada/",
+          "title": "Sheinbaum rechaza \"visión de guerra\" contra el narco en su gobierno; destaca reducción de delincuencia organizada",
+          "excerpt": "",
+          "publishedAt": "2026-11-30T15:17:39.000Z",
+          "contentKind": "news",
+          "id": "7119ddf4de52255decd3b3674b1d224e04401d45c303bd02c80e8511bec842aa",
+          "contentHash": "d9a042678729bb67dbfae2cc58781e162838a8743a8389448c4d978431100f6b",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 28,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/la-mananera-de-sheinbaum-30-de-noviembre-minuto-a-minuto/",
+          "title": "La mañanera de Sheinbaum, 30 de noviembre, minuto a minuto",
+          "excerpt": "Sigue lo más relevante de la conferencia matutina de la Presidenta de México",
+          "publishedAt": "2026-11-30T13:24:06.000Z",
+          "contentKind": "news",
+          "id": "b9e96c41098c92213a6d88450bd3a8cedaabc9d43be632c2da06541663c2e6f7",
+          "contentHash": "284fd2e580584e2df49dba67b464e750c958abd095c066676facc7c18121e78a",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/gobierno-federal-activa-protocolos-de-revision-tras-sismo-con-epicentro-en-chiapas-realizan-evaluacion-preliminar-de-la-zona/",
+          "title": "Gobierno federal activa protocolos de revisión tras sismo con epicentro en Chiapas; realizan evaluación preliminar de la zona",
+          "excerpt": "La CNPC exhortó a la ciudadanía a mantener la calma y seguir las medidas preventivas de autocuidado para salvaguardar su integridad",
+          "publishedAt": "2026-11-30T14:57:27.000Z",
+          "contentKind": "news",
+          "id": "24016ea892480a497def1aafb0e41c23d4cdcb1f582ee3a491984c6a83eb929a",
+          "contentHash": "85daf73c342dc82f836ef1b31de5c901d5ce57b4ac1ff9ab532aeb47eb26c07f",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 28,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/caen-10-integrantes-de-los-chapitos-incluido-el-doctor-lider-de-celula-los-acusan-de-homicidio-extorsion-y-narcotrafico/",
+          "title": "Caen 10 integrantes de “Los Chapitos”, incluido “El Doctor”, líder de célula; los acusan de homicidio, extorsión y narcotráfico",
+          "excerpt": "García Harfuch detalló que a este grupo se le vincula con hechos que han generado violencia en Mazatlán",
+          "publishedAt": "2026-11-30T13:31:29.000Z",
+          "contentKind": "news",
+          "id": "cb080a5b1e9068ab573987a2286cb45b219c999bf4f92bffd459ade8e8822c66",
+          "contentHash": "c00d01a1ade1ccab07dcff672bc76455a95aa40ffe0621359df5df030124033f",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/frenar-la-economia-afectaria-a-muchos-jovenes/",
+          "title": "“Frenar la economía afectaría a muchos jóvenes”",
+          "excerpt": "Controlar la inflación con esta medida les impediría alcanzar mejores niveles de vida, considera el rector de la UNAM",
+          "publishedAt": "2026-11-30T12:22:51.000Z",
+          "contentKind": "news",
+          "id": "6e60ffe736903de5988f2281175b1b3c6debbbca391e0d85e79b8a57eb1fa7e5",
+          "contentHash": "3323f26caa05c48e241d19b6b5987e1cd05277d561960282e8bc5c82bb198048",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/abogan-por-condiciones-de-medicos-residentes/",
+          "title": "Abogan por condiciones de médicos residentes",
+          "excerpt": "Se trata de una propuesta de la diputada Nora Yessica Merino Escamilla para adicionar diversas disposiciones de la Ley Federal del Trabajo",
+          "publishedAt": "2026-11-30T12:15:50.000Z",
+          "contentKind": "news",
+          "id": "361e49878a1e3ec6b9c3a785a3d3a909fe475b9caeb94128af886e1f8549777a",
+          "contentHash": "a648d76b7360c67f53fc78957254c8ecdb0b864d2222e31fc5998872af117f0c",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/oposicion-solo-tiene-odio-csp/",
+          "title": "Oposición sólo tiene odio: CSP",
+          "excerpt": "La 4T, en cambio, tiene puro amor al pueblo, afirma; programa de vivienda jala economía, dice",
+          "publishedAt": "2026-11-30T12:02:19.000Z",
+          "contentKind": "news",
+          "id": "694ed5940a3159a92375de03c6a1218441d6af7ce7b3fd40ad83268c9ae2c07a",
+          "contentHash": "e7b64e2ae76ac5d0e6a88786812843bec6d19406df28af26bc41a2360183b1df",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": true
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/aclaran-convenio-de-colaboracion-con-el-ine/",
+          "title": "Aclaran convenio de colaboración con el INE",
+          "excerpt": "Carta",
+          "publishedAt": "2026-11-30T11:00:00.000Z",
+          "contentKind": "news",
+          "id": "0ff7ff6132188497fc5a68e29c9b48aac38cfcb509b36ff6e74ca882d82c4155",
+          "contentHash": "c6e32ab8a6fedd296b9d9ec0eacba9dde64ce2694d93e32072c9049b479dd35b",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/las-balas-y-no-los-votos-decidiran-el-resultado-alvarez-maynez/",
+          "title": "“Las balas, y no los votos, decidirán el resultado”: Álvarez Máynez",
+          "excerpt": "No habrá piso parejo en 2027 para los partidos de oposición, sumado a la creciente participación del crimen organizado en los comicios, que decidirá con balas y no votos el resultado, subraya",
+          "publishedAt": "2026-11-30T09:11:10.000Z",
+          "contentKind": "news",
+          "id": "608af8d51e436352d7e67c2c649b0540d82c6698ec306b8b77e8606dfd6790eb",
+          "contentHash": "14842a9c1fb6a6fdfa0d82f68472ffa27f0dd0954efec8348089c46b73d30c66",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/medio-millon-de-homicidios-dolosos-en-20-anos/",
+          "title": "Medio millón de homicidios dolosos, en 20 años; México arrastra el costo de la guerra contra el narcotráfico",
+          "excerpt": "México suma 536 mil 627 homicidios dolosos desde 2006. Esta cifra refleja el fracaso de las estrategias de seguridad pese a la alternancia política en el poder y ha causado daños irreparables al país, coinciden especialistas",
+          "publishedAt": "2026-11-30T09:00:00.000Z",
+          "contentKind": "news",
+          "id": "5f58727c235618506878bc1567d28c5db2bba210e7f192b82e86fd9cee7bf082",
+          "contentHash": "4ee1f6eadd6a141f142b57ab60ece0d471764a8d376a2d94217a12c2e2f0ae75",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 58,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/el-sol-y-sombra-los-decapitados-que-anunciaron-terror-y-barbarie-el-episodio-que-marco-la-antesala-de-la-guerra-contra-el-narco/",
+          "title": "El Sol y Sombra: los decapitados que anunciaron terror y barbarie; el episodio que marcó la antesala de la guerra contra el narco",
+          "excerpt": "En la madrugada del miércoles 6 de septiembre de 2006 la noticia empezó a correr como pólvora: las cabezas de cinco personas habían sido tiradas en un centro nocturno de la ciudad de Uruapan, Michoacán.",
+          "publishedAt": "2026-11-30T08:51:02.000Z",
+          "contentKind": "news",
+          "id": "840f71ac8516d841c173c51ba1443eaa97aace8e2daf874dff45ea8b43948d25",
+          "contentHash": "902a611135554a2f37e30e080766d7fa5b756916f80a9620855a3379ffebb24e",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 10,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/frente-frio-9-y-vaguada-avanzan-sobre-mexico-alertan-por-lluvias-intensas-frio-y-evento-de-norte/",
+          "title": "Frente frío 9 y vaguada avanzan sobre México; alertan por lluvias intensas, frío y evento de Norte",
+          "excerpt": "El Servicio Meteorológico Nacional dio a conocer detalles acerca de temperatura, vientos y lluvias",
+          "publishedAt": "2026-11-30T08:06:22.000Z",
+          "contentKind": "news",
+          "id": "af11fa72525a49cf9948de585f26314ee07ea182d0d530b47f6632d9d4517c89",
+          "contentHash": "47cf16816d17fe4fc6fa4d00f7b5d4ba36da7d0f763fd8883bf0386b7fd6cabb",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/preven-sesion-rispida-en-el-ine-busca-mantener-criterio-de-sobrerrepresentacion/",
+          "title": "Prevén sesión ríspida en el INE; busca mantener criterio de sobrerrepresentación",
+          "excerpt": "El proyecto llegará al máximo órgano de dirección del instituto después de haber sido aprobado el viernes en la Comisión de Prerrogativas y Partidos Políticos",
+          "publishedAt": "2026-11-30T07:40:11.000Z",
+          "contentKind": "news",
+          "id": "74a9347666cfd59d8e55dfb880e2f55a88e710ecd9b02a8675dc10a82794f596",
+          "contentHash": "25193fe733d3707e61745a32fcbec857482d6438c08668274095c56d8507f59e",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/exigen-a-ine-modificar-la-asignacion-de-pluris/",
+          "title": "Exigen a INE modificar la asignación de pluris",
+          "excerpt": "Exconsejeros electorales, ministros y académicos temen que los actuales criterios favorezcan la mayoría oficialista en el Congreso; respeto a las reglas de la democracia, pide Morena",
+          "publishedAt": "2026-11-30T07:33:32.000Z",
+          "contentKind": "news",
+          "id": "227ab51bd12d551a46e6106c5baa70207a75efd95516bd574af4e216c0d6b654",
+          "contentHash": "ccc5cd827cdf12172a75a64ce1cd5bcde581135962d4b4535075e56f39dd8be9",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/en-union-forzada-una-de-cada-tres-mujeres/",
+          "title": "En unión forzada, una de cada tres mujeres",
+          "excerpt": "En México, 76% carece de ahorros y 41% no podría cubrir sus gastos básicos “si perdiera el respaldo económico”, según una encuesta",
+          "publishedAt": "2026-11-30T07:04:26.000Z",
+          "contentKind": "news",
+          "id": "532cee606e590166aa85bddbdc2977403baf1c0fc2d47ac287994a8897872b94",
+          "contentHash": "ea3c3f4097d051df727fad7318c1658a00093d7bf72a942a08d30b26772d35d9",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 30,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/exconsejeros-del-ine-y-juristas-piden-frenar-sobrerrepresentacion-llaman-a-respetar-la-voluntad-popular/",
+          "title": "Exconsejeros del INE y juristas piden frenar sobrerrepresentación; llaman a respetar la voluntad popular",
+          "excerpt": "Los firmantes exhortaron al Consejo General a no ratificar criterios que, consideran, favorecen la sobrerrepresentación de Morena y sus aliados",
+          "publishedAt": "2026-11-30T03:07:42.000Z",
+          "contentKind": "news",
+          "id": "000d161115ac6b1b94f13f9fcb6c88048f144269a30011eac9aab76d26281f88",
+          "contentHash": "d7a3aecc069a277d91318e4f02a729a409a3a3141ada98fc3fc7b39d95cc8749",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/sentencian-a-8-anos-de-prision-a-hombre-por-portar-arma-de-uso-exclusivo-del-ejercito-fue-detenido-en-nuevo-leon/",
+          "title": "Sentencian a 8 años de prisión a hombre por portar arma de uso exclusivo del Ejército; fue detenido en Nuevo León",
+          "excerpt": "El hombre fue detenido a bordo de una camioneta sin placas, donde también encontraron equipo táctico y 363 casquillos percutidos",
+          "publishedAt": "2026-11-30T02:54:30.000Z",
+          "contentKind": "news",
+          "id": "af62e23dc206ec7c1f62198845d131dd99032b278b257e829514ed58d2f9aced",
+          "contentHash": "40d9ea221134e0c43e91f099261fdbf2a14279ff3814a8c772de53caf9cf6af4",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 34,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "el-universal-national",
+          "url": "https://www.eluniversal.com.mx/nacion/grupo-radio-centro-anuncia-programa-contra-abuso-infantil-tras-denuncia-de-ximena-santaolalla-suma-a-organizaciones-civiles/",
+          "title": "Grupo Radio Centro anuncia programa contra abuso infantil tras denuncia de Ximena Santaolalla; suma a organizaciones civiles",
+          "excerpt": "La empresa prevé presentar las líneas de acción antes del 15 de diciembre e iniciar su implementación en enero de 2027",
+          "publishedAt": "2026-11-30T01:32:45.000Z",
+          "contentKind": "news",
+          "id": "564c6db5b618d2bc3ccda2b4c4f2d4b26c207588576376ec33a8167b97417385",
+          "contentHash": "f06a488c1f9585b87644c5ba67df33f1ac10d1a16f18c5c0dde7f5665cc81e59",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        }
+      ]
+    },
+    {
+      "id": "no-mx-reforma",
+      "auditId": "no-mx-reforma-nacional",
+      "section": "nacional",
+      "url": "https://www.reforma.com/rss/nacional.xml",
+      "available": 10,
+      "first20": 10,
+      "first60": 10,
+      "truncated20": false,
+      "extraAfter20": [],
+      "first20Items": [
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/provocacion-pedir-entrega-de-rocha-y-chapo-isidro-csp/ar3324241",
+          "title": "Provocación, pedir entrega de Rocha y 'Chapo Isidro'.- CSP",
+          "excerpt": "Sheinbaum calificó de provocación la petición del ex director interino de la DEA para que Mexico entregue a EU a Rocha y al 'Chapo Isidro'.",
+          "publishedAt": "2026-11-30T15:29:53.000Z",
+          "contentKind": "news",
+          "id": "0076276209fb91eb81591a83c6174fa7c0786ef00f1c5b5fe314750a6daa4c30",
+          "contentHash": "921f472c6da936f52950fd1308e14fffe06a75b77827741c6b13ac718e67400d",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 10,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/ni-catearon-casa-de-taddei-ni-saben-si-salio-del-pais/ar3324231",
+          "title": "Ni catearon casa de Taddei, ni saben si salió del País",
+          "excerpt": "CSP dijo que la FGR no cateó la casa de Guadalupe Taddei y aseguró que no tienen conocimiento de si la ex presidenta del INE dejó el País.",
+          "publishedAt": "2026-11-30T15:19:45.000Z",
+          "contentKind": "news",
+          "id": "793b9552faf41d1a98d6b8c3e53af4c2143402fc30739fcc6a0f6cb55283901b",
+          "contentHash": "cfad6093d3ea1baf3ede788566ab39292ac79cbc5ba22ea0bc2b3163e6acfc41",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/reportan-danos-en-viviendas-e-iglesias-en-altos-de-chiapas/ar3324228",
+          "title": "Reportan daños en viviendas e iglesias en Altos de Chiapas",
+          "excerpt": "Habitantes y bomberos reportan daños en viviendas e iglesias en Zinacantán y San Andrés Larráinzar tras el sismo de magnitud 6.8 en Chiapas.",
+          "publishedAt": "2026-11-30T15:20:18.000Z",
+          "contentKind": "news",
+          "id": "a00b26af41670fb89cb927ca30901b404856c7d988a956f37791b6a0bb20b369",
+          "contentHash": "9ec635e8faa5be70d566c7830eae7cf5a5bc19209d984bd8c5eeac575d3347d2",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/descartan-que-triunfo-de-derecha-afecte-relacion-con-espana/ar3324222",
+          "title": "Descartan que triunfo de derecha afecte relación con España",
+          "excerpt": "Claudia Sheinbaum descartó que el triunfo de la derecha en las elecciones generales de España afecte las relaciones diplomáticas con México.",
+          "publishedAt": "2026-11-30T15:05:44.000Z",
+          "contentKind": "news",
+          "id": "72b1109c5d7938f9200e518d65ab64b3acb588c44ea220fafeaa5772ecb49dca",
+          "contentHash": "2c317cff0acd17617c4853454298f830c84e29537f98599d000def2daea6f3a6",
+          "countries": [
+            "MX",
+            "ES"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 18,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/para-operaciones-refineria-de-salina-cruz-tras-sismo/ar3324218",
+          "title": "Para operaciones refinería de Salina Cruz tras sismo",
+          "excerpt": "La Refinería de Salina Cruz, Oaxaca, paró de manera preventiva sus operaciones luego del sismo de 6.8 de esta mañana, informó Pemex.",
+          "publishedAt": "2026-11-30T15:04:23.000Z",
+          "contentKind": "news",
+          "id": "4fd028873d9e16946d094f26260d291f71ac675a0b1ff4d4a606d50735e411d6",
+          "contentHash": "4ec72615535f8a72c378b505c7c556f57505099983144edf43729aa989023e08",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 36,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/rechaza-84-7-de-maestros-reparto-discrecional-de-plazas/ar3324219",
+          "title": "Rechaza 84.7% de maestros reparto discrecional de plazas",
+          "excerpt": "El 84.7% de maestros consultados por SEP rechazó regresar al reparto discresional de plazas y se pronunció por valoración de conocimientos.",
+          "publishedAt": "2026-11-30T14:50:49.000Z",
+          "contentKind": "news",
+          "id": "522873222556c8a0451733104ca8208ea85166ba97362eff2d53b19cfc56efc7",
+          "contentHash": "1f0e6ba933ea3637ca56614fd184a1255d952b961f7182ca010054dd6d318c14",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/detienen-en-mazatlan-a-operador-de-los-chapitos/ar3324212",
+          "title": "Detienen en Mazatlán a operador de Los Chapitos",
+          "excerpt": "Autoridades detuvieron en Mazatlán, Sinaloa, a 'El Doctor', presunto operador de célula de Los Chapitos ligada a homicidios y extorsiónes.",
+          "publishedAt": "2026-11-30T14:42:36.000Z",
+          "contentKind": "news",
+          "id": "e99409717f60f90ccba38e494aeea6c88b818c8407e08c64737f75c66bd0e0c8",
+          "contentHash": "bec33af3099246ef6657bf95c4198c5471923e5a37f82dd67daf5c729c09f3f9",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 10,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/reivindica-csp-subsidios-millonarios-a-combustibles/ar3324208",
+          "title": "Reivindica CSP subsidios millonarios a combustibles",
+          "excerpt": "Sheinbaum reivindicó los subsidios millonarios a gasolinas y diésel, al asegurar que permitieron contener alzas de precios de combustibles.",
+          "publishedAt": "2026-11-30T14:32:43.000Z",
+          "contentKind": "news",
+          "id": "76204544221c202e85712855a12b6784b05c42ae168b9b759168895d3cfdd4eb",
+          "contentHash": "a6f9f35b136b219c7d06a4df234ac0dcf8591e07d0065e06d38acee16bebb185",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 10,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/evaluan-en-chiapas-tras-sismo-de-6-8/ar3324202",
+          "title": "Evalúan en Chiapas tras sismo de 6.8",
+          "excerpt": "El Gobernador de Chiapas, Eduardo Ramírez, informó que están evaluando con Protección Civil la situación en el estado, tras el sismo de 6.8.",
+          "publishedAt": "2026-11-30T14:23:08.000Z",
+          "contentKind": "news",
+          "id": "a07910bd8b2135352d0b8ea6f94beb5ef914c3aa4cf80cf5298ce4fcdf27ad78",
+          "contentHash": "b0e4f145067360cfcce5199c3210d4d0c06c09775bf9f6a87f75ede7ff2dfa7d",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 28,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/ganan-las-diatribas-ante-debate-juridico/ar3324130",
+          "title": "Ganan las diatribas ante debate jurídico",
+          "excerpt": "A menos de año y medio, la nueva Corte enfrenta fricciones y pleitos entre ministros que opacan el debate jurídico, según especialistas.",
+          "publishedAt": "2026-11-30T11:02:36.000Z",
+          "contentKind": "news",
+          "id": "bcbfe9fddf502558cfd8f82d75a1bad3e180246e6962b1a4c08d7c7978d6db87",
+          "contentHash": "c6ec2650fc3912f7770d5ab425befb601c1dc89144d17f7aeb1238e1c5b1cb01",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        }
+      ]
+    },
+    {
+      "id": "no-mx-reforma",
+      "auditId": "no-mx-reforma-negocios",
+      "section": "negocios",
+      "url": "https://www.reforma.com/rss/negocios.xml",
+      "available": 10,
+      "first20": 10,
+      "first60": 10,
+      "truncated20": false,
+      "extraAfter20": [],
+      "first20Items": [
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/temen-desaparicion-de-clusters-en-nl/ar3324066",
+          "title": "Temen desaparición de clusters en NL",
+          "excerpt": "Alertan que ante falta del apoyo económico del Gobierno estatal, al menos media docena de clusters industriales temen su desaparición.",
+          "publishedAt": "2026-11-30T11:02:28.000Z",
+          "contentKind": "news",
+          "id": "d88425e25b62490cfdacfd17f0864e72e8aaeed089a77fe79e9b12e84a45ca70",
+          "contentHash": "4c1318eb591ffb2f22549fdeaa0e8227cce32ca286def29c247b89d1f7a6f492",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/venderia-nissan-planta-de-aguascalientes-a-vinfast/ar3324247",
+          "title": "Vendería Nissan planta de Aguascalientes a VinFast",
+          "excerpt": "Nissan y Mercedes-Benz planean vender a la automotriz vietnamita VinFast la planta que operaban en Aguascalientes por unos 370 mdd.",
+          "publishedAt": "2026-11-30T15:50:08.000Z",
+          "contentKind": "news",
+          "id": "9eb79eb9c5e963f20d3bc206a3eae3272d67d2fa3249b28b10bfa47c7d68b267",
+          "contentHash": "a3f3cb01355af962f3f011e13e88ec4f08d0eef834849c5ac96d3d8941566fdb",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/retoma-peso-bajas-se-vende-dolar-en-19-77/ar3324201",
+          "title": "Retoma peso bajas; se vende dólar en $19.77",
+          "excerpt": "El tipo de cambio se negocia en $19.77 por dólar, con un descenso del 0.76% para la moneda mexicana frente al cierre del viernes.",
+          "publishedAt": "2026-11-30T14:17:07.000Z",
+          "contentKind": "news",
+          "id": "68decec23ddd0618639a74d8ad859a60d80817a1118492b21720eaad8b4509c5",
+          "contentHash": "6a9fa4df9e5cc830e87bfda293b3abd09f151c6c6bd9e1596f0f5b4d59940eaf",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 30,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/salen-en-octubre-892-mdp-de-capitales/ar3324074",
+          "title": "Salen en octubre 892 mdp de capitales",
+          "excerpt": "En octubre se registró la salida de capitales por 892 mdp en la tenencia de valores gubernamentales por residentes en el extranjero.",
+          "publishedAt": "2026-11-30T11:02:27.000Z",
+          "contentKind": "news",
+          "id": "ef64bc462cae3b6b70825d2c7d4d866cc0a5e02e1c10a9d4b912619ca5291f38",
+          "contentHash": "7abe91d03cd1a41d2eac338803a5257d2425cd45a0085e14299adbf257170a96",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/sube-en-nl-a-23-empleo-precario/ar3324117",
+          "title": "Sube en NL a 23% empleo precario",
+          "excerpt": "En Nuevo León sube 23% empleo en condiciones críticas de ocupación, según el Inegi.",
+          "publishedAt": "2026-11-30T11:02:27.000Z",
+          "contentKind": "news",
+          "id": "ba2885d570fbf60116437ec0d708feeec68a15b0072bac733a23ecc59009d67c",
+          "contentHash": "cb1d96582eef5f1f9b4ff86f9832ee3c04f790d99edadddf275382a8934bbdae",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 22,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/estarian-spacex-y-tesla-cerca-de-alcanzar-acuerdo-de-fusion/ar3324180",
+          "title": "Estarían SpaceX y Tesla cerca de alcanzar acuerdo de fusión",
+          "excerpt": "SpaceX y Tesla, dirigidas por Elon Musk, podrían alcanzar un acuerdo de fusión antes de que termine el año, informó The Wall Street Journal.",
+          "publishedAt": "2026-11-30T13:09:54.000Z",
+          "contentKind": "news",
+          "id": "a870d246b17c316429e9bfd63c48441b63368d0aa1f3b93912f5d196681be326",
+          "contentHash": "6266b5080cb203df0865b375954fdfd8e95115b6802bcc62cfa3a238b2070006",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/cae-15-obra-en-nl/ar3324072",
+          "title": "Cae 15% obra en NL",
+          "excerpt": "En septiembre, el valor total de la construcción de obras localizadas en NL cayó 14.7%, a 6,206 mdp, respecto al mismo mes de 2025.",
+          "publishedAt": "2026-11-30T11:02:28.000Z",
+          "contentKind": "news",
+          "id": "38b7139d4c41db618e2cf1e0406d41b1da64b6ba102805eef6ac63d7a4691acf",
+          "contentHash": "8cdf96f879b59de47a8abbdbe49a0749a3acfb41a453e0a654b1230d5c30c2a8",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/sera-gradual-en-2027-eliminacion-de-efectivo-en-gasolineras/ar3323448",
+          "title": "Será gradual en 2027 eliminación de efectivo en gasolineras",
+          "excerpt": "Pago en efectivo en gasolineras y casetas no será eliminado el 18 de diciembre y habrá plan para que sea gradual en 2027, aclaró Hacienda.",
+          "publishedAt": "2026-11-28T19:57:20.000Z",
+          "contentKind": "news",
+          "id": "dbe40d4828ebadde5023b17f001a114f6c2fee6d3041975290a62fe123dd390b",
+          "contentHash": "d5b87ac6adbcb56462182cd4e62f3559e3e14eb52cbed7be879eea8b2ebd486b",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/pide-amis-para-vejez-mecanismo-de-ahorro/ar3324010",
+          "title": "Pide AMIS para vejez mecanismo de ahorro",
+          "excerpt": "AMIS propone crear un mecanismo de ahorro desde la juventud para ayudar a pagar gastos médicos mayores en la vejez.",
+          "publishedAt": "2026-11-30T11:02:28.000Z",
+          "contentKind": "news",
+          "id": "ac1cbb7d4db7cc7103d21ed8c9ba21392ace8f955c86d05b5ed29c2d00af6496",
+          "contentHash": "c8b37cb336c61bcbe5603a54b503f0e389fb4417f1e23b674c04f81c06c76985",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "no-mx-reforma",
+          "url": "https://www.reforma.com/inician-mercados-de-eu-semana-con-ganancias/ar3324213",
+          "title": "Inician mercados de EU semana con ganancias",
+          "excerpt": "El Nasdaq subía un 0.7%, liderado por Tesla y Anthropic, mientras que el S& P 500 y Dow Jones avanzaban un 0.5%.",
+          "publishedAt": "2026-11-30T14:45:22.000Z",
+          "contentKind": "news",
+          "id": "02a181ea6cabf37485f45e4ffd86a40423daee7d2802a6fa81b21cb7f2d81050",
+          "contentHash": "93d7e80999b60aed113b3b2f6e8f7c2a3f108263346d442942dc7b1fbb210b96",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        }
+      ]
+    },
+    {
+      "id": "la-jornada-politica",
+      "auditId": "la-jornada-politica-economia",
+      "section": "economia",
+      "url": "https://www.jornada.com.mx/rss/economia.xml",
+      "available": 12,
+      "first20": 12,
+      "first60": 12,
+      "truncated20": false,
+      "extraAfter20": [],
+      "first20Items": [
+        {
+          "sourceId": "la-jornada-politica",
+          "url": "https://www.jornada.com.mx/2026/11/30/economia/021n1eco?partner=rss",
+          "title": "Suben salarios y producción en empresas de México que usan IA: estudio",
+          "excerpt": "La adopción de la inteligencia artificial en la manufactura en el país está generando un impacto económico positivo y medible en las empresas que deciden implementarla, de acuerdo con un estudio del Centro México Digital.",
+          "publishedAt": "2026-11-30T08:35:57.000Z",
+          "contentKind": "news",
+          "id": "a4e6d8fe5a9dcb1a27e6648b488aff978863b2aa3a003bb32f7a72965a63dd4e",
+          "contentHash": "da5fd7d0e0b5f8f1fce404c433f01cf0e81292e45696de9c71201ece515bf71e",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 56,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "la-jornada-politica",
+          "url": "https://www.jornada.com.mx/2026/11/30/economia/019n2eco?partner=rss",
+          "title": "Restringen circulación de camiones pesados por vacaciones",
+          "excerpt": "Para limitar el tránsito del transporte de carga pesada, con el fin de proteger a los vacacionistas que viajan en este periodo de fin de año por los caminos y puentes federales, la Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) anunció los horarios en los que deberá circular el transporte de carga pesada y las grúas industriales.",
+          "publishedAt": "2026-11-30T08:35:57.000Z",
+          "contentKind": "news",
+          "id": "44ba480e69b2aeb7f1a0e76ea8c978ca6996650766dae5d33565ddb47a2509ab",
+          "contentHash": "79f29b1e727b8cf65c38035ff917a6543c559f1eb164ecf70c4a8fe112375140",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "la-jornada-politica",
+          "url": "https://www.jornada.com.mx/2026/11/30/economia/021n2eco?partner=rss",
+          "title": "Se desploma 50% el token de criptomonedas de Trump",
+          "excerpt": "El token de criptomoneda emitido por World Liberty Financial, respaldada por el presidente de Estados Unidos, Donald Trump, perdió 50 por ciento de su valor de la noche a la mañana, lo que supone un duro golpe para los inversionistas tras meses de pérdidas.",
+          "publishedAt": "2026-11-30T08:35:57.000Z",
+          "contentKind": "news",
+          "id": "3b8de9c32489ffcaaf7a14ab7939c7e9c0feef0b0688fd9260906658f2da4ce6",
+          "contentHash": "639608ef6e03a25c190db6788acca6f05d4b6e85ca88132984b5a04cf742eb3c",
+          "countries": [
+            "US"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "la-jornada-politica",
+          "url": "https://www.jornada.com.mx/2026/11/30/economia/020n1eco?partner=rss",
+          "title": "Proyectan estabilidad macroeconómica para países de AL en 2027",
+          "excerpt": "Los países latinoamericanos deberían mantener una estabilidad macroeconómica general en 2027 en medio de los altos precios de la energía, las difíciles condiciones financieras globales y el fenómeno de El Niño, lo que respalda la perspectiva sectorial “neutral” de la calificadora Fitch.",
+          "publishedAt": "2026-11-30T08:35:57.000Z",
+          "contentKind": "news",
+          "id": "92abd147a08e11601fefbbb4e115752c748b84507ec6881baf1554cb900d987f",
+          "contentHash": "f88d0c65e9f41fde84fb65b24c5e202bc6c76d9febd8ab4c6e8a91e71f92d7eb",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "la-jornada-politica",
+          "url": "https://www.jornada.com.mx/2026/11/30/opinion/008o1eco?partner=rss",
+          "title": "Enrique Galván Ochoa: Dinero",
+          "excerpt": "No es señal de buen agüero que el presidente Trump haya celebrado la derrota electoral de su homónimo Pedro Sánchez, con quien ha tenido algunos roces. El Partido Socialista Obrero Español (PSOE) sufrió un duro revés ante el bloque conservador. El Partido Popular y su candidato, Alberto Núñez Feijóo, de 65 años, podrán gobernar con el respaldo de Vox y la Unión del Pueblo Navarro (UPN), con una mayoría absoluta de 176 diputados. En los próximos días y semanas escucharemos análisis de expertos en política hispana y europea que intentarán explicar las causas y los efectos del ascenso de la derec",
+          "publishedAt": "2026-11-30T08:35:57.000Z",
+          "contentKind": "news",
+          "id": "9681965345c2b7a2e796d1018d5c8098a9f5aa9934de3aa98dbb651291ff6d1f",
+          "contentHash": "a7b83852e11a87ba35152185179ed691d2a08de2376ae0fcb535fc4e00f39559",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "la-jornada-politica",
+          "url": "https://www.jornada.com.mx/2026/11/30/economia/019n1eco?partner=rss",
+          "title": "Se supera en 16 estados la tasa nacional de informalidad laboral",
+          "excerpt": "La mitad de México registró una tasa de informalidad laboral superior a la nacional, la cual se ubicó en 55 por ciento de la población ocupada al cierre del tercer trimestre de 2026. Sin embargo, seis entidades federativas (Oaxaca, Chiapas, Guerrero, Hidalgo, Michoacán y Veracruz, alcanzaron el 75 por ciento en promedio de su población ocupada fiera de la ley laboral, según datos del Instituto Nacional de Estadística y Geografía (Inegi).",
+          "publishedAt": "2026-11-30T08:35:57.000Z",
+          "contentKind": "news",
+          "id": "774de794475b20d5305ff1dc4875addfb2a5702cc646bfac99df53470bc799f4",
+          "contentHash": "819ae36eb081d4fe1ee535106e88beae5cff5ed9690f9580cb560fa3b92d5627",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 16,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "la-jornada-politica",
+          "url": "https://www.jornada.com.mx/2026/11/30/economia/019a1eco?partner=rss",
+          "title": "León Bendesky: 300 años de Gulliver",
+          "excerpt": "Los Viajes de Gulliver, la célebre obra de Jonathan Swift, se publicó originalmente el 28 de octubre de 1726. El título completo es explícito: Viajes a varias naciones remotas del mundo, en cuatro partes. Por Lemuel Gulliver, primero cirujano y luego capitán de varios barcos.",
+          "publishedAt": "2026-11-30T08:35:57.000Z",
+          "contentKind": "news",
+          "id": "7711fbab0fd8ad7341e630fde85cbb8c1f048c4f9b9c11f5d1b75f9a087bc058",
+          "contentHash": "5d356f8bd9efe402524de908a90971cacb629ed01ece76057fb7c03c24f8dcaf",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "la-jornada-politica",
+          "url": "https://www.jornada.com.mx/2026/11/30/opinion/021o1eco?partner=rss",
+          "title": "David Márquez Ayala: Reporte económico",
+          "excerpt": "Con cifras preliminares para 2026 y corregidas para años anteriores, el INEGI ha dado a conocer el avance del PIB a septiembre del año, el cual presenta un incremento anualizado de 1.9%, resultante de tasas que van de menos a más en los tres trimestres: 0.2% en el primero, 2.2 en el segundo, y 3.3 en el tercero. En valor, el PIB se situó (anualizado) en 37 billones 679 mil 591 millones de pesos corrientes (gráfico 1) y su trayectoria indica un crecimiento real al cierre del año superior al 2.0%, tasa mayor a la pronosticada: SHCP 1.5, analistas del sector privado 1.4, y FMI 1.5%",
+          "publishedAt": "2026-11-30T08:35:57.000Z",
+          "contentKind": "news",
+          "id": "163d05b20fd3e86d6190cb9dcb77a208509e28137f87ec50de87db02f5512c1d",
+          "contentHash": "5277ba996b9c866ebc61bca4b2a5b950b481adb57832229984f489aa81e24c1d",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 38,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "la-jornada-politica",
+          "url": "https://www.jornada.com.mx/2026/11/30/economia/018n1eco?partner=rss",
+          "title": "Se disparan incentivos fiscales a fideicomisos de bienes raíces",
+          "excerpt": "El dinero que mueve la especulación inmobiliaria podría iniciar con los estímulos fiscales que el propio gobierno da a la inversión en fideicomisos para el desarrollo de inmuebles. De acuerdo con datos de la Secretaría de Hacienda y Crédito Público, este año se dejarán de ingresar 94 mil 400 millones de pesos debido a los programas de fomento a la inversión en este sector, un monto casi ocho veces más alto que el registrado en 2017.",
+          "publishedAt": "2026-11-30T08:35:57.000Z",
+          "contentKind": "news",
+          "id": "419fa8773e3069734823e44b3efe2b7e230d080a6d205e68e06e4e099256b63c",
+          "contentHash": "343042a4d36cd44e21511270b4fc0e4ba8a89f453e4cb6b260c56ec8f1466f0a",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "la-jornada-politica",
+          "url": "https://www.jornada.com.mx/2026/11/30/economia/018n2eco?partner=rss",
+          "title": "Sigue elevada la inflación en el precio de renta y venta de casas-habitación",
+          "excerpt": "Desde mediados de 2023, la inflación anual de la vivienda se ha mantenido alrededor de 1.3 puntos porcentuales por encima de su promedio previo a la pandemia, destacó el Banco de México. No obstante, el organismo estima que estas alzas cada vez sean más moderadas.",
+          "publishedAt": "2026-11-30T08:35:57.000Z",
+          "contentKind": "news",
+          "id": "24654630c3349e31e8efbb274a91ecd8368e27802b6a7f65ea68d433d5f43ee9",
+          "contentHash": "82d96fbc471fff67808d2874bfc945a682bf3eb05312398f1d48d8839ccd1282",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "held",
+            "score": 38,
+            "reason": "review_needed"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "la-jornada-politica",
+          "url": "https://www.jornada.com.mx/2026/11/30/economia/020n2eco?partner=rss",
+          "title": "Crece 5% producción de crudo en Latinoamérica y el Caribe",
+          "excerpt": "En julio de 2026, la producción de petróleo de América Latina y el Caribe fue de 306 millones de barriles, lo que representó un crecimiento anual de 5 por ciento y un incremento mensual del 1.7 por ciento, de acuerdo con la Organización Latinoamericana y Caribeña de Energía (Olacde).",
+          "publishedAt": "2026-11-30T08:35:57.000Z",
+          "contentKind": "news",
+          "id": "f4a5d53a620f64a626cd56e65679bbb5e4e574311c092f904061f79968b774ef",
+          "contentHash": "e74701f64a8529ac757960dae7c775de68a8c96862810c18a625fdec41847fee",
+          "countries": [],
+          "assessment": {
+            "status": "held",
+            "score": 0,
+            "reason": "country_uncertain_or_outside"
+          },
+          "alreadyStored": false
+        },
+        {
+          "sourceId": "la-jornada-politica",
+          "url": "https://www.jornada.com.mx/2026/11/30/opinion/020o1eco?partner=rss",
+          "title": "Carlos Fernández-Vega: México SA",
+          "excerpt": "Pues no: a Pedro Sánchez no le alcanzó para dar un Lulazo en las elecciones de ayer. Es inconcebible que las víctimas de las políticas ultraderechistas, de forma por demás masoquista, voten a favor de quienes lo único que les garantizan es la pérdida de derechos y, por medio de su sufragio, avalen el odio, la violencia, el clasismo, el racismo, la xenofobia, la represión y la corrupción. No cabe duda: el ADN franquista se enquistó en buena parte de los españoles, quienes consideran que con el enano gallego fascista “vivíamos mejor”.",
+          "publishedAt": "2026-11-30T08:35:57.000Z",
+          "contentKind": "news",
+          "id": "1c671b29f0e2cfe0b54a8320ad78fe88043d8d45db8ca97b5f9fff5c800c4553",
+          "contentHash": "244545719423d790f85d17e4e3424c856de776ae6b84f472178f955f03c9ca51",
+          "countries": [
+            "MX"
+          ],
+          "assessment": {
+            "status": "selected",
+            "score": 50,
+            "reason": "regional_topic"
+          },
+          "alreadyStored": false
+        }
+      ]
+    }
+  ]
+}

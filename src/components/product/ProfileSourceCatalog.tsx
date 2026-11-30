@@ -46,7 +46,10 @@ export function ProfileSourceCatalog({ home, language, interfaceLanguages, sourc
         return <section key={group.id} className="py-6" aria-labelledby={`source-group-${group.id}`}>
           <h2 id={`source-group-${group.id}`} className="mb-3 text-lg font-semibold">{group.label} <span className="ml-1 text-sm font-normal text-[var(--app-muted)]">{sources.length}</span></h2>
           <div className="divide-y divide-[var(--app-line)] border-y border-[var(--app-line)]">
-            {sources.map((source) => { const status=sourceStatus.find(status=>status.id===source.id); return <article key={source.id} className="grid min-w-0 gap-3 py-4 md:grid-cols-[minmax(0,1fr)_13rem]">
+            {sources.map((source) => {
+              const status=sourceStatus.find(status=>status.id===source.id);
+              const connected=source.publication!=="premium_locked" && status?.mode!=="paused" && status?.connected===true;
+              return <article key={source.id} className="grid min-w-0 gap-3 py-4 md:grid-cols-[minmax(0,1fr)_13rem]">
               <div className="min-w-0">
                 <h3 className="break-words text-sm font-semibold"><a href={source.url} target="_blank" rel="noopener noreferrer" className="inline-flex max-w-full items-start gap-2 hover:text-[var(--app-accent)]"><span>{source.name}</span><ExternalLink className="mt-0.5 h-3.5 w-3.5 shrink-0" /></a></h3>
                 <p className="mt-2 text-sm leading-6 text-[var(--app-soft)]">{source.purpose[language]}</p>
@@ -58,7 +61,7 @@ export function ProfileSourceCatalog({ home, language, interfaceLanguages, sourc
                 </details>
               </div>
               <div className="flex flex-col items-start gap-2 text-xs md:items-end md:text-right">
-                <span className={source.publication === "existing" ? "text-[var(--app-positive)]" : "text-[var(--app-muted)]"}>
+                <span className={connected ? "text-[var(--app-positive)]" : "text-[var(--app-muted)]"}>
                   {source.publication === "premium_locked" ? <span className="inline-flex items-center gap-1"><LockKeyhole className="h-3 w-3" />{t.sourcePremium}</span> : status?.mode==="paused" ? t.sourcePaused : status?.attention && !status.connected ? t.sourceUnavailable : status?.mode==="page" && status.connected ? t.sourcePageMonitor : status?.connected ? t.sourcePilotConnected : status ? t.sourceWaiting : source.publication === "existing" ? t.sourceExisting : t.sourceProposed}
                 </span>
                 {status?.attention && status.mode!=="paused" && <span className="text-[var(--app-muted)]">{t.sourcePilotLimited}</span>}

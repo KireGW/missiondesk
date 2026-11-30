@@ -30,12 +30,12 @@ export async function addWorkspaceFeed(accountId: string, preferences: PersonalP
       WHERE c.workspace_id=$1 AND c.policy_key=$2 AND c.content_hash=a.content_hash AND c.status='selected'
         AND a.published_at > now() - interval '7 days' AND a.published_at <= now() + interval '5 minutes'
       ORDER BY ${workspaceRankSql} DESC, a.published_at DESC, a.id LIMIT $3`, [workspace.id, workspacePolicyKey(policy), Math.min(limit * 3, 300)])).rows;
-    const reviewNeeded=(await client.query(`SELECT a.id,a.source_id,a.title,a.excerpt,a.url,a.published_at,a.countries,a.content_kind,c.score,p.name,p.language
+    const reviewNeeded=(await client.query(`SELECT a.id,a.source_id,a.title,a.excerpt,a.url,a.published_at,a.countries,a.content_kind,c.score,c.reason,p.name,p.language
       FROM product_workspace_candidates c JOIN product_public_articles a ON a.id=c.article_id
       JOIN product_workspace_sources s ON s.source_id=a.source_id AND s.workspace_id=c.workspace_id
       JOIN product_public_sources p ON p.id=a.source_id
       WHERE c.workspace_id=$1 AND c.policy_key=$2 AND c.content_hash=a.content_hash
-        AND c.status='held' AND c.reason='review_needed' AND a.content_kind='news'
+        AND c.status='held' AND c.reason IN ('review_needed','country_uncertain_or_outside') AND a.content_kind='news'
         AND a.published_at>now()-interval '7 days' AND a.published_at<=now()+interval '5 minutes'
       ORDER BY a.published_at DESC,a.id LIMIT $3`,[workspace.id,workspacePolicyKey(policy),currentSignalReviewLimit])).rows;
     const held = (await client.query(`SELECT COUNT(*)::int AS count FROM product_workspace_candidates c
@@ -56,7 +56,8 @@ export async function addWorkspaceFeed(accountId: string, preferences: PersonalP
     const originalItems = combined.slice(0, limit);
     const sourceIds = new Map<string,string>([...candidates,...reviewNeeded].map(row=>[`workspace:${row.id}`,row.source_id]));
     const currentItems = buildWorkspaceCurrentSignals({selected:ordered,reviewNeeded:reviewNeeded.map(row=>workspaceArticleToItem(row,policy)),
-      legacy:feed.items,policy,limit,now:Date.now(),sourceIds});
+      legacy:feed.items,policy,limit,now:Date.now(),sourceIds,
+      reviewReasons:new Map(reviewNeeded.map(row=>[`workspace:${row.id}`,row.reason]))});
     const presentationChanged = currentItems.length !== originalItems.length || currentItems.some((item,index)=>item !== originalItems[index]);
     return { ...feed, items: originalItems, ...(presentationChanged ? { currentItems } : {}),
       updatedAt: [feed.updatedAt, fetchedAt].filter(Boolean).sort().at(-1),

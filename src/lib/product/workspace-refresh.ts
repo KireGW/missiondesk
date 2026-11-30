@@ -5,6 +5,7 @@ import type { HomeCountry } from "@/lib/product/profiles";
 import type { WorkspacePolicy } from "@/lib/product/workspace-candidates";
 import { workspaceSources } from "@/lib/product/workspace-pilot-sources";
 import { evaluateWorkspace, scanPublicSource, type SourceScanReport } from "@/lib/product/workspace-ingestion";
+import {workspaceSourceRequestBudget} from "@/lib/product/mexico-source-feeds";
 
 export interface WorkspaceRefreshResult {
   state: "progress" | "complete" | "reused" | "busy";
@@ -28,6 +29,8 @@ export async function refreshWorkspaceStep(accountId: string, homeCountry: HomeC
       WHERE s.workspace_id=$1 AND p.fetch_mode<>'paused'`,[policy.id])).rows.map(row=>row.source_id);
     const eligible=workspaceSources.filter(source=>source.mode!=="paused" && subscribed.includes(source.id)).map(source=>source.id).sort();
     if (!eligible.length) throw new WorkspaceRefreshDenied("No connected sources");
+    const cost=(id:string)=>{const source=workspaceSources.find(s=>s.id===id);return 1+(source?.sectionFeedUrls?.length??0);};
+    if(eligible.reduce((sum,id)=>sum+cost(id),0)>workspaceSourceRequestBudget)throw new WorkspaceRefreshDenied("Source plan exceeds the daily request budget");
     // The database supplies the Mexico City calendar day; callers cannot choose or reset it.
     await client.query(`INSERT INTO product_workspace_scan_runs(id,workspace_id,source_ids) VALUES($1,$2,$3::jsonb)
       ON CONFLICT(workspace_id,run_day) DO NOTHING`,[randomUUID(),policy.id,JSON.stringify(eligible)]);
@@ -55,7 +58,9 @@ export async function refreshWorkspaceStep(accountId: string, homeCountry: HomeC
     if (nextId) {
       const source=workspaceSources.find(source=>source.id===nextId && eligible.includes(source.id));
       // A reviewed pause or removed subscription is an intentional skip, not a retrieval failure.
-      const result: SourceScanReport=source ? await scanPublicSource(client,source) : {source:nextId,skipped:true};
+      // Persist HTTP attempts (including redirects/failures). Old in-progress reports use the conservative redirect upper bound.
+      const spent=report.reduce((sum,result)=>sum+(result.requests??(result.reused||result.skipped?0:3*cost(result.source))),0);
+      const result: SourceScanReport=source ? await scanPublicSource(client,source,Math.max(0,workspaceSourceRequestBudget-spent)) : {source:nextId,skipped:true};
       if (result.busy) {await client.query("COMMIT");return {state:"busy",processed:completed.length,total:run.source_ids.length,partial:false};}
       report.push(result);
       completed.push(nextId);

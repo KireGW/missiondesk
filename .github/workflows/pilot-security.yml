@@ -34,4 +34,5 @@ jobs:
       - run: npm run smoke:workspace-selection
       - run: npm run smoke:workspace-feed
       - run: npm run smoke:workspace-refresh
+      - run: npm run smoke:source-status
       - run: npm run smoke:workspace-search

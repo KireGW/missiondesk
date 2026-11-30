@@ -2,7 +2,15 @@
 
 Granskad 2026-10-27, pauser och statuspresentation reviderade 2026-10-28. Mall-id: `norway-mexico-sources-v1`.
 
-Katalogen ligger separat i `src/lib/product/source-catalog.ts`. Alla 33 icke-premiumposter finns i Daniels isolerade arbetsytesprenumerationer. Konfigurationen efter granskningen innehåller 12 RSS-adaptrar, 5 sidor för ändringsbevakning och 16 pausade källor. Konfigurerad anslutning och lyckad hämtning är olika saker; pausorsaker och begränsningar dokumenteras i källistan. Huvuddatabasen, den svenska motorns källtabeller och hämtare ändras inte. Den svenska personprofilens fem publiceringskällor är inte hela den svenska motorns källista.
+Katalogen ligger separat i `src/lib/product/source-catalog.ts`. Efter utökningen 2026-11-09 innehåller den 36 icke-premiumposter för Daniels isolerade arbetsyta: 14 RSS-adaptrar, 5 sidor för ändringsbevakning och 17 pausade källor. Konfigurerad anslutning och lyckad hämtning är olika saker; pausorsaker och begränsningar dokumenteras i källistan. Huvuddatabasen, den svenska motorns källtabeller och hämtare ändras inte. Den svenska personprofilens fem publiceringskällor är inte hela den svenska motorns källista.
+
+### Mexikanska Nyhetskällor 2026-11-09
+
+- El País México: det publika Mexiko-RSS:et gav 20 daterade poster. Artikelvärden är `elpais.com`, inte RSS-värden `feeds.elpais.com`. Utgåvan innehåller även andra länder, så originaltextens landkoppling bedöms som vanligt.
+- Reforma: det publika RSS:et gav sex daterade poster. Pilotens hämtare respekterar deklarerad ISO-8859-1-kodning innan XML tolkas, så att accenter inte blir ersättningstecken. Bara publika rubriker och utdrag används; fullständiga artiklar och betalväggar hämtas inte.
+- Milenio: politiksidan svarade HTTP 200, men `/api/v1/rss` gav HTML, inte RSS/Atom. Ett efterföljande begränsat HTML-prov omfattade en listsida och tre publika artiklar (totalt 839 914 byte HTML). Alla tre artiklar gav rubrik, originalutdrag, kanonisk länk och ursprunglig publiceringstid med tidszon, utan JavaScript-rendering eller LLM. `robots.txt` blockerade inte de provade `/politica/`-adresserna, men [utgivarens villkor](https://www.milenio.com/aviso-legal) begränsar kopiering och återanvändning utan skriftligt tillstånd. Sådan rätt för MissionDesk har inte verifierats. Källan förblir därför pausad med uppdaterade granskningsanteckningar på alla fyra språk. Inga artiklar importerades och ingen återkommande HTML-adapter kopplades in. Teknisk åtkomst eller läsbara metadata är inte i sig tillstånd till återanvändning.
+
+De tre prenumerationerna installeras med `scripts/configure-daniel-mexican-news.ts --apply`, med den redan godkända Neon-testprofilen. Verktyget verifierar den varaktiga pilotgrenen och Daniels konto, säkerhetskopierar de tre berörda källposterna och importerar endast de två godkända RSS-flödena. Övriga källor, arbetsytor, äldre motortabeller och dagskörningar ska vara oförändrade. Ingen schemaändring eller LLM-/socialtrafik ingår. Totalt omfattar katalogen nu 56 poster inklusive de 20 oförändrade, låsta Premium-kontona.
 
 ## Aktuell Anslutning
 

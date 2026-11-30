@@ -37,12 +37,14 @@ export function parsePilotFeed(xml: string, source: { id: string; feedUrl: strin
   if (!items.length) throw new Error("No valid articles on the approved host");
   return { items, truncated: all.length > 20, rejected };
 }
-export async function fetchPublicText(source: WorkspaceSource) {
+interface RequestBudget {remaining:number;used:number}
+export async function fetchPublicText(source: WorkspaceSource,budget?:RequestBudget) {
   if (source.mode === "paused") throw new Error("Source is paused");
   let url = new URL(source.feedUrl);
   const signal = AbortSignal.timeout(15_000);
   let response: Response | undefined;
   for (let redirects = 0; redirects <= 2; redirects++) {
+    if(budget){if(budget.remaining<=0)throw new Error("Daily source request budget exhausted");budget.remaining--;budget.used++;}
     response = await fetch(url.toString(), { redirect: "manual", signal, cache: "no-store",
       headers: { Accept: source.mode === "rss" ? "application/rss+xml, application/atom+xml, application/xml, text/xml" : "text/html", "User-Agent": "MissionDesk/0.1 public source monitor" } });
     if (![301,302,303,307,308].includes(response.status)) break;
@@ -68,11 +70,31 @@ export async function fetchPublicText(source: WorkspaceSource) {
       chunks.push(part.value);
     }
   } finally { reader.releaseLock(); }
-  return Buffer.concat(chunks).toString("utf8");
+  return decodePublicText(Buffer.concat(chunks), response.headers.get("content-type"));
 }
-export async function fetchPilotFeed(source: WorkspaceSource) {
+export function decodePublicText(bytes: Uint8Array, contentType: string | null) {
+  const prefix = Buffer.from(bytes.subarray(0, 256)).toString("latin1");
+  const charset = contentType?.match(/(?:^|;)\s*charset\s*=\s*["']?([^;"'\s]+)/i)?.[1]
+    ?? prefix.match(/^\s*<\?xml\b[^>]*\bencoding\s*=\s*["']([^"']+)["']/i)?.[1]
+    ?? "utf-8";
+  try { return new TextDecoder(charset, { fatal: true }).decode(bytes); }
+  catch { throw new Error("Source encoding could not be decoded reliably"); }
+}
+export async function fetchPilotFeed(source: WorkspaceSource,budget?:RequestBudget) {
   if (source.mode !== "rss") throw new Error("Not a news feed");
-  return parsePilotFeed(await fetchPublicText(source), source);
+  const items=new Map<string,ReturnType<typeof publicCandidate>>(),errors:string[]=[];
+  let truncated=false,rejected=0;
+  for(const feedUrl of [source.feedUrl,...(source.sectionFeedUrls??[])]) {
+    try{
+      const url=new URL(feedUrl);
+      if(url.protocol!=="https:"||url.hostname!==new URL(source.feedUrl).hostname||url.username||url.password||url.port)throw new Error("Section feed host is not approved");
+      const channel={...source,feedUrl},feed=parsePilotFeed(await fetchPublicText(channel,budget),channel);
+      for(const item of feed.items)if(!items.has(item.url))items.set(item.url,item);
+      truncated ||= feed.truncated;rejected+=feed.rejected;
+    }catch(error){errors.push(error instanceof Error?error.message:"Source unavailable");}
+  }
+  if(!items.size)throw new Error(errors.join("; ").slice(0,200));
+  return {items:[...items.values()],truncated,rejected,...(errors.length?{error:errors.join("; ").slice(0,200)}:{})};
 }
 export function referencePageHash(html: string) {
   const $ = load(html);
@@ -100,9 +122,10 @@ export async function evaluateWorkspace(db: PoolClient, policy: WorkspacePolicy,
     ON CONFLICT (workspace_id,article_id,content_hash,policy_key) DO UPDATE SET status=EXCLUDED.status,score=EXCLUDED.score,reason=EXCLUDED.reason,evaluated_at=now()`,[JSON.stringify(decisions)]);
   return counts;
 }
-export interface SourceScanReport { source: string; reused?: boolean; stored?: number; truncated?: boolean; rejected?: number; monitored?: boolean; busy?: boolean; skipped?: boolean; error?: string }
+export interface SourceScanReport { source: string; requests?:number; reused?: boolean; stored?: number; truncated?: boolean; rejected?: number; monitored?: boolean; busy?: boolean; skipped?: boolean; error?: string }
 // Caller owns the transaction and trusted account context. Source configuration is never client input.
-export async function scanPublicSource(client: PoolClient, source: WorkspaceSource): Promise<SourceScanReport> {
+export async function scanPublicSource(client: PoolClient, source: WorkspaceSource,maxRequests=3*(1+(source.sectionFeedUrls?.length??0))): Promise<SourceScanReport> {
+  const budget:RequestBudget={remaining:maxRequests,used:0};
   await client.query("SAVEPOINT source_attempt");
   try {
     await client.query("SET LOCAL lock_timeout='5s'");
@@ -112,25 +135,25 @@ export async function scanPublicSource(client: PoolClient, source: WorkspaceSour
     if (state.fetch_mode!==source.mode || state.fetch_mode==="paused") throw new Error("Source mode is not enabled");
     if (state.last_success_at && Date.now()-state.last_success_at.getTime()<900_000) return {source:source.id,reused:true};
     if (source.mode === "page") {
-      const hash=referencePageHash(await fetchPublicText(source));
+      const hash=referencePageHash(await fetchPublicText(source,budget));
       await client.query(`UPDATE product_public_sources SET last_success_at=now(),last_attempt_at=now(),last_error=NULL,truncated=false,
         changed_at=CASE WHEN last_content_hash IS NOT NULL AND last_content_hash<>$2 THEN now() ELSE changed_at END,last_content_hash=$2 WHERE id=$1`,[source.id,hash]);
-      return {source:source.id,monitored:true};
+      return {source:source.id,monitored:true,requests:budget.used};
     }
-    const feed=await fetchPilotFeed(source);
+    const feed=await fetchPilotFeed(source,budget);
     await client.query(`INSERT INTO product_public_articles (id,source_id,url,title,excerpt,published_at,content_hash,countries,content_kind)
       SELECT id,"sourceId",url,title,excerpt,"publishedAt","contentHash",countries,"contentKind" FROM jsonb_to_recordset($1::jsonb)
         AS a(id text,"sourceId" text,url text,title text,excerpt text,"publishedAt" timestamptz,"contentHash" text,countries jsonb,"contentKind" text)
       ON CONFLICT (source_id,url) DO UPDATE SET title=EXCLUDED.title,excerpt=EXCLUDED.excerpt,published_at=EXCLUDED.published_at,
         content_hash=EXCLUDED.content_hash,countries=EXCLUDED.countries,content_kind=EXCLUDED.content_kind,fetched_at=now()`,[JSON.stringify(feed.items)]);
-    await client.query("UPDATE product_public_sources SET last_success_at=now(),last_attempt_at=now(),last_error=NULL,truncated=$2 WHERE id=$1",[source.id,feed.truncated]);
-    return {source:source.id,stored:feed.items.length,truncated:feed.truncated,rejected:feed.rejected};
+    await client.query("UPDATE product_public_sources SET last_success_at=now(),last_attempt_at=now(),last_error=$3,truncated=$2 WHERE id=$1",[source.id,feed.truncated,feed.error??null]);
+    return {source:source.id,stored:feed.items.length,truncated:feed.truncated,rejected:feed.rejected,requests:budget.used,...(feed.error?{error:feed.error}:{})};
   } catch(error) {
     await client.query("ROLLBACK TO SAVEPOINT source_attempt");
     if ((error as {code?:string}).code === "55P03") return {source:source.id,busy:true};
     const message=error instanceof Error?error.message:"Source unavailable";
     await client.query("UPDATE product_public_sources SET last_attempt_at=now(),last_error=$2 WHERE id=$1",[source.id,message.slice(0,200)]);
-    return {source:source.id,error:message};
+    return {source:source.id,error:message,requests:budget.used};
   }
 }
 export async function scanWorkspace(db: Pool, policy: WorkspacePolicy) {

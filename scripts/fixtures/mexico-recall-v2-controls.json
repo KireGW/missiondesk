@@ -1,0 +1,576 @@
+{
+  "description": "Known regressions, development and fresh validation frozen before first execution. Agent-authored expectations, not independent editorial truth.",
+  "cases": [
+    {
+      "id": "known-quake-es",
+      "split": "known-regression",
+      "title": "Sismo de magnitud 6.8 sacude Mexico",
+      "excerpt": "El epicentro fue registrado esta mañana.",
+      "rule": "major_earthquake",
+      "stage": "occurrence"
+    },
+    {
+      "id": "known-quake-en",
+      "split": "known-regression",
+      "title": "Magnitude 6.8 earthquake hits Mexico",
+      "excerpt": "The earthquake was recorded this morning.",
+      "rule": "major_earthquake",
+      "stage": "occurrence"
+    },
+    {
+      "id": "known-quake-small",
+      "split": "known-regression",
+      "title": "Sismo de magnitud 3.8 en Mexico",
+      "excerpt": "No se reportaron daños.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "known-quake-drill",
+      "split": "known-regression",
+      "title": "Simulacro de sismo de magnitud 6.8 en Mexico",
+      "excerpt": "La actividad es una simulación.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "known-quake-comma",
+      "split": "known-regression",
+      "title": "Un sismo de 6,7 sacude Mexico",
+      "excerpt": "El epicentro está a 30 kilómetros de la ciudad.",
+      "rule": "major_earthquake",
+      "stage": "occurrence"
+    },
+    {
+      "id": "known-quake-body-magnitude",
+      "split": "known-regression",
+      "title": "Se percibe sismo en Mexico",
+      "excerpt": "Un sismo magnitud preliminar 6.8 se registró esta mañana.",
+      "rule": "major_earthquake",
+      "stage": "occurrence"
+    },
+    {
+      "id": "known-quake-no-damage",
+      "split": "known-regression",
+      "title": "No hubo daños tras el sismo de 6.8 en Mexico",
+      "excerpt": "Las autoridades registraron el terremoto esta mañana.",
+      "rule": "major_earthquake",
+      "stage": "occurrence"
+    },
+    {
+      "id": "known-quake-denial",
+      "split": "known-regression",
+      "title": "Officials deny magnitude 6.8 earthquake in Mexico",
+      "excerpt": "No earthquake was recorded.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "known-quake-no-occurrence",
+      "split": "known-regression",
+      "title": "No hubo sismo de 6.8 en Mexico",
+      "excerpt": "Fue una falsa alarma.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "known-quake-anniversary",
+      "split": "known-regression",
+      "title": "Aniversario del terremoto de magnitud 6.8 en Mexico",
+      "excerpt": "El hecho ocurrió hace décadas.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "known-quake-impossible",
+      "split": "known-regression",
+      "title": "Sismo de magnitud 10.8 en Mexico",
+      "excerpt": "Un titular sin verificación.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "known-historical",
+      "split": "known-regression",
+      "title": "Sismo de magnitud 6.8 de 1985 en Mexico",
+      "excerpt": "Archivo sobre un evento antiguo.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "geo-invest",
+      "split": "development",
+      "title": "FGR denuncia lavado de dinero en el INE",
+      "excerpt": "La UIF presentó información sobre delitos fiscales.",
+      "rule": "national_investigation",
+      "stage": "investigation",
+      "url": "https://www.reforma.com/denuncia/ar9001",
+      "source_id": "no-mx-reforma"
+    },
+    {
+      "id": "election-future",
+      "split": "development",
+      "title": "INE votará reglas de diputados plurinominales en 2027",
+      "excerpt": "El Instituto Nacional Electoral analizará la representación proporcional.",
+      "rule": "electoral_rules",
+      "stage": "scheduled_vote",
+      "url": "https://www.elfinanciero.com.mx/nacional/reglas/",
+      "source_id": "el-financiero"
+    },
+    {
+      "id": "pension",
+      "split": "development",
+      "title": "Avanza en Senado reforma a pensión por viudez",
+      "excerpt": "La reforma al ISSSTE avanzó en comisiones del Senado.",
+      "rule": "social_protection_reform",
+      "stage": "committee_progress",
+      "url": "https://www.jornada.com.mx/2026/11/30/politica/pension",
+      "source_id": "la-jornada-politica"
+    },
+    {
+      "id": "cash-publication",
+      "split": "development",
+      "title": "SHCP publica reglas para pagos en gasolineras",
+      "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones para los pagos en efectivo en casetas.",
+      "rule": "national_regulation",
+      "stage": "publication",
+      "url": "https://expansion.mx/economia/reglas",
+      "source_id": "expansion-mexico"
+    },
+    {
+      "id": "cash-clarify",
+      "split": "development",
+      "title": "SHCP aclara: seguirá el efectivo en gasolineras",
+      "excerpt": "La Secretaría de Hacienda y Crédito Público aclara las condiciones de pagos en efectivo en casetas.",
+      "rule": "national_regulation",
+      "stage": "clarification",
+      "url": "https://expansion.mx/economia/aclaracion",
+      "source_id": "expansion-mexico"
+    },
+    {
+      "id": "diplomatic",
+      "split": "development",
+      "title": "Embajada retira comunicado sobre visita a México",
+      "excerpt": "La embajada retiró su comunicado sobre la relatora de la ONU.",
+      "rule": "diplomatic_incident",
+      "stage": "withdrawal"
+    },
+    {
+      "id": "soldiers",
+      "split": "development",
+      "title": "Mexican soldiers attacked after drug lord arrest",
+      "excerpt": "Troops reported an attack linked to a cartel.",
+      "rule": "organized_crime_attack",
+      "stage": "attack"
+    },
+    {
+      "id": "energy-stop",
+      "split": "development",
+      "title": "Para operaciones refinería de México tras sismo",
+      "excerpt": "Pemex informa que la producción fue detenida tras el sismo.",
+      "rule": "national_energy_disruption",
+      "stage": "operational_impact"
+    },
+    {
+      "id": "quake-response",
+      "split": "development",
+      "title": "Sheinbaum responde tras sismo de 6.8 en México",
+      "excerpt": "Las autoridades informan de 120 evacuados en refugios.",
+      "rule": "earthquake_update",
+      "stage": "response"
+    },
+    {
+      "id": "claims",
+      "split": "development",
+      "title": "Residents in Mexico discuss corruption",
+      "excerpt": "There are rumours but no official investigation.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "foreign",
+      "split": "development",
+      "title": "Spain publica reglas de pagos",
+      "excerpt": "El gobierno de España regula pagos en efectivo. SHCP aparece en una comparación.",
+      "rule": null,
+      "stage": null,
+      "url": "https://expansion.mx/economia/spain",
+      "source_id": "expansion-mexico"
+    },
+    {
+      "id": "movie",
+      "split": "development",
+      "title": "Un romance navideño en México",
+      "excerpt": "Una película llega a las salas.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "opinion",
+      "split": "development",
+      "title": "FGR denuncia lavado de dinero en el INE",
+      "excerpt": "La UIF investiga delitos fiscales.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.reforma.com/opinion/columna",
+      "source_id": "no-mx-reforma"
+    },
+    {
+      "id": "quake-fresh-es",
+      "split": "validation",
+      "title": "Temblor magnitud preliminar 6,7 sacude México",
+      "excerpt": "El epicentro está cerca de una ciudad de Chiapas.",
+      "rule": "major_earthquake",
+      "stage": "occurrence"
+    },
+    {
+      "id": "quake-fresh-en",
+      "split": "validation",
+      "title": "Magnitude preliminary 6.6 earthquake hits Mexico",
+      "excerpt": "The epicentre was recorded near a city.",
+      "rule": "major_earthquake",
+      "stage": "occurrence"
+    },
+    {
+      "id": "quake-not-occured",
+      "split": "validation",
+      "title": "Officials denied that there was a magnitude 6.8 earthquake in Mexico",
+      "excerpt": "No seismic event occurred.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "quake-damage-denial",
+      "split": "validation",
+      "title": "Gobierno informa tras sismo de 6.8 en México",
+      "excerpt": "Se confirma que no hubo daños; las autoridades habilitaron refugios.",
+      "rule": "earthquake_update",
+      "stage": "response"
+    },
+    {
+      "id": "quake-forecast",
+      "split": "validation",
+      "title": "Scientists predict magnitude 6.8 earthquake in Mexico",
+      "excerpt": "The forecast describes a possible future event.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "quake-drill-body",
+      "split": "validation",
+      "title": "Magnitude 6.8 earthquake in Mexico",
+      "excerpt": "This is a simulation for an emergency drill.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "no-investigation",
+      "split": "validation",
+      "title": "FGR no abre investigación por corrupción en México",
+      "excerpt": "La FGR asegura que no abrió una investigación.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "investigation-request",
+      "split": "validation",
+      "title": "Piden que FGR investigue corrupción en México",
+      "excerpt": "La solicitud aún no se ha presentado.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "investigation-fresh",
+      "split": "validation",
+      "title": "UIF revela delitos fiscales y lavado de dinero en México",
+      "excerpt": "La UIF y la FGR investigan los hechos.",
+      "rule": "national_investigation",
+      "stage": "findings"
+    },
+    {
+      "id": "seizure",
+      "split": "validation",
+      "title": "FGR asegura cuatro casas por corrupción en México",
+      "excerpt": "La FGR realizó la diligencia vinculada con la UIF.",
+      "rule": "national_investigation",
+      "stage": "investigation"
+    },
+    {
+      "id": "assurance-not-seizure",
+      "split": "validation",
+      "title": "FGR asegura que no abre caso por corrupción en México",
+      "excerpt": "La UIF no presentó información.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "election-approved",
+      "split": "validation",
+      "title": "INE aprueba fórmula de diputados plurinominales de México para 2027",
+      "excerpt": "El Consejo General adoptó la representación proporcional.",
+      "rule": "electoral_rules",
+      "stage": "decision"
+    },
+    {
+      "id": "election-not-approved",
+      "split": "validation",
+      "title": "INE no aprueba fórmula de diputados plurinominales en México",
+      "excerpt": "El Consejo General rechazó la propuesta.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "election-hypothetical",
+      "split": "validation",
+      "title": "INE podría aprobar fórmula de diputados plurinominales en México",
+      "excerpt": "No existe una propuesta formal.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "election-admin",
+      "split": "validation",
+      "title": "INE cambia papelería administrativa en México",
+      "excerpt": "No se modificó ningún procedimiento electoral.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "pension-fresh",
+      "split": "validation",
+      "title": "Senado aprueba en comisiones pensión de viudez en México",
+      "excerpt": "La iniciativa del ISSSTE deberá continuar su trámite legislativo.",
+      "rule": "social_protection_reform",
+      "stage": "committee_progress"
+    },
+    {
+      "id": "pension-not-approved",
+      "split": "validation",
+      "title": "Senado no aprueba reforma del ISSSTE en México",
+      "excerpt": "La pensión de viudez permanece igual.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "pension-proposal",
+      "split": "validation",
+      "title": "Expertos piden aprobar pensión de viudez del ISSSTE en México",
+      "excerpt": "La propuesta no ha pasado por comisiones.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "publication-fresh",
+      "split": "validation",
+      "title": "SHCP publicó condiciones para pagos en efectivo en gasolineras",
+      "excerpt": "La publicación en el Diario Oficial de la Federación detalla las casetas y los pagos.",
+      "rule": "national_regulation",
+      "stage": "publication",
+      "url": "https://expansion.mx/economia/pagos-2",
+      "source_id": "expansion-mexico"
+    },
+    {
+      "id": "publication-denied",
+      "split": "validation",
+      "title": "SHCP no publica reglas de efectivo en gasolineras",
+      "excerpt": "No hay nuevas condiciones publicadas en el DOF.",
+      "rule": null,
+      "stage": null,
+      "url": "https://expansion.mx/economia/pagos-3",
+      "source_id": "expansion-mexico"
+    },
+    {
+      "id": "publication-speculative",
+      "split": "validation",
+      "title": "SHCP podría publicar reglas de efectivo en gasolineras",
+      "excerpt": "El Diario Oficial de la Federación aún no contiene nuevas reglas.",
+      "rule": null,
+      "stage": null,
+      "url": "https://expansion.mx/economia/pagos-4",
+      "source_id": "expansion-mexico"
+    },
+    {
+      "id": "clarification-fresh",
+      "split": "validation",
+      "title": "Hacienda aclara pagos con efectivo en gasolineras de México",
+      "excerpt": "La SHCP aclaró que los pagos en efectivo continuarán.",
+      "rule": "national_regulation",
+      "stage": "clarification"
+    },
+    {
+      "id": "energy-hypothetical",
+      "split": "validation",
+      "title": "Refinería de México podría parar operaciones tras sismo",
+      "excerpt": "La parada no se ha producido.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "energy-maintenance",
+      "split": "validation",
+      "title": "Refinería de México para operaciones por mantenimiento anual",
+      "excerpt": "La parada programada se hará después de un simulacro de sismo.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "energy-training",
+      "split": "validation",
+      "title": "Curso para refinería de México sobre incendio",
+      "excerpt": "Un taller cubre el posible cierre de la planta.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "energy-fresh",
+      "split": "validation",
+      "title": "Mexico refinery shuts operations after earthquake",
+      "excerpt": "The refinery stopped production after the earthquake.",
+      "rule": "national_energy_disruption",
+      "stage": "operational_impact"
+    },
+    {
+      "id": "diplomatic-request",
+      "split": "validation",
+      "title": "Piden que embajada retire comunicado en México",
+      "excerpt": "La petición no recibió respuesta.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "live-blog",
+      "split": "validation",
+      "title": "Sheinbaum da reporte por sismo magnitud 6.8 en México",
+      "excerpt": "La presidenta regresa de su gira.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/nacional/mananera-en-vivo/",
+      "source_id": "el-financiero"
+    },
+    {
+      "id": "source-is-not-country",
+      "split": "validation",
+      "title": "Government announces national reform",
+      "excerpt": "The parliament discusses a new proposal.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/nacional/reforma/",
+      "source_id": "el-financiero"
+    },
+    {
+      "id": "single-acronym-no-section",
+      "split": "validation",
+      "title": "INE discute pluris de 2027",
+      "excerpt": "El instituto considera propuestas.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.reforma.com/instituto/ar9002",
+      "source_id": "no-mx-reforma"
+    },
+    {
+      "id": "reference",
+      "split": "validation",
+      "title": "Sismo de 6.8 en México",
+      "excerpt": "El epicentro es Tonalá en Chiapas.",
+      "rule": null,
+      "stage": null,
+      "content_kind": "reference"
+    },
+    {
+      "id": "expired",
+      "split": "validation",
+      "title": "Sismo de 6.8 en México",
+      "excerpt": "El epicentro es Tonalá en Chiapas.",
+      "rule": null,
+      "stage": null,
+      "ageDays": 8
+    },
+    {
+      "id": "future",
+      "split": "validation",
+      "title": "Sismo de 6.8 en México",
+      "excerpt": "El epicentro es Tonalá en Chiapas.",
+      "rule": null,
+      "stage": null,
+      "ageDays": -1
+    },
+    {
+      "id": "undated",
+      "split": "validation",
+      "title": "Sismo de 6.8 en México",
+      "excerpt": "El epicentro es Tonalá en Chiapas.",
+      "rule": null,
+      "stage": null,
+      "undated": true
+    },
+    {
+      "id": "rejected",
+      "split": "validation",
+      "title": "Sismo de 6.8 en México",
+      "excerpt": "El epicentro es Tonalá en Chiapas.",
+      "rule": null,
+      "stage": null,
+      "status": "rejected"
+    },
+    {
+      "id": "non-mexico-NI",
+      "split": "validation",
+      "title": "FGR denuncia corrupción en Nicaragua",
+      "excerpt": "La UIF investiga delitos fiscales.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/nacional/foreign-NI",
+      "source_id": "el-financiero"
+    },
+    {
+      "id": "non-mexico-CR",
+      "split": "validation",
+      "title": "FGR denuncia corrupción en Costa Rica",
+      "excerpt": "La UIF investiga delitos fiscales.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/nacional/foreign-CR",
+      "source_id": "el-financiero"
+    },
+    {
+      "id": "non-mexico-GT",
+      "split": "validation",
+      "title": "FGR denuncia corrupción en Guatemala",
+      "excerpt": "La UIF investiga delitos fiscales.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/nacional/foreign-GT",
+      "source_id": "el-financiero"
+    },
+    {
+      "id": "non-mexico-HN",
+      "split": "validation",
+      "title": "FGR denuncia corrupción en Honduras",
+      "excerpt": "La UIF investiga delitos fiscales.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/nacional/foreign-HN",
+      "source_id": "el-financiero"
+    },
+    {
+      "id": "non-mexico-SV",
+      "split": "validation",
+      "title": "FGR denuncia corrupción en El Salvador",
+      "excerpt": "La UIF investiga delitos fiscales.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/nacional/foreign-SV",
+      "source_id": "el-financiero"
+    },
+    {
+      "id": "non-mexico-BZ",
+      "split": "validation",
+      "title": "FGR denuncia corrupción en Belize",
+      "excerpt": "La UIF investiga delitos fiscales.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/nacional/foreign-BZ",
+      "source_id": "el-financiero"
+    }
+  ]
+}

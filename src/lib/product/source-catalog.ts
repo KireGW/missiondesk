@@ -34,6 +34,43 @@ const baselineSources: readonly ProfileSourceProposal[] = mexicoPublication.sour
   };
 });
 
+const mexicanNewsProposals: readonly ProfileSourceProposal[] = [
+  {
+    id: "no-mx-el-pais", name: "El País México", url: "https://elpais.com/mexico/",
+    language: "es", group: "mexico", kind: "news", publication: "proposed", reviewedOn: "2026-11-09",
+    evidenceUrl: "https://elpais.com/info/rss/",
+    discoveredFeedUrl: "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/mexico/portada",
+    purpose: { sv: "Mexikanska och regionala nyheter om politik, ekonomi och internationella relationer.", nb: "Meksikanske og regionale nyheter om politikk, økonomi og internasjonale forbindelser.",
+      en: "Mexican and regional reporting on politics, the economy and international relations.", es: "Noticias de México y la región sobre política, economía y relaciones internacionales." },
+    review: { sv: "Aktiverad efter kontroll av det publika RSS-flödet: 20 daterade poster kunde läsas. Mexikoutgåvan innehåller även andra länder; varje artikel bedöms mot arbetsytans bevakningsländer. Högst 20 rubriker och originalutdrag hämtas per körning. Artiklar bakom betalvägg öppnas hos utgivaren; åtkomstspärrar kringgås inte. RSS-åtkomst innebär inte en rätt att återpublicera hela artiklar.",
+      nb: "Aktivert etter kontroll av den offentlige RSS-strømmen: 20 daterte oppføringer kunne leses. Mexico-utgaven inneholder også andre land; hver artikkel vurderes mot arbeidsområdets overvåkingsland. Høyst 20 overskrifter og originalutdrag hentes per kjøring. Artikler bak betalingsmur åpnes hos utgiveren; tilgangssperrer omgås ikke. RSS-tilgang gir ikke rett til å republisere hele artikler.",
+      en: "Enabled after checking the public RSS feed: 20 dated entries were readable. The Mexico edition also covers other countries; each article is assessed against the workspace's monitored countries. At most 20 headlines and original excerpts are retrieved per run. Paywalled articles are opened at the publisher; access restrictions are not bypassed. RSS access does not grant rights to republish full articles.",
+      es: "Activada tras comprobar el RSS público: se pudieron leer 20 entradas con fecha. La edición de México también cubre otros países; cada artículo se evalúa según los países del espacio de trabajo. Se recuperan como máximo 20 titulares y extractos originales por ejecución. Los artículos de pago se abren en el sitio del editor; no se eluden restricciones. El acceso RSS no concede derechos para republicar artículos completos." },
+  },
+  {
+    id: "no-mx-reforma", name: "Reforma", url: "https://www.reforma.com/",
+    language: "es", group: "mexico", kind: "news", publication: "proposed", reviewedOn: "2026-11-09",
+    evidenceUrl: "https://www.reforma.com/libre/estatico/rss/", discoveredFeedUrl: "https://www.reforma.com/rss/portada.xml",
+    purpose: { sv: "Mexikansk nyhetsrapportering om politik, ekonomi och säkerhet.", nb: "Meksikanske nyheter om politikk, økonomi og sikkerhet.",
+      en: "Mexican reporting on politics, the economy and security.", es: "Noticias de México sobre política, economía y seguridad." },
+    review: { sv: "Aktiverad efter kontroll av det publika RSS-flödet: sex daterade poster kunde läsas. Flödets deklarerade ISO-8859-1-kodning avkodas före tolkning så att spanska specialtecken bevaras. Bara publika rubriker och originalutdrag importeras, högst 20 per körning; varje artikel får en egen land- och relevansbedömning. Fullständiga artiklar kan kräva abonnemang hos Reforma. Inga betalväggar kringgås.",
+      nb: "Aktivert etter kontroll av den offentlige RSS-strømmen: seks daterte oppføringer kunne leses. Strømmens oppgitte ISO-8859-1-koding dekodes før tolking slik at spanske spesialtegn bevares. Bare offentlige overskrifter og originalutdrag importeres, høyst 20 per kjøring; hver artikkel vurderes for landtilknytning og relevans. Hele artikler kan kreve abonnement hos Reforma. Ingen betalingsmurer omgås.",
+      en: "Enabled after checking the public RSS feed: six dated entries were readable. Its declared ISO-8859-1 encoding is decoded before parsing to preserve Spanish characters. Only public headlines and original excerpts are imported, at most 20 per run; each article receives its own country and relevance assessment. Full articles may require a Reforma subscription. No paywalls are bypassed.",
+      es: "Activada tras comprobar el RSS público: se pudieron leer seis entradas con fecha. Se respeta la codificación ISO-8859-1 declarada para conservar los caracteres españoles. Solo se importan titulares y extractos públicos, como máximo 20 por ejecución; cada artículo se evalúa por país y relevancia. Los artículos completos pueden requerir una suscripción a Reforma. No se eluden muros de pago." },
+  },
+  {
+    id: "no-mx-milenio", name: "Milenio", url: "https://www.milenio.com/politica",
+    language: "es", group: "mexico", kind: "news", publication: "proposed", reviewedOn: "2026-11-09",
+    evidenceUrl: "https://www.milenio.com/aviso-legal",
+    purpose: { sv: "Mexikansk rapportering om politik, samhälle, ekonomi och säkerhet.", nb: "Meksikanske nyheter om politikk, samfunn, økonomi og sikkerhet.",
+      en: "Mexican reporting on politics, society, the economy and security.", es: "Noticias de México sobre política, sociedad, economía y seguridad." },
+    review: { sv: "Pausad efter ett begränsat HTML-prov: en listsida och tre publika artiklar. Alla tre gav rubrik, originalutdrag, kanonisk länk och ursprungligt publiceringsdatum med tidszon, utan JavaScript-rendering eller LLM. Den provade RSS-adressen /api/v1/rss returnerar HTML, inte RSS eller Atom. Automatisk import är fortsatt avstängd: Milenios publicerade villkor begränsar kopiering och återanvändning utan skriftligt tillstånd, och MissionDesks rätt att använda materialet är inte verifierad. Inga artiklar importerades. Återaktivering kräver verifierad tillåten användning och en begränsad, testad artikeladapter; teknisk åtkomst är inte i sig ett tillstånd.",
+      nb: "Satt på pause etter en avgrenset HTML-test: én listeside og tre offentlige artikler. Alle tre ga overskrift, originalutdrag, kanonisk lenke og opprinnelig publiseringsdato med tidssone, uten JavaScript-kjøring eller LLM. Den prøvde RSS-adressen /api/v1/rss returnerer HTML, ikke RSS eller Atom. Automatisk import er fortsatt av: Milenios publiserte vilkår begrenser kopiering og gjenbruk uten skriftlig tillatelse, og MissionDesks rett til å bruke materialet er ikke bekreftet. Ingen artikler ble importert. Aktivering krever bekreftet tillatt bruk og en avgrenset, testet artikkeladapter; teknisk tilgang er ikke i seg selv en tillatelse.",
+      en: "Paused following a bounded HTML check: one listing and three public articles. All three yielded a headline, original excerpt, canonical link and original publication date with timezone, without JavaScript rendering or LLM calls. The tested RSS address /api/v1/rss returns HTML, not RSS or Atom. Automated import remains disabled: Milenio's published terms restrict copying and reuse without written authorisation, and permission for MissionDesk has not been verified. No articles were imported. Reactivation requires verified permitted use and a bounded, tested article adapter; technical access alone is not permission.",
+      es: "Pausada tras una prueba HTML limitada: una página de listado y tres artículos públicos. Los tres ofrecían titular, extracto original, enlace canónico y fecha original de publicación con zona horaria, sin ejecutar JavaScript ni usar LLM. La dirección RSS probada /api/v1/rss devuelve HTML, no RSS ni Atom. La importación automática sigue desactivada: las condiciones publicadas de Milenio restringen la copia y reutilización sin autorización escrita, y no se ha verificado el permiso para MissionDesk. No se importaron artículos. La activación requiere uso permitido verificado y un adaptador de artículos limitado y probado; el acceso técnico no constituye un permiso." },
+  },
+];
+
 const norwegianProposals: readonly ProfileSourceProposal[] = [
   {
     id: "no-mx-embassy-news", name: "Norges ambassade i Mexico", url: "https://www.norway.no/es/mexico/noruega-mexico/news/",
@@ -351,7 +388,7 @@ export function getProfileSourceCatalog(homeCountry: HomeCountry) {
   return {
     id: homeCountry === "NO" ? "norway-mexico-sources-v1" : "sweden-mexico-publication-v1",
     homeCountry, countries: [...personalStations[homeCountry].countries],
-    sources: (homeCountry === "NO" ? [...baselineSources, ...norwegianProposals, ...regionalPublicProposals, ...regionalAdvisories, ...norwegianSocialProposals] : [...baselineSources])
+    sources: (homeCountry === "NO" ? [...baselineSources, ...mexicanNewsProposals, ...norwegianProposals, ...regionalPublicProposals, ...regionalAdvisories, ...norwegianSocialProposals] : [...baselineSources])
       .map((source) => ({ ...source, purpose: { ...source.purpose }, review: { ...source.review } })),
   };
 }

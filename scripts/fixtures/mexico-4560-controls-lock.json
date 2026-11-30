@@ -1,0 +1,11 @@
+{
+  "hashes": {
+    "scripts/fixtures/current-mexico-recall-2026-11-30.json": "51f6549c6ff7b64b71d8ce99de06757b1af2263fc4d7d2bde3ca3be364ff4f17",
+    "scripts/fixtures/current-mexico-section-feeds-2026-11-30.json": "b25e8993d6adeea7e982162ac04e8fce902b423d1bafe38f0838bb459d5e92c2",
+    "scripts/fixtures/current-recall-feed-snapshot-2026-11-30.json": "d255aaf6aa4735deffe7cbde971a940ca979840c1f355491f84bfbbf4baafe35",
+    "scripts/fixtures/mexico-recall-v2-controls.json": "23b374c0688d7049574824774671502f487e986179d45c083f6b67bf0a292996",
+    "scripts/fixtures/mexico-recall-v2-fresh-controls.json": "464c4bf42a439959741df0cab07b2ddd39985eda72e7eb172531c17f4740be96",
+    "scripts/fixtures/mexico-recall-v3-controls.json": "b523e39b4eef0a2025a9224d85d17fa9922409d255639aec0f93366416375d32",
+    "scripts/fixtures/mexico-recall-v3-validation-repair.json": "4bf98122b8e9b12fb2dc39be2f9b0949f371ab937cd422ae2b527c22beffac19"
+  }
+}

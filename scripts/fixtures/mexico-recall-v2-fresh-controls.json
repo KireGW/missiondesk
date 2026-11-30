@@ -1,0 +1,184 @@
+{
+  "description": "Fresh validation specified after fixing the v2 forecast-inflection regression, frozen before running revised rules. Earlier validation is now regression data.",
+  "cases": [
+    {
+      "id": "fresh-predict-plural",
+      "split": "fresh-validation",
+      "title": "Researchers forecast a magnitude 6.7 earthquake in Mexico",
+      "excerpt": "This is a forecast of a future possible event.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "fresh-predicted",
+      "split": "fresh-validation",
+      "title": "Scientists predicted a magnitude 6.6 earthquake in Mexico",
+      "excerpt": "The event has not occurred.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "fresh-spanish-forecast",
+      "split": "fresh-validation",
+      "title": "Expertos predicen sismo magnitud 6.7 en México",
+      "excerpt": "La predicción describe un posible movimiento futuro.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "fresh-possible",
+      "split": "fresh-validation",
+      "title": "Posible sismo de 6.8 en México",
+      "excerpt": "No hay confirmación oficial.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "fresh-no-injury",
+      "split": "fresh-validation",
+      "title": "No hubo heridos tras sismo de 6.7 en México",
+      "excerpt": "El epicentro está a 30 kilómetros de Tonalá, en Chiapas.",
+      "rule": "major_earthquake",
+      "stage": "occurrence"
+    },
+    {
+      "id": "fresh-body-preliminary",
+      "split": "fresh-validation",
+      "title": "Sismo en México",
+      "excerpt": "El movimiento tuvo magnitud preliminar de 6,6 y epicentro en Tonalá, Chiapas.",
+      "rule": "major_earthquake",
+      "stage": "occurrence"
+    },
+    {
+      "id": "fresh-denied-reports",
+      "split": "fresh-validation",
+      "title": "Officials denied reports of a magnitude 6.8 earthquake in Mexico",
+      "excerpt": "No seismic event was registered.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "fresh-damage-response",
+      "split": "fresh-validation",
+      "title": "Government denies damage after magnitude 6.6 earthquake in Mexico",
+      "excerpt": "No damage was reported. Emergency shelters opened after the event.",
+      "rule": "earthquake_update",
+      "stage": "response"
+    },
+    {
+      "id": "fresh-actual-energy",
+      "split": "fresh-validation",
+      "title": "Para operaciones refinería de México por incendio",
+      "excerpt": "Pemex suspendió la producción después de un incendio.",
+      "rule": "national_energy_disruption",
+      "stage": "operational_impact"
+    },
+    {
+      "id": "fresh-energy-request",
+      "split": "fresh-validation",
+      "title": "Piden que refinería de México detenga producción tras incendio",
+      "excerpt": "La solicitud no ha sido atendida.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "fresh-election-decision",
+      "split": "fresh-validation",
+      "title": "INE aprueba reglas para curules en México",
+      "excerpt": "El Consejo General adoptó el acuerdo para 2027.",
+      "rule": "electoral_rules",
+      "stage": "decision"
+    },
+    {
+      "id": "fresh-election-request",
+      "split": "fresh-validation",
+      "title": "Piden que INE apruebe reglas de curules en México",
+      "excerpt": "La petición no ha sido resuelta.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "fresh-election-future",
+      "split": "fresh-validation",
+      "title": "INE analizará representación proporcional de México en 2027",
+      "excerpt": "El Consejo General estudiará la propuesta.",
+      "rule": "electoral_rules",
+      "stage": "scheduled_vote"
+    },
+    {
+      "id": "fresh-criminal-filing",
+      "split": "fresh-validation",
+      "title": "FGR denunció lavado de dinero en México",
+      "excerpt": "La UIF entregó información sobre delitos fiscales.",
+      "rule": "national_investigation",
+      "stage": "investigation"
+    },
+    {
+      "id": "fresh-criminal-conditional",
+      "split": "fresh-validation",
+      "title": "FGR podría denunciar lavado de dinero en México",
+      "excerpt": "La UIF aún no ha entregado los documentos.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "fresh-seizure-denial",
+      "split": "fresh-validation",
+      "title": "FGR no asegura cuatro inmuebles por corrupción en México",
+      "excerpt": "La UIF no proporcionó información.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "fresh-pension-committee",
+      "split": "fresh-validation",
+      "title": "Avanzó en Senado pensión de viudez del IMSS en México",
+      "excerpt": "La propuesta seguirá su trámite en comisiones.",
+      "rule": "social_protection_reform",
+      "stage": "committee_progress"
+    },
+    {
+      "id": "fresh-cash-actual",
+      "split": "fresh-validation",
+      "title": "SHCP publicó reglas de efectivo en casetas de México",
+      "excerpt": "Las condiciones se publicaron en el Diario Oficial de la Federación para los pagos en casetas.",
+      "rule": "national_regulation",
+      "stage": "publication"
+    },
+    {
+      "id": "fresh-cash-no-publication",
+      "split": "fresh-validation",
+      "title": "SHCP podría detallar reglas de efectivo en casetas de México",
+      "excerpt": "El DOF aún no incluye nuevas condiciones.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "fresh-unsafe-url",
+      "split": "fresh-validation",
+      "title": "Sismo de 6.8 en México",
+      "excerpt": "El epicentro es Tonalá en Chiapas.",
+      "rule": null,
+      "stage": null,
+      "url": "https://user:password@fixture.example/news"
+    },
+    {
+      "id": "fresh-column",
+      "split": "fresh-validation",
+      "title": "Carlos Pérez: SHCP publica reglas de efectivo en casetas de México",
+      "excerpt": "La SHCP publicó las condiciones en el DOF.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "fresh-empty-geo",
+      "split": "fresh-validation",
+      "title": "National agency reports investigation",
+      "excerpt": "A public official is being investigated for corruption.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/nacional/investigation",
+      "source_id": "el-financiero"
+    }
+  ]
+}

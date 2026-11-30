@@ -1,9 +1,11 @@
 import { getProfileSourceCatalog } from "@/lib/product/source-catalog";
+import {mexicoSectionFeeds} from "@/lib/product/mexico-source-feeds";
 
 export type WorkspaceSourceMode = "rss" | "page" | "paused";
 export interface WorkspaceSource {
   id: string; name: string; feedUrl: string; host: string; language: string; mode: WorkspaceSourceMode;
   articleHosts?: readonly string[]; newsPathPrefix?: string;
+  sectionFeedUrls?: readonly string[];
 }
 const feeds: Record<string, string> = {
   "el-universal-national": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml",
@@ -11,6 +13,8 @@ const feeds: Record<string, string> = {
   "la-jornada-politica": "https://www.jornada.com.mx/rss/politica.xml",
   "expansion-mexico": "https://expansion.mx/rss",
   "bbc-latin-america": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+  "no-mx-el-pais": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/mexico/portada",
+  "no-mx-reforma": "https://www.reforma.com/rss/portada.xml",
   "no-mx-ud-news": "https://www.regjeringen.no/no/rss/Rss/2581966/",
   "no-ni-confidencial": "https://confidencial.digital/feed/",
   "no-cr-tico-times": "https://ticotimes.net/feed",
@@ -21,15 +25,16 @@ const feeds: Record<string, string> = {
   "no-bz-press-office": "https://www.pressoffice.gov.bz/feed/",
 };
 // Reviewed access/quality holds. Keep the public links and localized review notes.
-const paused = new Set(["no-mx-embassy-news", "no-mx-innovation", "no-mx-sre", "no-mx-economy",
+const paused = new Set(["no-mx-milenio", "no-mx-embassy-news", "no-mx-innovation", "no-mx-sre", "no-mx-economy",
   "no-cr-mfa", "no-gt-minex", "no-hn-mfa", "no-sv-mfa", "no-mx-ud-news",
   "no-mx-ud-advisory", "no-ni-ud-advisory", "no-cr-ud-advisory", "no-gt-ud-advisory",
   "no-hn-ud-advisory", "no-sv-ud-advisory", "no-bz-ud-advisory"]);
 export const workspaceSources: readonly WorkspaceSource[] = getProfileSourceCatalog("NO").sources
   .filter(source => source.publication !== "premium_locked" && source.kind !== "social")
   .map(source => ({ id: source.id, name: source.name, feedUrl: feeds[source.id] ?? source.url,
-    host: source.id === "bbc-latin-america" ? "www.bbc.com" : new URL(feeds[source.id] ?? source.url).hostname,
+    host: source.id === "bbc-latin-america" ? "www.bbc.com" : source.id === "no-mx-el-pais" ? "elpais.com" : new URL(feeds[source.id] ?? source.url).hostname,
     language: source.language, mode: paused.has(source.id) ? "paused" : feeds[source.id] ? "rss" : "page",
+    ...(mexicoSectionFeeds[source.id]?{sectionFeedUrls:mexicoSectionFeeds[source.id]}:{}),
     ...(source.id === "bbc-latin-america" ? { articleHosts: ["www.bbc.com", "www.bbc.co.uk"] } : {}),
     ...(source.id === "no-mx-ud-news" ? { newsPathPrefix: "/no/aktuelt/" } : {}),
   }));

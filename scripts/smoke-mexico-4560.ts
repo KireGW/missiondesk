@@ -1,0 +1,41 @@
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {buildWorkspaceCurrentSignals} from '../src/lib/product/current-signals-feed';
+import {workspaceArticleToItem} from '../src/lib/product/workspace-items';
+import {evaluateCandidate} from '../src/lib/product/workspace-candidates';
+import {workspaceRank} from '../src/lib/product/workspace-assessment';
+import {canonicalSignalUrl,selectBalancedWorkspaceItems} from '../src/lib/product/workspace-selection';
+import {mexicoPriorityGate} from '../src/lib/product/current-mexico-priority';
+import {newNewsQuality} from '../src/lib/product/current-mexico-recovery';
+const read=(p:string)=>JSON.parse(readFileSync(p,'utf8'));
+const fixture=read('scripts/fixtures/current-mexico-recall-2026-11-30.json'),sections=read('scripts/fixtures/current-mexico-section-feeds-2026-11-30.json');
+const policy=fixture.policy,now=Date.parse(fixture.now);
+const item=(r:any)=>workspaceArticleToItem({...r,published_at:r.published_at?new Date(r.published_at):null},policy);
+const rows=[...fixture.rows],known=new Set(rows.map(r=>canonicalSignalUrl(item(r))));
+for(const f of sections.results.flatMap((s:any)=>s.first20Items)){
+ const source=fixture.sources.find((s:any)=>s.id===f.sourceId),key=canonicalSignalUrl({source_url:f.url} as any);
+ if(known.has(key))continue;known.add(key);
+ rows.push({id:f.id,source_id:f.sourceId,title:f.title,excerpt:f.excerpt,url:f.url,published_at:f.publishedAt,countries:f.countries,content_hash:f.contentHash,content_kind:f.contentKind,...evaluateCandidate(f,policy,now),name:source.name,language:source.language});
+}
+const recent=(r:any)=>r.published_at&&Date.parse(r.published_at)>now-7*86400000&&Date.parse(r.published_at)<=now+300000;
+const selected=rows.filter(r=>r.status==='selected'&&recent(r)).sort((a,b)=>workspaceRank(b.score,b.published_at,now)-workspaceRank(a.score,a.published_at,now)||Date.parse(b.published_at)-Date.parse(a.published_at)||a.id.localeCompare(b.id)).slice(0,90);
+const held=rows.filter(r=>r.status==='held'&&['review_needed','country_uncertain_or_outside'].includes(r.reason)&&r.content_kind==='news'&&recent(r));
+const input={selected:selectBalancedWorkspaceItems(selected.map(item),policy,selected.length,now),reviewNeeded:held.map(item),legacy:[],policy,limit:30,now,sourceIds:new Map(rows.map(r=>['workspace:'+r.id,r.source_id])),reviewReasons:new Map(held.map(r=>['workspace:'+r.id,r.reason]))};
+const snapshot=JSON.stringify(input),actual=buildWorkspaceCurrentSignals(input);
+console.log(JSON.stringify({count:actual.length,mexico:actual.filter(i=>mexicoPriorityGate(i,policy,60,input.sourceIds.get(i.id)).tier==='mexico').length,items:actual.map(i=>i.title_original),bad:actual.filter(i=>!newNewsQuality({title:i.title_original,excerpt:i.original_excerpt,url:i.source_url,score:0,published_at:i.published_at})).map(i=>i.title_original)},null,2));
+assert.equal(JSON.stringify(input),snapshot);
+writeFileSync('reports/mexico-4560-runtime-replay.json',JSON.stringify({asOf:fixture.now,items:actual,rows},null,2)+'\n');
+
+assert.deepEqual(actual.map(i=>({id:i.id,score:i.workspace_relevance,category:i.category})),read('scripts/fixtures/mexico-4560-reviewed.json').current,'Reviewed 45/60 membership, order, scores and categories');
+assert.equal(actual.length,30);
+assert.equal(actual.filter(i=>mexicoPriorityGate(i,policy,60,input.sourceIds.get(i.id)).tier==='mexico').length,26);
+assert.ok(actual.every(i=>newNewsQuality({title:i.title_original,excerpt:i.original_excerpt,url:i.source_url,score:0,published_at:i.published_at})));
+for(const prefix of ['Para operaciones refinería','Más vigilancia y menos tiempos','¿No traes'])assert.ok(actual.some(i=>i.title_original.startsWith(prefix)),prefix);
+assert.equal(actual.filter(i=>i.title_original.startsWith('Avala hoy el INE')||i.title_original.startsWith('INE pone sobre')).length,1);
+const historical=read('scripts/fixtures/current-signals-2026-11-12.json');
+const historicalItems=historical.rows.map((r:any)=>workspaceArticleToItem({...r,published_at:new Date(r.published_at)},historical.policy));
+const h=buildWorkspaceCurrentSignals({selected:historicalItems,reviewNeeded:[],legacy:[],policy:historical.policy,now:Date.parse(historical.now),limit:30,sourceIds:new Map(historical.rows.map((r:any)=>['workspace:'+r.id,r.source_id]))});
+assert.ok(h.some(i=>i.id===historical.responseId),'Sheinbaum response survives the actual production selection layer');
+assert.ok(h.some(i=>i.id===historical.keptThreatId),'Tariff threat survives');
+for(const id of historical.suppressedIds)assert.ok(!h.some(i=>i.id===id));
+console.log('[smoke:mexico-4560] 30 signals, 26 Mexico / 4 regional; energy/publication/clarification retained, one INE event, historical response/threat retained; immutable source input.');

@@ -2,24 +2,28 @@ import assert from "node:assert/strict";
 import { mock } from "node:test";
 import { workspaceSources } from "../src/lib/product/workspace-pilot-sources";
 import { getProfileSourceCatalog } from "../src/lib/product/source-catalog";
-import { referencePageHash, parsePilotFeed, fetchPilotFeed, fetchPublicText } from "../src/lib/product/workspace-ingestion";
+import { referencePageHash, parsePilotFeed, fetchPilotFeed, fetchPublicText, decodePublicText } from "../src/lib/product/workspace-ingestion";
 import { evaluateCandidate } from "../src/lib/product/workspace-candidates";
 import { personalMessages, workspaceRefreshMessage } from "../src/lib/product/messages";
 import { refreshWorkspaceStep, type WorkspaceRefreshResult } from "../src/lib/product/workspace-refresh";
 import type { Pool } from "pg";
 
-assert.equal(workspaceSources.length,33);
+assert.equal(workspaceSources.length,36);
 assert.deepEqual(new Set(workspaceSources.map(s=>s.id)),new Set(getProfileSourceCatalog("NO").sources.filter(s=>s.publication!=="premium_locked").map(s=>s.id)));
-assert.equal(workspaceSources.filter(s=>s.mode==="rss").length,12);
+assert.equal(workspaceSources.filter(s=>s.mode==="rss").length,14);
 assert.equal(workspaceSources.filter(s=>s.mode==="page").length,5);
-assert.equal(workspaceSources.filter(s=>s.mode==="paused").length,16);
+assert.equal(workspaceSources.filter(s=>s.mode==="paused").length,17);
+assert.equal(workspaceSources.find(s=>s.id==="no-mx-el-pais")!.host,"elpais.com");
+assert.equal(workspaceSources.find(s=>s.id==="no-mx-el-pais")!.mode,"rss");
+assert.equal(workspaceSources.find(s=>s.id==="no-mx-reforma")!.mode,"rss");
+assert.equal(workspaceSources.find(s=>s.id==="no-mx-milenio")!.mode,"paused");
 for(const s of workspaceSources) assert.equal(new URL(s.feedUrl).protocol,"https:");
 const reviewed=getProfileSourceCatalog("NO").sources;
 for(const source of workspaceSources.filter(s=>s.mode==="paused")) {
   const note=reviewed.find(s=>s.id===source.id)!;
   assert.ok(note.reviewedOn);
   for(const language of ["sv","nb","es","en"] as const) assert.ok(note.review[language]);
-  assert.match(note.review.en,/HTTP 403|calendar events|timed out/,"Every paused source must have an explicit documented reason");
+  assert.match(note.review.en,/HTTP 403|calendar events|timed out|returns HTML, not RSS or Atom/,"Every paused source must have an explicit documented reason");
 }
 for(const language of ["sv","nb","es","en"] as const) {
   const t=personalMessages(language);
@@ -46,7 +50,27 @@ assert.equal(evaluateCandidate(calendar,{id:"fixture",homeCountry:"NO",countries
 assert.equal(parsePilotFeed(`<rss><channel><item><title>Mexico trade</title><link>https://${government.host}/no/aktuelt/test/</link><description><![CDATA[<!DOCTYPE html><p>Mexico trade</p>]]></description></item></channel></rss>`,government).items[0].excerpt,"Mexico trade");
 assert.throws(()=>parsePilotFeed('<!DOCTYPE rss [<!ENTITY external SYSTEM "file:///etc/passwd">]><rss><channel/></rss>',government));
 const fetchBefore=globalThis.fetch;
+assert.equal(decodePublicText(Buffer.from("México, corrupción y economía", "utf8"), "application/rss+xml; charset=UTF-8"), "México, corrupción y economía");
+assert.equal(decodePublicText(Buffer.from("<?xml version=\"1.0\" encoding=\"iso-8859-1\"?><title>Corrupción en México</title>", "latin1"), "text/xml"), "<?xml version=\"1.0\" encoding=\"iso-8859-1\"?><title>Corrupción en México</title>");
+assert.equal(decodePublicText(Buffer.from("México", "latin1"), "text/html; charset=\"iso-8859-1\""), "México");
+assert.throws(()=>decodePublicText(Buffer.from([0xc3,0x28]), "text/xml; charset=utf-8"), /encoding/);
+assert.throws(()=>decodePublicText(Buffer.from("text"), "text/xml; charset=not-supported"), /encoding/);
 try {
+  const reforma=workspaceSources.find(s=>s.id==="no-mx-reforma")!;
+  globalThis.fetch=async()=>new Response(Buffer.from(`<?xml version="1.0" encoding="iso-8859-1"?><rss><channel><item><title>Corrupción en México</title><link>https://www.reforma.com/test/ar123</link><description>La economía y la política.</description><pubDate>${new Date().toUTCString()}</pubDate></item></channel></rss>`, "latin1"), {headers:{"Content-Type":"text/xml"}});
+  const decoded=(await fetchPilotFeed(reforma)).items[0];
+  assert.equal(decoded.title,"Corrupción en México");
+  assert.equal(decoded.excerpt,"La economía y la política.");
+  assert.ok(decoded.countries.includes("MX"));
+  const elPais=workspaceSources.find(s=>s.id==="no-mx-el-pais")!;
+  globalThis.fetch=async()=>new Response(`<rss><channel><item><title>Mexico trade agreement</title><link>https://elpais.com/mexico/test.html</link></item></channel></rss>`);
+  assert.equal((await fetchPilotFeed(elPais)).items[0].url,"https://elpais.com/mexico/test.html");
+  globalThis.fetch=async()=>new Response(`<rss><channel><item><title>Mexico trade agreement</title><link>https://untrusted.example/story</link></item></channel></rss>`);
+  await assert.rejects(()=>fetchPilotFeed(elPais),/No valid articles/);
+  let milenioCalls=0;
+  globalThis.fetch=async()=>{milenioCalls++;return new Response("<html>Not a feed</html>");};
+  await assert.rejects(()=>fetchPublicText(workspaceSources.find(s=>s.id==="no-mx-milenio")!),/Source is paused/);
+  assert.equal(milenioCalls,0);
   const embassy=workspaceSources.find(s=>s.id==="no-mx-embassy-news")!;
   assert.equal(embassy.mode,"paused");
   let blockedCalls=0;
@@ -120,4 +144,4 @@ try {
   failure=new Denied();assert.equal((await route.POST(request())).status,403);
   failure=new Error("Private database detail");const unavailable=await route.POST(request());assert.equal(unavailable.status,503);assert.deepEqual(await unavailable.json(),{error:"refresh_unavailable"});
 } finally {for(const key of keys) if(saved[key]===undefined) delete process.env[key];else process.env[key]=saved[key];mock.restoreAll();}
-console.log("[smoke:workspace-refresh] All 33 non-premium entries accounted for; reference hashes, calendar exclusion, redirect/size boundaries, feature gates, auth, CSRF, input isolation and private errors passed. No paid services used.");
+console.log("[smoke:workspace-refresh] All 36 non-premium entries accounted for; RSS encoding and publisher hosts, paused Milenio, reference hashes, calendar exclusion, redirect/size boundaries, feature gates, auth, CSRF, input isolation and private errors passed. No paid services used.");

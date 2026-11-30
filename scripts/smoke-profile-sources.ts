@@ -7,13 +7,27 @@ const before = JSON.stringify(defaultSources);
 const swedish = getProfileSourceCatalog("SE");
 const norwegian = getProfileSourceCatalog("NO");
 assert.equal(swedish.sources.length, 5);
-assert.equal(norwegian.sources.length, 53);
+assert.equal(norwegian.sources.length, 56);
 assert.notEqual(swedish.id, norwegian.id);
 assert.deepEqual(norwegian.countries, [...personalStations.NO.countries]);
 assert.deepEqual(swedish.countries, ["MX"]);
-assert.equal(new Set(norwegian.sources.map((source) => source.id)).size, 53);
+assert.equal(new Set(norwegian.sources.map((source) => source.id)).size, 56);
 assert.deepEqual(norwegian.sources.filter((source) => source.publication === "existing").map((source) => source.id), [...mexicoPublication.sourceIds]);
-assert.equal(norwegian.sources.filter((source) => source.publication === "proposed").length, 28);
+assert.equal(norwegian.sources.filter((source) => source.publication === "proposed").length, 31);
+for (const id of ["no-mx-el-pais", "no-mx-reforma", "no-mx-milenio"]) {
+  const source = norwegian.sources.find((source) => source.id === id)!;
+  assert.equal(source.group, "mexico");
+  assert.equal(source.kind, "news");
+  assert.equal(source.reviewedOn, "2026-11-09");
+  assert.equal(swedish.sources.some((source) => source.id === id), false);
+}
+assert.match(norwegian.sources.find((source) => source.id === "no-mx-milenio")!.review.en, /returns HTML, not RSS or Atom/);
+const milenio = norwegian.sources.find((source) => source.id === "no-mx-milenio")!;
+assert.equal(milenio.evidenceUrl, "https://www.milenio.com/aviso-legal");
+assert.match(milenio.review.en, /one listing and three public articles/);
+assert.match(milenio.review.en, /permission for MissionDesk has not been verified/);
+assert.match(milenio.review.en, /No articles were imported/);
+assert.match(norwegian.sources.find((source) => source.id === "no-mx-reforma")!.review.en, /ISO-8859-1/);
 for (const country of ["NI", "CR", "GT", "HN", "SV", "BZ"] as const) {
   const sources = norwegian.sources.filter((source) => source.group === country);
   assert.equal(sources.length, 3, `${country} must have three public proposals`);

@@ -1,0 +1,612 @@
+{
+  "description": "Three real regression cases plus development and fresh validation cases frozen before first v3 execution. Prior v2 and v2.1 validation is now regression data. Agent-authored labels.",
+  "cases": [
+    {
+      "id": "real-energy-magnitude",
+      "split": "known-regression-v3",
+      "title": "Para operaciones refinería de Salina Cruz tras sismo",
+      "excerpt": "La Refinería de Salina Cruz, Oaxaca, paró de manera preventiva sus operaciones luego del sismo de 6.8 de esta mañana, informó Pemex.",
+      "rule": "national_energy_disruption",
+      "stage": "operational_impact",
+      "url": "https://www.reforma.com/para-operaciones-refineria-de-salina-cruz-tras-sismo/ar3324218",
+      "source_id": "no-mx-reforma",
+      "published_at": "2026-11-30T15:04:23.000Z"
+    },
+    {
+      "id": "real-clarification-context",
+      "split": "known-regression-v3",
+      "title": "¿No traes ‘morralla’? Hacienda aclara que pagos con efectivo en gasolineras seguirán luego de diciembre",
+      "excerpt": "La Secretaría de Hacienda explicó que los pagos digitales en gasolineras y casetas se implementarán de forma gradual durante 2027.",
+      "rule": "national_regulation",
+      "stage": "clarification",
+      "url": "https://www.elfinanciero.com.mx/economia/2026/11/28/no-traes-morralla-hacienda-aclara-que-pagos-con-efectivo-en-gasolineras-seguiran-luego-de-diciembre/",
+      "source_id": "el-financiero",
+      "published_at": "2026-11-29T02:49:05.000Z",
+      "contexts": [
+        {
+          "title": "Más vigilancia y menos tiempos de espera motivan a Hacienda a eliminar el efectivo en gasolineras y casetas",
+          "excerpt": "La SHCP detalló en el Diario Oficial de la Federación los motivos para agilizar y promover los pagos digitales y electrónicos para la venta de gasolinas y cobro de peajes.",
+          "url": "https://expansion.mx/economia/2026/11/27/motivos-hacienda-pagos-digitales-gasolineras-casetas",
+          "source_id": "expansion-mexico",
+          "published_at": "2026-11-27T20:30:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "real-clarification-alone",
+      "split": "known-regression-v3",
+      "title": "¿No traes ‘morralla’? Hacienda aclara que pagos con efectivo en gasolineras seguirán luego de diciembre",
+      "excerpt": "La Secretaría de Hacienda explicó que los pagos digitales en gasolineras y casetas se implementarán de forma gradual durante 2027.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/2026/11/28/no-traes-morralla-hacienda-aclara-que-pagos-con-efectivo-en-gasolineras-seguiran-luego-de-diciembre/",
+      "source_id": "el-financiero",
+      "published_at": "2026-11-29T02:49:05.000Z"
+    },
+    {
+      "id": "energy-unanchored-impact",
+      "split": "development-v3",
+      "title": "Refinería de México para operaciones tras sismo de magnitud 6.8",
+      "excerpt": "Pemex informó una parada preventiva de la producción.",
+      "rule": "national_energy_disruption",
+      "stage": "operational_impact"
+    },
+    {
+      "id": "energy-english-impact",
+      "split": "development-v3",
+      "title": "Mexico refinery stops production after magnitude 6.7 earthquake",
+      "excerpt": "Production was halted after the earthquake.",
+      "rule": "national_energy_disruption",
+      "stage": "operational_impact"
+    },
+    {
+      "id": "energy-denial",
+      "split": "development-v3",
+      "title": "Refinería de México no detiene operaciones tras sismo de 6.8",
+      "excerpt": "La instalación sigue operando normalmente.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "energy-scheduled",
+      "split": "development-v3",
+      "title": "Refinería de México para operaciones por mantenimiento anual",
+      "excerpt": "La parada programada se hará después de un sismo de 6.8.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "context-support",
+      "split": "development-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": "national_regulation",
+      "stage": "clarification",
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-no-publication",
+      "split": "development-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": []
+    },
+    {
+      "id": "context-unrelated-programme",
+      "split": "development-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publica reglas de pensiones en México",
+          "excerpt": "La SHCP publicó nuevas condiciones de pensiones en el Diario Oficial de la Federación.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-after-candidate",
+      "split": "development-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": -0.01
+        }
+      ]
+    },
+    {
+      "id": "context-expired-support",
+      "split": "development-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 193
+        }
+      ]
+    },
+    {
+      "id": "context-analyst",
+      "split": "development-v3",
+      "title": "Analista aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-different-authority",
+      "split": "development-v3",
+      "title": "Secretaría de Economía aclara pagos en efectivo",
+      "excerpt": "La Secretaría de Hacienda tiene reglas sobre los pagos en efectivo en gasolineras y casetas.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "clarification-not-publication",
+      "split": "development-v3",
+      "title": "SHCP aclara reglas de efectivo en gasolineras de México",
+      "excerpt": "La SHCP aclaró las condiciones. La SHCP publicó en el DOF esas reglas antes.",
+      "rule": "national_regulation",
+      "stage": "clarification"
+    },
+    {
+      "id": "energy-new-spanish",
+      "split": "fresh-validation-v3",
+      "title": "Pemex detiene producción de refinería en México tras terremoto de 6,7",
+      "excerpt": "La empresa activó una parada preventiva después del sismo.",
+      "rule": "national_energy_disruption",
+      "stage": "operational_impact"
+    },
+    {
+      "id": "energy-new-english",
+      "split": "fresh-validation-v3",
+      "title": "Mexico refinery halts operations after 6.8 earthquake",
+      "excerpt": "The operator stopped production after the earthquake.",
+      "rule": "national_energy_disruption",
+      "stage": "operational_impact"
+    },
+    {
+      "id": "energy-new-prediction",
+      "split": "fresh-validation-v3",
+      "title": "Refinería de México podría detener producción tras sismo de 6.8",
+      "excerpt": "La parada no se ha producido.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "energy-no-fallback",
+      "split": "fresh-validation-v3",
+      "title": "Refinería de México no suspende operaciones tras terremoto de 6.8",
+      "excerpt": "No hubo suspensión de la producción.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "energy-plans",
+      "split": "fresh-validation-v3",
+      "title": "Mexico refinery plans to halt production after 6.7 earthquake",
+      "excerpt": "The halt is only being considered.",
+      "rule": null,
+      "stage": null
+    },
+    {
+      "id": "energy-foreign",
+      "split": "fresh-validation-v3",
+      "title": "Refinería de España para operaciones tras terremoto de 6.8",
+      "excerpt": "La empresa informó de la parada.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/refineria",
+      "source_id": "el-financiero"
+    },
+    {
+      "id": "primary-stays-primary",
+      "split": "fresh-validation-v3",
+      "title": "Sismo de magnitud 6.7 sacude México",
+      "excerpt": "El epicentro está a 30 kilómetros de Tonalá, Chiapas. Una refinería revisa posibles afectaciones.",
+      "rule": "major_earthquake",
+      "stage": "occurrence"
+    },
+    {
+      "id": "context-explica-short",
+      "split": "fresh-validation-v3",
+      "title": "Secretaría de Hacienda explica pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": "national_regulation",
+      "stage": "clarification",
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-support-71h",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": "national_regulation",
+      "stage": "clarification",
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 71
+        }
+      ]
+    },
+    {
+      "id": "context-support-73h",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 73
+        }
+      ]
+    },
+    {
+      "id": "context-future-support",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": -1
+        }
+      ]
+    },
+    {
+      "id": "context-rejected-support",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48,
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "id": "context-reference-support",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48,
+          "content_kind": "reference"
+        }
+      ]
+    },
+    {
+      "id": "context-no-transitive-link",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+          "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-no-full-identity",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "Los pagos digitales en gasolineras y casetas se adoptarán gradualmente.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-explicit-argentina",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda de Argentina aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-explicit-canada",
+      "split": "fresh-validation-v3",
+      "title": "Canadá: Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-explicit-home-norway",
+      "split": "fresh-validation-v3",
+      "title": "Noruega: Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-same-url",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba?utm_source=copy",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-same-id",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48,
+          "id": "control-context-same-id"
+        }
+      ]
+    },
+    {
+      "id": "context-asking",
+      "split": "fresh-validation-v3",
+      "title": "Piden que Hacienda aclare pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-negated-statement",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda no aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda no explicó las condiciones de pagos en efectivo en gasolineras y casetas.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/economia/aclaracion-prueba",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-commentary-path",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "https://www.elfinanciero.com.mx/opinion/aclaracion",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "context-invalid-https",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda aclara pagos en efectivo en gasolineras y casetas",
+      "excerpt": "La Secretaría de Hacienda explicó que la transición de pagos digitales en gasolineras y casetas será gradual.",
+      "rule": null,
+      "stage": null,
+      "url": "http://www.elfinanciero.com.mx/economia/aclaracion",
+      "source_id": "el-financiero",
+      "contexts": [
+        {
+          "title": "SHCP publicó reglas de efectivo en gasolineras y casetas de México",
+          "excerpt": "La SHCP publicó en el Diario Oficial de la Federación las condiciones de pagos en efectivo en gasolineras y casetas.",
+          "url": "https://expansion.mx/economia/publicacion-prueba",
+          "source_id": "expansion-mexico",
+          "ageHours": 48
+        }
+      ]
+    },
+    {
+      "id": "clarification-references-old-dof",
+      "split": "fresh-validation-v3",
+      "title": "Hacienda precisa pagos de efectivo en gasolineras de México",
+      "excerpt": "La SHCP precisó el alcance de las reglas. La SHCP publicó antes las condiciones en el Diario Oficial de la Federación.",
+      "rule": "national_regulation",
+      "stage": "clarification"
+    },
+    {
+      "id": "no-clarification-claim",
+      "split": "fresh-validation-v3",
+      "title": "SHCP no publica reglas de efectivo en gasolineras de México",
+      "excerpt": "La SHCP no aclaró ni explicó nuevas condiciones para casetas.",
+      "rule": null,
+      "stage": null
+    }
+  ]
+}
