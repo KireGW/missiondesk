@@ -1,0 +1,178 @@
+{
+  "reviewedVersion": "v2",
+  "sha256": "2ad929d1e9d51dbe1f7097016074ebb08020540c4b3e44846504c19d422f5860",
+  "source": "// Offline experiment only. Nothing under src/ imports this module.\nimport type { IntelligenceItem } from \"../../src/lib/types\";\nimport type { WorkspacePolicy } from \"../../src/lib/product/workspace-candidates\";\nimport { normalizeWorkspaceText as normalize } from \"../../src/lib/product/workspace-text\";\n\nexport type ShadowReason=\"unchanged\"|\"routine_training\"|\"routine_traffic\"|\"routine_crop_cooperation\"|\"substantial_job_loss\"|\"border_system_disruption\"|\"judicial_rights_decision\";\nexport interface ShadowAssessment { score:number;reason:ShadowReason;protectedBy:string[];category:IntelligenceItem[\"category\"] }\nconst judicialActor=/\\b(court|tribunal|corte|juez|jueza)\\b/;\nconst clauses=(heading:string,body:string)=>[heading,body].flatMap(part=>part.split(/[.!?;:,\\n]|\\s+(?:but|however|pero|sin embargo)\\s+/));\nfunction nonAsserted(clause:string,index:number,length:number):boolean {\n  const before=clause.slice(0,index).trim().split(/\\s+/).slice(-8).join(\" \");\n  const after=clause.slice(index+length).trim();\n  return /\\b(no|not|never|neither|ningun|ninguna|tampoco|denies|denied|rejects|rejected|desmiente|niega|rechaza|descarta|could|might|should|would|podria|deberia|hypothetical|example|examples|ejemplo|hipotetico)\\b/.test(before)\n    || /\\b(?:doesn['’]t|isn['’]t|wasn['’]t|didn['’]t|hasn['’]t|haven['’]t|won['’]t|can['’]t)\\b/.test(before)\n    || /^(?:(?:has|have|had|is|are|was|were|will|ha|han|fue|fueron|se|sera|es)\\s+)*(?:not|no|never|tampoco)\\b/.test(after)\n    || /^(?:(?:remains?|sigue|permanece)\\s+)?(?:unchanged|sin cambios|unapproved|unadopted|rechazada|rechazado)\\b/.test(after);\n}\nfunction affirmativePolicy(heading:string,body:string):boolean {\n  const cues=/\\b(enters? into force|came into force|comes into force|new legislation|new law|prohibition law|entra en vigor|entro en vigor|aprueba una ley|aprueba la ley|nueva ley|new travel restrictions|nuevas restricciones de viaje|national policy|politica nacional)\\b/g;\n  return clauses(heading,body).some(clause=>[...clause.matchAll(cues)].some(match=>!nonAsserted(clause,match.index,match[0].length)));\n}\nfunction affirmativeJudicialRights(heading:string,body:string):boolean {\n  // A reported finite decision, a judicial actor and a rights issue must share a clause.\n  // Generic references to a court, proposed relief or hypothetical training examples do not suffice.\n  if(/\\b(hypothetical|fictional|example|examples|ejemplo|hipotetico|simulacro)\\b/.test(heading))return false;\n  const rights=/\\b(arbitrary detentions?|detencion(?:es)? arbitraria(?:s)?|unconstitutional|inconstitucional(?:es)?|illegal|unlawful|ilegal(?:es)?|due process|debido proceso|torture|tortura)\\b/;\n  const decisions=/\\b(rules that|ruled|strikes down|struck down|declares|declared|orders|ordered|declara|declaro|anula|anulo|ordena|ordeno|resuelve|resolvio|invalida|invalido|prohibe|prohibio)\\b/g;\n  const affirmative=(clause:string)=>judicialActor.test(clause)\n    && [...clause.matchAll(decisions)].some(match=>judicialActor.test(clause.slice(0,match.index))&&!nonAsserted(clause,match.index,match[0].length));\n  // An explicit ruling in the headline may have its rights detail in the excerpt.\n  return clauses(heading,\"\").some(clause=>affirmative(clause)&&rights.test(`${clause} ${body}`))\n    || clauses(\"\",body).some(clause=>affirmative(clause)&&rights.test(clause));\n}\nconst substantialJobLoss=(heading:string)=>{\n  if(/\\b(denies|denied|desmiente|niega|no jobs lost|no se perdieron|no hubo despidos)\\b/.test(heading))return false;\n  const count=\"(\\\\d{1,3}(?:[,. ]\\\\d{3})+|\\\\d{4,})\",jobs=\"(?:jobs?|empleos?|puestos de trabajo|trabajadores|puestos laborales)\";\n  const before=new RegExp(`\\\\b(?:lost|loses|lose|cuts?|cutting|slashed|shed|pierde|pierden|perdio|perdieron|recorta|recortan|elimina|eliminan)\\\\s+(?:(?:nearly|about|unos|cerca de|mas de)\\\\s+)?${count}\\\\s+${jobs}\\\\b`,\"g\");\n  const after=new RegExp(`\\\\b${count}\\\\s+${jobs}\\\\s+(?:(?:were|fueron)\\\\s+)?(?:lost|cut|eliminated|perdidos|eliminados)\\\\b`,\"g\");\n  return [...heading.matchAll(before),...heading.matchAll(after)].some(match=>Number(match[1].replace(/[,. ]/g,\"\"))>=1000);\n};\nconst borderSystemDisruption=(heading:string,body:string)=>\n  !/\\b(drill|simulation|simulacro|no airport delays|no border delays|sin retrasos|sin demoras)\\b/.test(heading)\n  && /\\b(airport|airports|border|borders|exit checks|aeropuerto|aeropuertos|frontera|fronteras|controles de salida)\\b/.test(heading)\n  && /\\b(outage|failure|disruption|slowed|delays|falla|fallo|caida del sistema|retrasos|demoras)\\b/.test(heading)\n  && /\\b(immigration|exit checks|migracion|inmigracion|controles migratorios|controles de salida)\\b/.test(`${heading} ${body}`)\n  && /\\b(all land borders|both airports|all airports|nationwide|national system|todas las fronteras|ambos aeropuertos|todos los aeropuertos|sistema nacional|a nivel nacional)\\b/.test(body);\n\nexport function assessShadowSelection(item:IntelligenceItem,policy:WorkspacePolicy):ShadowAssessment {\n  const heading=normalize(item.title_original),body=normalize(item.original_excerpt),text=`${heading} ${body}`;\n  const original=item.workspace_relevance??0;\n  const protectedBy:string[]=[];\n  if(item.workspace_relevance_reasons?.includes(\"home_connection\"))protectedBy.push(\"home_connection\");\n  if(/\\b(torture|tortura|detainee rights|human rights|derechos humanos|systemic abuse|forced disappearances|desapariciones forzadas)\\b/.test(text))protectedBy.push(\"rights_scrutiny\");\n  const judicialRights=affirmativeJudicialRights(heading,body);\n  if(judicialRights)protectedBy.push(\"judicial_rights_control\");\n  if(affirmativePolicy(heading,body))protectedBy.push(\"concrete_policy\");\n  if(/\\b(joint (security|military) operations|operaciones (militares |de seguridad )?conjuntas|bilateral (treaty|agreement)|tratado bilateral|acuerdo bilateral)\\b/.test(text))protectedBy.push(\"international_operations_or_treaty\");\n  if(/\\b(confirmed outbreak|declares? (a |an )?(national |phytosanitary )?emergency|export ban|exports (halted|suspended)|border closure|brote confirmado|declara (la |una )?(emergencia|alerta nacional)|prohibicion de exportaciones|suspende exportaciones|cierre de fronteras)\\b/.test(text))protectedBy.push(\"material_crisis\");\n  const jobLoss=substantialJobLoss(heading),borderDisruption=borderSystemDisruption(heading,body);\n  if(jobLoss)protectedBy.push(\"measurable_employment_loss\");\n  if(borderDisruption)protectedBy.push(\"widespread_border_disruption\");\n  // Evidence must remain inside the existing monitored geography. No source/country weighting.\n  const inRegion=item.geographic_tags.some(country=>policy.countries.includes(country as typeof policy.countries[number]));\n  if(!inRegion)return {score:original,category:item.category,reason:\"unchanged\",protectedBy};\n  let reason:ShadowReason=\"unchanged\";\n  if(!protectedBy.length) {\n    if(/\\b(training|workshops?|capacity building|capacitacion|capacitaciones|taller|talleres|curso|cursos)\\b/.test(heading))reason=\"routine_training\";\n    else if(/\\b(checkpoints?|road checks|retenes|controles policiales)\\b/.test(heading)\n      && !judicialActor.test(heading)\n      && /\\b(traffic delays|traffic congestion|reroute|drivers|congestion vehicular|retrasos de trafico|desviar el trafico|conductores)\\b/.test(body))reason=\"routine_traffic\";\n    else if(/\\b(agricultural|agricola|agricolas|crop|crops|cultivos)\\b/.test(heading)\n      && /\\b(pests?|plagas|phytosanitary|fitosanitaria|fitosanitario)\\b/.test(text)\n      && /\\b(partnership|cooperation|collaboration|cooperacion|colaboracion|alianza)\\b/.test(body))reason=\"routine_crop_cooperation\";\n  }\n  if(reason!==\"unchanged\")return {score:Math.min(original,44),category:item.category,reason,protectedBy};\n  if(judicialRights && original<45)return {score:54,category:\"society\",reason:\"judicial_rights_decision\",protectedBy};\n  if(jobLoss && original<54)return {score:54,category:\"economy\",reason:\"substantial_job_loss\",protectedBy};\n  if(borderDisruption && original<58)return {score:58,category:\"migration\",reason:\"border_system_disruption\",protectedBy};\n  return {score:original,category:item.category,reason,protectedBy};\n}\n",
+  "expectedCurrent": [
+    {
+      "id": "workspace:52910fc13262e778fd7196e2fa154fbad497e2d62403afb7fc790a61bd69ea0f",
+      "score": 62,
+      "category": "migration"
+    },
+    {
+      "id": "workspace:3e73dc92cfe1063463a95120aa59bbce92f6fadfdc65f80e8ddf9ee71af2acc3",
+      "score": 58,
+      "category": "migration"
+    },
+    {
+      "id": "workspace:a4020b3ca631d902eda9d0ab764025e459449105f99393d1f26afc0d03aac297",
+      "score": 68,
+      "category": "security"
+    },
+    {
+      "id": "workspace:daa213e4a441b9650ddec36d84c453f0978bb9f1d9ad95e98e6e5e782d334047",
+      "score": 54,
+      "category": "economy"
+    },
+    {
+      "id": "workspace:06f541d648f6b545d80d629757b61caadc43ddd1f2922e862b0ebb23ff14fce0",
+      "score": 66,
+      "category": "security"
+    },
+    {
+      "id": "workspace:7b53563fd384779ea7f1683676bdecd110f1b444497c81ae2e1319479f4312ae",
+      "score": 56,
+      "category": "society"
+    },
+    {
+      "id": "workspace:1e0ea26dab5987eb0dd3c529eb4ed674603bccaac7fd26f8c1ee7a3bf784bef1",
+      "score": 52,
+      "category": "security"
+    },
+    {
+      "id": "workspace:a40437edeaf1181bddf9dc5a294e1dec50cd85f15947f4375072396112bc4ff0",
+      "score": 52,
+      "category": "security"
+    },
+    {
+      "id": "workspace:af34ff99463aa55e0e33d6fef728a0a6ff6aeb13e6f862d52cd688292bcfc302",
+      "score": 56,
+      "category": "investment_climate"
+    },
+    {
+      "id": "workspace:417a5a86c1674271496da167dfe0d06ee9444ee5ccf7ed35b448c90ba34186ba",
+      "score": 54,
+      "category": "foreign_policy"
+    },
+    {
+      "id": "workspace:58b8ef02949292811dd677000e5bc90dfda0b0259c4818160f62b6f7cd4e260e",
+      "score": 54,
+      "category": "foreign_policy"
+    },
+    {
+      "id": "workspace:0d42f0cac0f89cdcf4e4ab8471fa08810aeadbad1390d7802ba6b84546b67285",
+      "score": 56,
+      "category": "foreign_policy"
+    },
+    {
+      "id": "workspace:0ec2eb5c4ba1e218380edca98a3c609b06b55120d12542240ca84aca72aa075d",
+      "score": 48,
+      "category": "domestic_politics"
+    },
+    {
+      "id": "workspace:e056da99ff3eb2c6568d395d23dfceec861d5c24b6456a9cd47f98c4c10d85af",
+      "score": 66,
+      "category": "security"
+    },
+    {
+      "id": "workspace:693a8374fe4aad9dfbf6c415e13336e36f09a5c896749bb7eae3b69d5b4ceecd",
+      "score": 46,
+      "category": "society"
+    },
+    {
+      "id": "workspace:a5640616e0bfe09a7ef3229c30bdf62540196271f02185cd654204fe8adf11ca",
+      "score": 54,
+      "category": "security"
+    },
+    {
+      "id": "workspace:7b35ded78d1d9e397cabdc5c5163180f2ce2c5f869984be9056e631efb6db20b",
+      "score": 60,
+      "category": "migration"
+    },
+    {
+      "id": "workspace:41364c8f6af61301ab9d0f74b45d4638a49ed93da9807d4095b9d576b4966557",
+      "score": 64,
+      "category": "migration"
+    },
+    {
+      "id": "workspace:3d1d7ff98b73e627650661acab137fe69d4942fd1e429ab99b109964ededb8e8",
+      "score": 64,
+      "category": "economy"
+    },
+    {
+      "id": "workspace:093cc16241ccfa83b64d2d37c97aef40403f4de219986018f4594e2bae00d3b0",
+      "score": 48,
+      "category": "domestic_politics"
+    },
+    {
+      "id": "workspace:ce3e186d0ad62d5e631fdf8696f924892b8a5e97204e75cd2a113b16a57e0e0e",
+      "score": 46,
+      "category": "society"
+    },
+    {
+      "id": "workspace:d9c577b9ff6ff98851b2f6a6829c5c8e83d3c5df679fd069080e95f55f225f57",
+      "score": 46,
+      "category": "security"
+    },
+    {
+      "id": "workspace:a6f4b2e400430f58924992c5863d64233ef3305a8c032170f653465b3701a00e",
+      "score": 54,
+      "category": "security"
+    },
+    {
+      "id": "workspace:a8e4e6fc132a50b2f20155ec4eba1b654c4faa98bb1475df348dd8977500191b",
+      "score": 54,
+      "category": "security"
+    },
+    {
+      "id": "workspace:6d11c94c52c0a07d11aba80ed242bbefb551e2b05172670ae74919138283bdc0",
+      "score": 50,
+      "category": "domestic_politics"
+    },
+    {
+      "id": "workspace:4f30cb3ec0a9c939410e8094387f21508a08983ea4bb1a735a80fab1e2b35f18",
+      "score": 52,
+      "category": "security"
+    },
+    {
+      "id": "workspace:4eb2513ad214fe3d49a113a8e3198db07ca904228a27d0497d23fcad7b7f9459",
+      "score": 48,
+      "category": "energy"
+    },
+    {
+      "id": "workspace:15073ce37cb1970073f7f9584efc8ce9594f78f37202720394f0c57d0d0a0a02",
+      "score": 48,
+      "category": "domestic_politics"
+    },
+    {
+      "id": "workspace:36a1aa5ecbe2b2d244d425bcfd2d6e26c96cfe4553a6ec4cc8fb61b51c6dc0aa",
+      "score": 50,
+      "category": "technology"
+    },
+    {
+      "id": "workspace:8f0b39e15e330305bbea03a482d6b21ff7cde2950f3af8e55574f209a693087c",
+      "score": 46,
+      "category": "security"
+    }
+  ],
+  "importantBelize": [
+    "UN Committee Questions Belize Over Detainee Rights, Police Conduct and Emergency Powers",
+    "Belize Marks Commencement of Domestic and Intimate Partner Violence (Prohibition) Law",
+    "Stakeholders Review Belize’s First National Policy on Migration and Development",
+    "Did U.S. Ambassador’s Black Hawk Visit Deter Guatemalan Forces on the Sarstoon?",
+    "Mexican Ambassador Highlights Potential Benefits of Tren Maya Expansion to Belize",
+    "Belize Would Lead Any Joint Security Operations With U.S., National Security CEO Says",
+    "Senior Counsel Eamon Courtenay Calls for Review of Belize’s Judicial Appointment Process"
+  ],
+  "baselineRuntimeSha1": {
+    "src/lib/product/workspace-assessment.ts": "161b6ef747d3608bfefac6b8fc01777bc9802ea5",
+    "src/lib/product/workspace-candidates.ts": "0f5d80e0629827e80724eb3df55ce60561c934a6",
+    "src/lib/product/workspace-items.ts": "38cfe9620b952e20cef55c158848d64a7348e760",
+    "src/lib/product/workspace-geography.ts": "22beea6d742113f3454e2c304748310771cb9551",
+    "src/lib/product/workspace-text.ts": "376c14ffc82dcaf5c5d1b3f5d4850088ebcf4120",
+    "src/lib/product/workspace-selection.ts": "c34752e33a8f9b093b25199f7e6c3f07fa7d651c",
+    "src/lib/product/current-signals-order.ts": "01b9b3a354ce25d6b8faa2c613784013e21dc0b5",
+    "src/lib/product/current-signals.ts": "d6e40fdf52f2b423df98925d70dd75deb326754c",
+    "src/lib/product/source-text.ts": "de7369b8ff2248239f33033ffa15b1d66af630db",
+    "src/lib/product/profiles.ts": "733f3dbf5f6806376a776a4899460987c9768a90"
+  }
+}

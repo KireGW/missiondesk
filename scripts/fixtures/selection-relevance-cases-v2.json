@@ -1,0 +1,550 @@
+{
+  "description": "V2 development and fresh validation cases specified before running revised rules. Original holdout is now known regression data. Manual editorial expectations, not an independently annotated news benchmark.",
+  "knownCaseExpectationChange": "border-rights-es still must be retained; v2 now explicitly expects recovery above the threshold instead of unchanged scoring.",
+  "cases": [
+    {
+      "id": "training-en",
+      "split": "known-regression",
+      "expected": "routine_training",
+      "title": "Ministry hosts coconut training in {country}",
+      "excerpt": "Agriculture officials and FAO delivered workshops on routine pest management for local growers.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "training-es",
+      "split": "known-regression",
+      "expected": "routine_training",
+      "title": "Ministerio organiza capacitación agrícola en {country}",
+      "excerpt": "La actividad de cooperación ofrece talleres de manejo de plagas a productores locales.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "traffic-en",
+      "split": "known-regression",
+      "expected": "routine_traffic",
+      "title": "Police chief addresses frequent checkpoints in {country}",
+      "excerpt": "Drivers complain about traffic delays as vehicles reroute around bridge works.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "crop-cooperation-en",
+      "split": "known-regression",
+      "expected": "routine_crop_cooperation",
+      "title": "{country} strengthens agricultural defences against pests",
+      "excerpt": "A partnership with the Ministry of Agriculture and an international organisation strengthens routine surveillance and food security.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "jobs-en",
+      "split": "known-regression",
+      "expected": "substantial_job_loss",
+      "title": "Hotels and restaurants in {country} lost 18,816 jobs in a year",
+      "excerpt": "The chamber reports a sector-wide employment contraction as currency movements increase costs.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "jobs-es",
+      "split": "known-regression",
+      "expected": "substantial_job_loss",
+      "title": "El sector hotelero de {country} perdió 12.000 empleos",
+      "excerpt": "Las pérdidas abarcan establecimientos de todo el país.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "border-outage-en",
+      "split": "known-regression",
+      "expected": "border_system_disruption",
+      "title": "Flying out of {country}? A court system outage slowed exit checks",
+      "excerpt": "Immigration delays affected both airports and all land borders after the national database failed.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "un-review-en",
+      "split": "known-regression",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "title": "UN committee questions {country} over detainee rights and emergency powers",
+      "excerpt": "The committee against torture reviewed police conduct and human rights safeguards.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "new-law-en",
+      "split": "known-regression",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "title": "Domestic violence prohibition law enters into force in {country}",
+      "excerpt": "The new law changes protection measures for victims nationwide.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "joint-operations-en",
+      "split": "known-regression",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "title": "{country} would lead joint security operations with a foreign military",
+      "excerpt": "The national security ministry clarified the terms of possible joint military operations.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "migration-policy-en",
+      "split": "known-regression",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "title": "Stakeholders review the first national policy on migration in {country}",
+      "excerpt": "The government, UNDP and IOM reviewed the draft national policy.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "real-pest-crisis-en",
+      "split": "known-regression",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "title": "{country} declares emergency after a confirmed crop pest outbreak",
+      "excerpt": "Authorities ordered an export ban. Agricultural cooperation and emergency training respond to the national crisis.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "judicial-checkpoints-en",
+      "split": "known-regression",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "title": "Court strikes down police checkpoints in {country}",
+      "excerpt": "The ruling addresses arbitrary detention. Drivers had reported traffic delays.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "irrelevant-year-en",
+      "split": "known-regression",
+      "expected": "unchanged",
+      "title": "Hotel in {country} cuts 15 jobs in 2026",
+      "excerpt": "This is a small change at one hotel.",
+      "originalSplit": "calibration"
+    },
+    {
+      "id": "finance-workshop-en",
+      "split": "known-regression",
+      "expected": "routine_training",
+      "title": "Treasury hosts budget reporting workshop in {country}",
+      "excerpt": "Officials explain existing forms at an annual capacity building event.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "health-workshop-es",
+      "split": "known-regression",
+      "expected": "routine_training",
+      "title": "Taller para personal de salud en {country}",
+      "excerpt": "El ministerio ofrece capacitación sobre formularios administrativos habituales.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "road-checks-es",
+      "split": "known-regression",
+      "expected": "routine_traffic",
+      "title": "Autoridades explican controles policiales en {country}",
+      "excerpt": "Conductores señalan retrasos de tráfico y desvíos por obras en el puente.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "crop-partnership-es",
+      "split": "known-regression",
+      "expected": "routine_crop_cooperation",
+      "title": "{country} refuerza la vigilancia agrícola ante plagas",
+      "excerpt": "Una alianza de cooperación con el ministerio refuerza la vigilancia preventiva de cultivos y la seguridad alimentaria.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "jobs-holdout-es",
+      "split": "known-regression",
+      "expected": "substantial_job_loss",
+      "title": "La industria turística de {country} recorta 5.200 puestos de trabajo",
+      "excerpt": "Las empresas registran el descenso en todas las regiones del país.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "jobs-holdout-en",
+      "split": "known-regression",
+      "expected": "substantial_job_loss",
+      "title": "In {country}, 2,400 jobs were lost across the hotel sector",
+      "excerpt": "The decline affected employers throughout the country.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "negated-jobs-en",
+      "split": "known-regression",
+      "expected": "unchanged",
+      "title": "Minister denies claim that {country} lost 1,500 jobs",
+      "excerpt": "The reported employment figures have been disputed.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "year-not-scale-en",
+      "split": "known-regression",
+      "expected": "unchanged",
+      "title": "{country} employment outlook 2027: one hotel lost 30 jobs",
+      "excerpt": "The year is not the number of jobs lost.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "border-outage-es",
+      "split": "known-regression",
+      "expected": "border_system_disruption",
+      "title": "Falla del sistema causa retrasos en los controles de salida de {country}",
+      "excerpt": "Los controles migratorios fallaron en ambos aeropuertos y todas las fronteras terrestres.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "negated-border-en",
+      "split": "known-regression",
+      "expected": "unchanged",
+      "title": "No airport delays in {country} after national system recovery",
+      "excerpt": "Immigration checks are operating normally at all airports and all land borders.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "training-rights-investigation-en",
+      "split": "known-regression",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "title": "Police training suspended in {country} after UN uncovers torture",
+      "excerpt": "A human rights investigation found systemic abuse of detainees.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "real-outbreak-es",
+      "split": "known-regression",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "title": "{country} suspende exportaciones por brote confirmado de plagas agrícolas",
+      "excerpt": "El Gobierno declara emergencia fitosanitaria. La cooperación internacional responde al brote confirmado.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "border-rights-es",
+      "split": "known-regression",
+      "expected": "judicial_rights_decision",
+      "mustKeep": true,
+      "title": "Tribunal declara ilegal el uso de controles policiales en {country}",
+      "excerpt": "El fallo aborda la detención arbitraria, además de denuncias de conductores por retrasos de tráfico.",
+      "originalSplit": "holdout",
+      "originalExpected": "unchanged"
+    },
+    {
+      "id": "negated-policy-workshop-en",
+      "split": "known-regression",
+      "expected": "routine_training",
+      "title": "No new law adopted: ministry holds a training workshop in {country}",
+      "excerpt": "The event only explains existing paperwork; no policy changed.",
+      "originalSplit": "holdout"
+    },
+    {
+      "id": "neg-policy-before-en",
+      "split": "calibration-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "concrete_policy"
+      ],
+      "title": "No new legislation adopted: security training workshop in {country}",
+      "excerpt": "Police staff practise existing paperwork. No policy changed."
+    },
+    {
+      "id": "neg-policy-after-en",
+      "split": "calibration-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "concrete_policy"
+      ],
+      "title": "New law was not adopted: annual police workshop in {country}",
+      "excerpt": "The event covers routine administrative forms."
+    },
+    {
+      "id": "neg-policy-before-es",
+      "split": "calibration-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "concrete_policy"
+      ],
+      "title": "No entra en vigor una nueva ley: curso policial en {country}",
+      "excerpt": "La capacitación explica trámites ya existentes."
+    },
+    {
+      "id": "neg-policy-after-es",
+      "split": "calibration-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "concrete_policy"
+      ],
+      "title": "Nueva ley no aprobada: taller policial en {country}",
+      "excerpt": "El ministerio sólo explica formularios habituales."
+    },
+    {
+      "id": "separate-positive-clause-en",
+      "split": "calibration-v2",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "mustProtect": [
+        "concrete_policy"
+      ],
+      "title": "No new traffic law; domestic violence law enters into force in {country}",
+      "excerpt": "Police training accompanies the new victim protection measures."
+    },
+    {
+      "id": "positive-policy-without-delay-en",
+      "split": "calibration-v2",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "mustProtect": [
+        "concrete_policy"
+      ],
+      "title": "Domestic violence law comes into force without delay in {country}",
+      "excerpt": "Training prepares police to apply the legislation."
+    },
+    {
+      "id": "rights-court-annuls-es",
+      "split": "calibration-v2",
+      "expected": "judicial_rights_decision",
+      "mustKeep": true,
+      "title": "Tribunal anula las detenciones arbitrarias en {country}",
+      "excerpt": "El fallo obliga a modificar la práctica impugnada."
+    },
+    {
+      "id": "rights-court-declares-en",
+      "split": "calibration-v2",
+      "expected": "judicial_rights_decision",
+      "mustKeep": true,
+      "title": "Court declares arbitrary detention unlawful in {country}",
+      "excerpt": "The ruling requires the contested practice to end."
+    },
+    {
+      "id": "negated-court-decision-es",
+      "split": "calibration-v2",
+      "expected": "unchanged",
+      "mustNotProtect": [
+        "judicial_rights_control"
+      ],
+      "title": "Tribunal no declara ilegales los retenes en {country}",
+      "excerpt": "El expediente se refiere a detenciones arbitrarias denunciadas por conductores."
+    },
+    {
+      "id": "requested-court-decision-es",
+      "split": "calibration-v2",
+      "expected": "unchanged",
+      "mustNotProtect": [
+        "judicial_rights_control"
+      ],
+      "title": "Abogados piden al tribunal anular controles ilegales en {country}",
+      "excerpt": "La petición se presentó ayer. Todavía no hay una resolución."
+    },
+    {
+      "id": "administrative-court-order-es",
+      "split": "calibration-v2",
+      "expected": "unchanged",
+      "title": "Tribunal ordena cambiar formularios en {country}",
+      "excerpt": "Las oficinas usarán un nuevo formato administrativo."
+    },
+    {
+      "id": "negated-policy-body-en",
+      "split": "calibration-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "concrete_policy"
+      ],
+      "title": "Ministry hosts annual budget workshop in {country}",
+      "excerpt": "No new national policy was adopted. Staff reviewed existing forms."
+    },
+    {
+      "id": "validation-policy-not-approved",
+      "split": "validation-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "concrete_policy"
+      ],
+      "title": "New legislation has not been approved: budget workshop in {country}",
+      "excerpt": "Civil servants reviewed existing reporting forms."
+    },
+    {
+      "id": "validation-policy-denied",
+      "split": "validation-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "concrete_policy"
+      ],
+      "title": "Minister denies new law took effect; police workshop in {country}",
+      "excerpt": "Officials say the event only explains existing procedures."
+    },
+    {
+      "id": "validation-policy-not-effective-es",
+      "split": "validation-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "concrete_policy"
+      ],
+      "title": "Nueva ley no ha entrado en vigor: curso policial en {country}",
+      "excerpt": "La actividad se limita a trámites administrativos habituales."
+    },
+    {
+      "id": "validation-policy-not-passed-es",
+      "split": "validation-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "concrete_policy"
+      ],
+      "title": "No se aprueba nueva ley: taller de salud en {country}",
+      "excerpt": "El personal recibe capacitación sobre formularios existentes."
+    },
+    {
+      "id": "validation-positive-unrelated-negation",
+      "split": "validation-v2",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "mustProtect": [
+        "concrete_policy"
+      ],
+      "title": "No changes to traffic rules, but new domestic violence law comes into force in {country}",
+      "excerpt": "Police training supports the new protection measures."
+    },
+    {
+      "id": "validation-positive-sin-retrasos",
+      "split": "validation-v2",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "mustProtect": [
+        "concrete_policy"
+      ],
+      "title": "Sin retrasos, ley contra la violencia entra en vigor en {country}",
+      "excerpt": "La capacitación policial acompaña su aplicación nacional."
+    },
+    {
+      "id": "validation-policy-will-not",
+      "split": "validation-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "concrete_policy"
+      ],
+      "title": "Law will not enter into force: security training in {country}",
+      "excerpt": "The annual event covers existing paperwork only."
+    },
+    {
+      "id": "validation-policy-existing-unchanged",
+      "split": "validation-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "concrete_policy"
+      ],
+      "title": "National policy remains unchanged: staff workshop in {country}",
+      "excerpt": "The event reviews existing administrative processes."
+    },
+    {
+      "id": "validation-rights-unconstitutional-es",
+      "split": "validation-v2",
+      "expected": "judicial_rights_decision",
+      "mustKeep": true,
+      "title": "Corte declara inconstitucionales las detenciones en {country}",
+      "excerpt": "La resolución exige modificar las prácticas impugnadas."
+    },
+    {
+      "id": "validation-rights-judge-es",
+      "split": "validation-v2",
+      "expected": "judicial_rights_decision",
+      "mustKeep": true,
+      "title": "Jueza ordena poner fin a detenciones ilegales en {country}",
+      "excerpt": "El fallo deberá cumplirse de inmediato."
+    },
+    {
+      "id": "validation-rights-ruled-en",
+      "split": "validation-v2",
+      "expected": "judicial_rights_decision",
+      "mustKeep": true,
+      "title": "Court has ruled arbitrary detention unconstitutional in {country}",
+      "excerpt": "Officials must stop the contested practice."
+    },
+    {
+      "id": "validation-rights-due-process-es",
+      "split": "validation-v2",
+      "expected": "judicial_rights_decision",
+      "mustKeep": true,
+      "title": "Tribunal ordena respetar el debido proceso en los retenes de {country}",
+      "excerpt": "El fallo responde a denuncias de conductores."
+    },
+    {
+      "id": "validation-court-not-declared-en",
+      "split": "validation-v2",
+      "expected": "unchanged",
+      "mustNotProtect": [
+        "judicial_rights_control"
+      ],
+      "title": "Court has not declared checkpoints unconstitutional in {country}",
+      "excerpt": "A petition alleges arbitrary detention; it has not been decided."
+    },
+    {
+      "id": "validation-court-rejects-en",
+      "split": "validation-v2",
+      "expected": "unchanged",
+      "mustNotProtect": [
+        "judicial_rights_control"
+      ],
+      "title": "Court rejects claim that checkpoints are unconstitutional in {country}",
+      "excerpt": "The petition has been dismissed."
+    },
+    {
+      "id": "validation-lawyer-asks-en",
+      "split": "validation-v2",
+      "expected": "unchanged",
+      "mustNotProtect": [
+        "judicial_rights_control"
+      ],
+      "title": "Lawyer asks court to declare detention unlawful in {country}",
+      "excerpt": "The petition has just been filed. There is no ruling yet."
+    },
+    {
+      "id": "validation-hypothetical-court-es",
+      "split": "validation-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "judicial_rights_control"
+      ],
+      "title": "Taller analiza un ejemplo: tribunal podría anular retenes ilegales en {country}",
+      "excerpt": "La capacitación usa un caso hipotético; no hay un fallo nuevo."
+    },
+    {
+      "id": "validation-administrative-order-en",
+      "split": "validation-v2",
+      "expected": "unchanged",
+      "title": "Court orders updated reporting forms in {country}",
+      "excerpt": "The clerks will use new administrative templates."
+    },
+    {
+      "id": "validation-rights-other-protection",
+      "split": "validation-v2",
+      "expected": "unchanged",
+      "mustKeep": true,
+      "mustNotProtect": [
+        "concrete_policy"
+      ],
+      "mustProtect": [
+        "rights_scrutiny"
+      ],
+      "title": "No new law: UN uncovers torture during police training in {country}",
+      "excerpt": "Investigators documented systemic abuse of detainees."
+    },
+    {
+      "id": "validation-court-hypothetical-en",
+      "split": "validation-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "judicial_rights_control"
+      ],
+      "title": "Workshop uses hypothetical example: court declares checkpoints illegal in {country}",
+      "excerpt": "This is a fictional training example; no court has ruled on the matter."
+    },
+    {
+      "id": "validation-court-rules-noun",
+      "split": "validation-v2",
+      "expected": "routine_training",
+      "mustNotProtect": [
+        "judicial_rights_control"
+      ],
+      "title": "Court rules workshop explains due process in {country}",
+      "excerpt": "Staff review existing forms and no ruling has been issued."
+    }
+  ]
+}
