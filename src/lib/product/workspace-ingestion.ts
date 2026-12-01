@@ -1,3 +1,5 @@
+import {publicationInstant} from "@/lib/product/publication-date";
+import {fetchNorwayNews} from "@/lib/product/norway-news-feed";
 import { XMLParser, XMLValidator } from "fast-xml-parser";
 import type { Pool, PoolClient } from "pg";
 import { load } from "cheerio";
@@ -82,6 +84,10 @@ export function decodePublicText(bytes: Uint8Array, contentType: string | null) 
 }
 export async function fetchPilotFeed(source: WorkspaceSource,budget?:RequestBudget) {
   if (source.mode !== "rss") throw new Error("Not a news feed");
+  if(source.newsAdapter)return fetchNorwayNews(source,(raw,mode)=>{
+    const url=new URL(raw);if(url.protocol!=="https:"||url.hostname!==new URL(source.feedUrl).hostname||url.username||url.password||url.port)throw new Error("Unapproved official news host");
+    return fetchPublicText({...source,feedUrl:url.href,mode},budget);
+  });
   const items=new Map<string,ReturnType<typeof publicCandidate>>(),errors:string[]=[];
   let truncated=false,rejected=0;
   for(const feedUrl of [source.feedUrl,...(source.sectionFeedUrls??[])]) {
@@ -106,13 +112,13 @@ export function referencePageHash(html: string) {
   return digest(content);
 }
 export async function evaluateWorkspace(db: PoolClient, policy: WorkspacePolicy, sourceId?: string) {
-  const result = await db.query(`SELECT a.* FROM product_public_articles a JOIN product_workspace_sources s ON s.source_id = a.source_id
+  const result = await db.query(`SELECT a.*,a.published_date::text AS published_date FROM product_public_articles a JOIN product_workspace_sources s ON s.source_id = a.source_id
     WHERE s.workspace_id = $1 AND a.fetched_at > now() - interval '7 days' AND ($2::text IS NULL OR a.source_id=$2)`, [policy.id, sourceId ?? null]);
   const counts = { selected: 0, held: 0, rejected: 0 };
   const evaluatedAt=Date.now();
   const decisions = result.rows.map(row => {
     const decision = evaluateCandidate({ id: row.id, sourceId: row.source_id, url: row.url, title: row.title, excerpt: row.excerpt,
-      publishedAt: row.published_at?.toISOString() ?? null, contentHash: row.content_hash, countries: row.countries, contentKind: row.content_kind }, policy,evaluatedAt);
+      publishedAt: publicationInstant(row)?.toISOString() ?? null, contentHash: row.content_hash, countries: row.countries, contentKind: row.content_kind }, policy,evaluatedAt);
     counts[decision.status]++;
     return { workspace_id: policy.id, article_id: row.id, content_hash: row.content_hash, policy_key: workspacePolicyKey(policy), ...decision };
   });
@@ -141,11 +147,11 @@ export async function scanPublicSource(client: PoolClient, source: WorkspaceSour
       return {source:source.id,monitored:true,requests:budget.used};
     }
     const feed=await fetchPilotFeed(source,budget);
-    await client.query(`INSERT INTO product_public_articles (id,source_id,url,title,excerpt,published_at,content_hash,countries,content_kind)
-      SELECT id,"sourceId",url,title,excerpt,"publishedAt","contentHash",countries,"contentKind" FROM jsonb_to_recordset($1::jsonb)
-        AS a(id text,"sourceId" text,url text,title text,excerpt text,"publishedAt" timestamptz,"contentHash" text,countries jsonb,"contentKind" text)
+    await client.query(`INSERT INTO product_public_articles (id,source_id,url,title,excerpt,published_at,content_hash,countries,content_kind,published_date,publication_zone)
+      SELECT id,"sourceId",url,title,excerpt,"publishedAt","contentHash",countries,"contentKind","publishedDate","publicationZone" FROM jsonb_to_recordset($1::jsonb)
+        AS a(id text,"sourceId" text,url text,title text,excerpt text,"publishedAt" timestamptz,"contentHash" text,countries jsonb,"contentKind" text,"publishedDate" date,"publicationZone" text)
       ON CONFLICT (source_id,url) DO UPDATE SET title=EXCLUDED.title,excerpt=EXCLUDED.excerpt,published_at=EXCLUDED.published_at,
-        content_hash=EXCLUDED.content_hash,countries=EXCLUDED.countries,content_kind=EXCLUDED.content_kind,fetched_at=now()`,[JSON.stringify(feed.items)]);
+        content_hash=EXCLUDED.content_hash,countries=EXCLUDED.countries,content_kind=EXCLUDED.content_kind,published_date=EXCLUDED.published_date,publication_zone=EXCLUDED.publication_zone,fetched_at=now()`,[JSON.stringify(feed.items)]);
     await client.query("UPDATE product_public_sources SET last_success_at=now(),last_attempt_at=now(),last_error=$3,truncated=$2 WHERE id=$1",[source.id,feed.truncated,feed.error??null]);
     return {source:source.id,stored:feed.items.length,truncated:feed.truncated,rejected:feed.rejected,requests:budget.used,...(feed.error?{error:feed.error}:{})};
   } catch(error) {

@@ -210,6 +210,8 @@ export interface IntelligenceItem {
   source_country: string;
   source_language: string;
   published_at: string;
+  /** Original civil day when the source provides no publication clock. published_at is a ranking bound in this case. */
+  published_date?: string;
   category: IntelligenceCategory;
   country: string;
   region: string;

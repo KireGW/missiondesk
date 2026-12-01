@@ -7,7 +7,7 @@ import { personalSelectionMaterial } from "@/lib/product/selection-material";
 import { emptyPersonalSelections, type PersonalSelections, type PersonalSelectionChange, type PersonalSelectionKind } from "@/lib/product/selections";
 import { meetingArticleOrder,moveMeetingArticle } from "@/lib/product/meeting-brief";
 
-type Bookmark = Pick<IntelligenceItem,"id"|"title_original"|"source_name"|"source_url"|"source_language"|"published_at"|"category"|"geographic_tags">;
+type Bookmark = Pick<IntelligenceItem,"id"|"title_original"|"source_name"|"source_url"|"source_language"|"published_at"|"published_date"|"category"|"geographic_tags">;
 interface SelectionRow { item_id:string;kind:PersonalSelectionKind;bookmark:Bookmark }
 export class PersonalSelectionDenied extends Error {}
 export class PersonalSelectionConflict extends Error {}
@@ -17,7 +17,7 @@ function bookmark(item: IntelligenceItem): Bookmark {
   const url = new URL(item.source_url);
   if (url.protocol!=="https:" || url.username || url.password) throw new PersonalSelectionUnavailable("Invalid publication link");
   return {id:item.id,title_original:item.title_original,source_name:item.source_name,source_url:item.source_url,
-    source_language:item.source_language,published_at:item.published_at,category:item.category,geographic_tags:item.geographic_tags};
+    source_language:item.source_language,published_at:item.published_at,...(item.published_date?{published_date:item.published_date}:{}),category:item.category,geographic_tags:item.geographic_tags};
 }
 function bookmarkItem(value: Bookmark): IntelligenceItem {
   return {...value,title_sv:"",summary_sv:"",original_excerpt:"",source_country:"",country:value.geographic_tags.join(", "),region:"",subregion:"",

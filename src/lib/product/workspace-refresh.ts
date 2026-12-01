@@ -3,7 +3,7 @@ import type { Pool } from "pg";
 import { getProductPool } from "@/lib/product/store";
 import type { HomeCountry } from "@/lib/product/profiles";
 import type { WorkspacePolicy } from "@/lib/product/workspace-candidates";
-import { workspaceSources } from "@/lib/product/workspace-pilot-sources";
+import { workspaceSources,sourceInitialRequestCost } from "@/lib/product/workspace-pilot-sources";
 import { evaluateWorkspace, scanPublicSource, type SourceScanReport } from "@/lib/product/workspace-ingestion";
 import {workspaceSourceRequestBudget} from "@/lib/product/mexico-source-feeds";
 
@@ -27,9 +27,9 @@ export async function refreshWorkspaceStep(accountId: string, homeCountry: HomeC
     const policy: WorkspacePolicy={id:workspace.id,homeCountry:workspace.home_country,countries:workspace.countries};
     const subscribed=(await client.query(`SELECT s.source_id FROM product_workspace_sources s JOIN product_public_sources p ON p.id=s.source_id
       WHERE s.workspace_id=$1 AND p.fetch_mode<>'paused'`,[policy.id])).rows.map(row=>row.source_id);
-    const eligible=workspaceSources.filter(source=>source.mode!=="paused" && subscribed.includes(source.id)).map(source=>source.id).sort();
+    const eligible=workspaceSources.filter(source=>source.mode!=="paused" && subscribed.includes(source.id)).sort((a,b)=>Number(Boolean(a.newsAdapter))-Number(Boolean(b.newsAdapter))||a.id.localeCompare(b.id)).map(source=>source.id);
     if (!eligible.length) throw new WorkspaceRefreshDenied("No connected sources");
-    const cost=(id:string)=>{const source=workspaceSources.find(s=>s.id===id);return 1+(source?.sectionFeedUrls?.length??0);};
+    const cost=(id:string)=>{const source=workspaceSources.find(s=>s.id===id);return source?sourceInitialRequestCost(source):1;};
     if(eligible.reduce((sum,id)=>sum+cost(id),0)>workspaceSourceRequestBudget)throw new WorkspaceRefreshDenied("Source plan exceeds the daily request budget");
     // The database supplies the Mexico City calendar day; callers cannot choose or reset it.
     await client.query(`INSERT INTO product_workspace_scan_runs(id,workspace_id,source_ids) VALUES($1,$2,$3::jsonb)

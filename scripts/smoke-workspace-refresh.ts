@@ -8,11 +8,11 @@ import { personalMessages, workspaceRefreshMessage } from "../src/lib/product/me
 import { refreshWorkspaceStep, type WorkspaceRefreshResult } from "../src/lib/product/workspace-refresh";
 import type { Pool } from "pg";
 
-assert.equal(workspaceSources.length,36);
+assert.equal(workspaceSources.length,38);
 assert.deepEqual(new Set(workspaceSources.map(s=>s.id)),new Set(getProfileSourceCatalog("NO").sources.filter(s=>s.publication!=="premium_locked").map(s=>s.id)));
-assert.equal(workspaceSources.filter(s=>s.mode==="rss").length,14);
-assert.equal(workspaceSources.filter(s=>s.mode==="page").length,5);
-assert.equal(workspaceSources.filter(s=>s.mode==="paused").length,17);
+assert.equal(workspaceSources.filter(s=>s.mode==="rss").length,18);
+assert.equal(workspaceSources.filter(s=>s.mode==="page").length,4);
+assert.equal(workspaceSources.filter(s=>s.mode==="paused").length,16);
 assert.equal(workspaceSources.find(s=>s.id==="no-mx-el-pais")!.host,"elpais.com");
 assert.equal(workspaceSources.find(s=>s.id==="no-mx-el-pais")!.mode,"rss");
 assert.equal(workspaceSources.find(s=>s.id==="no-mx-reforma")!.mode,"rss");
@@ -43,7 +43,7 @@ assert.notEqual(referencePageHash(`<main>${body}</main>`),referencePageHash(`<ma
 assert.throws(()=>referencePageHash("<html><title>Just a moment...</title><main>Challenge</main></html>"));
 assert.throws(()=>referencePageHash("<html><main>Empty</main></html>"));
 const government={...workspaceSources.find(s=>s.id==="no-mx-ud-news")!,mode:"rss" as const};
-assert.equal(workspaceSources.find(s=>s.id===government.id)!.mode,"paused");
+assert.equal(workspaceSources.find(s=>s.id===government.id)!.mode,"rss");
 const calendar=parsePilotFeed(`<rss><channel><item><title>Norge Mexico minister</title><link>https://${government.host}/no/dep/kalender/event/</link><pubDate>${new Date().toUTCString()}</pubDate></item></channel></rss>`,government).items[0];
 assert.equal(calendar.contentKind,"reference");
 assert.equal(evaluateCandidate(calendar,{id:"fixture",homeCountry:"NO",countries:["MX"]}).status,"held");
@@ -89,13 +89,13 @@ try {
 } finally {globalThis.fetch=fetchBefore;}
 
 // An older in-progress run may still contain a source that has since been reviewed and paused.
-const run={id:"run",status:"running",source_ids:[government.id],completed_source_ids:[] as string[],report:[]};
+const run={id:"run",status:"running",source_ids:["no-mx-embassy-news"],completed_source_ids:[] as string[],report:[]};
 let savedReport: Array<{source:string;skipped?:boolean;error?:string}>=[];
 let released=0;
 const db={connect:async()=>({release:()=>released++,query:async(sql:string,params:unknown[]=[])=>{
   if(sql.includes("current_user")) return {rows:[{role:"missiondesk_personal_app"}]};
   if(sql.includes("FROM product_workspaces w")) return {rows:[{id:"workspace",home_country:"NO",countries:["MX"]}]};
-  if(sql.includes("SELECT s.source_id")) return {rows:[{source_id:government.id},{source_id:"no-mx-noref"}]};
+  if(sql.includes("SELECT s.source_id")) return {rows:[{source_id:"no-mx-embassy-news"},{source_id:"no-mx-noref"}]};
   if(sql.includes("INSERT INTO product_workspace_scan_runs")) assert.deepEqual(JSON.parse(params[2] as string),["no-mx-noref"],"Reviewed holds must be excluded even before database configuration is synchronized");
   if(sql.includes("SELECT * FROM product_workspace_scan_runs")) return {rows:[run]};
   if(sql.includes("UPDATE product_workspace_scan_runs")) {
@@ -108,7 +108,7 @@ try {
   globalThis.fetch=async()=>{throw new Error("Paused sources must not be fetched");};
   const result=await refreshWorkspaceStep("account","NO",db);
   assert.deepEqual(result,{state:"complete",processed:1,total:1,partial:false});
-  assert.deepEqual(savedReport,[{source:government.id,skipped:true}]);
+  assert.deepEqual(savedReport,[{source:"no-mx-embassy-news",skipped:true}]);
   run.status="partial";
   assert.deepEqual(await refreshWorkspaceStep("account","NO",db),{state:"reused",processed:1,total:1,partial:true},"Historical partial status must be retained for diagnostics");
   assert.equal(released,2);
@@ -144,4 +144,4 @@ try {
   failure=new Denied();assert.equal((await route.POST(request())).status,403);
   failure=new Error("Private database detail");const unavailable=await route.POST(request());assert.equal(unavailable.status,503);assert.deepEqual(await unavailable.json(),{error:"refresh_unavailable"});
 } finally {for(const key of keys) if(saved[key]===undefined) delete process.env[key];else process.env[key]=saved[key];mock.restoreAll();}
-console.log("[smoke:workspace-refresh] All 36 non-premium entries accounted for; RSS encoding and publisher hosts, paused Milenio, reference hashes, calendar exclusion, redirect/size boundaries, feature gates, auth, CSRF, input isolation and private errors passed. No paid services used.");
+console.log("[smoke:workspace-refresh] All 38 non-premium entries accounted for; RSS encoding and publisher hosts, paused Milenio, reference hashes, calendar exclusion, redirect/size boundaries, feature gates, auth, CSRF, input isolation and private errors passed. No paid services used.");

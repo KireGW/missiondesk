@@ -1,0 +1,60 @@
+{
+  "originalFixtureSha256": "339d2709c0b648e64baacb9b0fe67b564affa551633720fab346d3d550bf998f",
+  "originalRun": {
+    "passed": 203,
+    "total": 210
+  },
+  "originalReferenceRelabelled": false,
+  "note": "Correction concerns new synthetic test expectations only. Original fixture/result retained. Seven fictional game cases were already unqualified; this changes no classification or model code.",
+  "cases": [
+    {
+      "id": "MX-private-spending",
+      "originalExpectedNoise": false,
+      "assertNoiseReason": false,
+      "requireNotQualified": true,
+      "reason": "The scenario is explicitly a fictional strategy-game budget. It must not qualify as an actual institutional decision; assigning a specific sports-versus-gaming noise reason is not required."
+    },
+    {
+      "id": "NI-private-spending",
+      "originalExpectedNoise": false,
+      "assertNoiseReason": false,
+      "requireNotQualified": true,
+      "reason": "The scenario is explicitly a fictional strategy-game budget. It must not qualify as an actual institutional decision; assigning a specific sports-versus-gaming noise reason is not required."
+    },
+    {
+      "id": "CR-private-spending",
+      "originalExpectedNoise": false,
+      "assertNoiseReason": false,
+      "requireNotQualified": true,
+      "reason": "The scenario is explicitly a fictional strategy-game budget. It must not qualify as an actual institutional decision; assigning a specific sports-versus-gaming noise reason is not required."
+    },
+    {
+      "id": "GT-private-spending",
+      "originalExpectedNoise": false,
+      "assertNoiseReason": false,
+      "requireNotQualified": true,
+      "reason": "The scenario is explicitly a fictional strategy-game budget. It must not qualify as an actual institutional decision; assigning a specific sports-versus-gaming noise reason is not required."
+    },
+    {
+      "id": "HN-private-spending",
+      "originalExpectedNoise": false,
+      "assertNoiseReason": false,
+      "requireNotQualified": true,
+      "reason": "The scenario is explicitly a fictional strategy-game budget. It must not qualify as an actual institutional decision; assigning a specific sports-versus-gaming noise reason is not required."
+    },
+    {
+      "id": "SV-private-spending",
+      "originalExpectedNoise": false,
+      "assertNoiseReason": false,
+      "requireNotQualified": true,
+      "reason": "The scenario is explicitly a fictional strategy-game budget. It must not qualify as an actual institutional decision; assigning a specific sports-versus-gaming noise reason is not required."
+    },
+    {
+      "id": "BZ-private-spending",
+      "originalExpectedNoise": false,
+      "assertNoiseReason": false,
+      "requireNotQualified": true,
+      "reason": "The scenario is explicitly a fictional strategy-game budget. It must not qualify as an actual institutional decision; assigning a specific sports-versus-gaming noise reason is not required."
+    }
+  ]
+}

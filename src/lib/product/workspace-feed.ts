@@ -1,3 +1,4 @@
+import {publicationSql} from "@/lib/product/publication-date";
 import { getProductPool } from "@/lib/product/store";
 import { workspacePolicyKey, type WorkspacePolicy } from "@/lib/product/workspace-candidates";
 import type { PersonalFeed } from "@/lib/product/feed";
@@ -25,19 +26,19 @@ export async function addWorkspaceFeed(accountId: string, preferences: PersonalP
     const policy: WorkspacePolicy = { id: workspace.id, homeCountry: workspace.home_country, countries: workspace.countries };
     const sources = (await client.query(`SELECT p.id, p.name, p.language, p.fetch_mode, p.last_success_at, p.truncated, p.last_error
       FROM product_public_sources p JOIN product_workspace_sources s ON s.source_id=p.id WHERE s.workspace_id=$1`, [workspace.id])).rows;
-    const candidates = (await client.query(`SELECT a.id,a.source_id,a.title,a.excerpt,a.url,a.published_at,a.countries,a.content_kind,c.score,p.name,p.language FROM product_workspace_candidates c
+    const candidates = (await client.query(`SELECT a.id,a.source_id,a.title,a.excerpt,a.url,a.published_at,a.published_date::text,a.publication_zone,a.countries,a.content_kind,c.score,p.name,p.language FROM product_workspace_candidates c
       JOIN product_public_articles a ON a.id=c.article_id JOIN product_public_sources p ON p.id=a.source_id
       WHERE c.workspace_id=$1 AND c.policy_key=$2 AND c.content_hash=a.content_hash AND c.status='selected'
-        AND a.published_at > now() - interval '7 days' AND a.published_at <= now() + interval '5 minutes'
-      ORDER BY ${workspaceRankSql} DESC, a.published_at DESC, a.id LIMIT $3`, [workspace.id, workspacePolicyKey(policy), Math.min(limit * 3, 300)])).rows;
-    const reviewNeeded=(await client.query(`SELECT a.id,a.source_id,a.title,a.excerpt,a.url,a.published_at,a.countries,a.content_kind,c.score,c.reason,p.name,p.language
+        AND ${publicationSql()} > now() - interval '7 days' AND ${publicationSql()} <= now() + interval '5 minutes'
+      ORDER BY ${workspaceRankSql.replaceAll("a.published_at",publicationSql())} DESC, ${publicationSql()} DESC, a.id LIMIT $3`, [workspace.id, workspacePolicyKey(policy), Math.min(limit * 3, 300)])).rows;
+    const reviewNeeded=(await client.query(`SELECT a.id,a.source_id,a.title,a.excerpt,a.url,a.published_at,a.published_date::text,a.publication_zone,a.countries,a.content_kind,c.score,c.reason,p.name,p.language
       FROM product_workspace_candidates c JOIN product_public_articles a ON a.id=c.article_id
       JOIN product_workspace_sources s ON s.source_id=a.source_id AND s.workspace_id=c.workspace_id
       JOIN product_public_sources p ON p.id=a.source_id
       WHERE c.workspace_id=$1 AND c.policy_key=$2 AND c.content_hash=a.content_hash
         AND c.status='held' AND c.reason IN ('review_needed','country_uncertain_or_outside') AND a.content_kind='news'
-        AND a.published_at>now()-interval '7 days' AND a.published_at<=now()+interval '5 minutes'
-      ORDER BY a.published_at DESC,a.id LIMIT $3`,[workspace.id,workspacePolicyKey(policy),currentSignalReviewLimit])).rows;
+        AND ${publicationSql()}>now()-interval '7 days' AND ${publicationSql()}<=now()+interval '5 minutes'
+      ORDER BY ${publicationSql()} DESC,a.id LIMIT $3`,[workspace.id,workspacePolicyKey(policy),currentSignalReviewLimit])).rows;
     const held = (await client.query(`SELECT COUNT(*)::int AS count FROM product_workspace_candidates c
       JOIN product_public_articles a ON a.id=c.article_id WHERE c.workspace_id=$1 AND c.policy_key=$2
       AND c.content_hash=a.content_hash AND c.status='held' AND a.fetched_at > now() - interval '7 days'`,

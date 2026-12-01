@@ -84,16 +84,51 @@ const norwegianProposals: readonly ProfileSourceProposal[] = [
       es: "La dirección está enlazada desde el sitio oficial de la embajada, pero la consulta automática de MissionDesk devolvió HTTP 403 durante la comprobación. No se ha verificado ningún flujo RSS/Atom que funcione. La fuente sigue pausada y por ahora solo puede leerse manualmente mediante el enlace; no se importan señales de ella. La importación automática requiere una conexión funcional y permitida, además de verificar las fechas de publicación y los vínculos con los países de seguimiento de la sede." },
   },
   {
-    id: "no-mx-ud-news", name: "Utenriksdepartementet / Regjeringen.no", url: "https://www.regjeringen.no/no/aktuelt/rss/id2581966/",
-    discoveredFeedUrl: "https://www.regjeringen.no/no/rss/Rss/2581966/",
-    language: "nb", group: "norway", kind: "news", publication: "proposed", reviewedOn: "2026-10-28",
-    purpose: { sv: "Norsk utrikespolitik med uttrycklig koppling till stationens bevakningsländer.", nb: "Norsk utenrikspolitikk med uttrykkelig tilknytning til stasjonens overvåkingsland.",
-      en: "Norwegian foreign policy with an explicit connection to the station's monitored countries.", es: "Política exterior noruega con un vínculo explícito con los países de seguimiento de la sede." },
-    review: { sv: "Pausad efter kvalitetskontroll. RSS svarade HTTP 200, men de första 20 posterna var framtida kalenderposter, inte ett verifierat nyhetsurval från UD. Nyhetssökvägen räcker inte för att skilja innehållstyperna åt. Källan återaktiveras först när departement, innehållstyp, publiceringsdatum och koppling till bevakningsländerna kan verifieras. Sparat material och tidigare granskningshistorik behålls.",
-      nb: "Satt på pause etter kvalitetskontroll. RSS svarte HTTP 200, men de første 20 oppføringene var fremtidige kalenderoppføringer, ikke et bekreftet nyhetsutvalg fra UD. Nyhetsstien alene skiller ikke innholdstypene. Kilden aktiveres først når departement, innholdstype, publiseringsdato og tilknytning til overvåkingslandene kan bekreftes. Lagret materiale og tidligere vurderingshistorikk beholdes.",
-      en: "Paused following a quality review. The RSS returned HTTP 200, but its first 20 entries were future calendar events, not a verified Foreign Ministry news selection. The news URL path alone does not distinguish content types. Reactivation requires verified department, content type, publication dates and monitored-country connections. Saved material and previous review history are retained.",
-      es: "Pausada tras revisar la calidad. El RSS respondió HTTP 200, pero sus primeras 20 entradas eran eventos futuros de calendario, no una selección verificada de noticias del Ministerio de Exteriores. La ruta de noticias no distingue por sí sola los tipos de contenido. La reactivación requiere verificar la dependencia, el tipo de contenido, las fechas de publicación y los vínculos con los países observados. Se conservan el material guardado y el historial de revisión." },
+  "id": "no-mx-ud-news",
+  "name": "Regjeringen.no (norsk)",
+  "url": "https://www.regjeringen.no/no/rss/Rss/2006120/",
+  "discoveredFeedUrl": "https://www.regjeringen.no/no/rss/Rss/2006120/",
+  "language": "nb",
+  "group": "norway",
+  "kind": "news",
+  "publication": "proposed",
+  "reviewedOn": "2026-12-01",
+  "purpose": {
+    "sv": "Officiella norska nyheter med uttrycklig koppling till bevakningsländerna.",
+    "nb": "Offisielle norske nyheter med uttrykkelig tilknytning til overvåkingslandene.",
+    "en": "Official Norwegian news with an explicit connection to monitored countries.",
+    "es": "Noticias oficiales noruegas con un vínculo explícito con los países de seguimiento."
   },
+  "review": {
+    "sv": "Verifierat nyhetsflöde för nyheter och pressmeddelanden. Endast färskt material med koppling till bevakningsländerna importeras. Kalenderflödet används inte.",
+    "nb": "Bekreftet nyhetsstrøm for nyheter og pressemeldinger. Bare ferskt materiale knyttet til overvåkingslandene importeres. Kalenderstrømmen brukes ikke.",
+    "en": "Verified news and press-release feed. Only fresh material connected to monitored countries is imported. The calendar feed is not used.",
+    "es": "Flujo verificado de noticias y comunicados. Solo se importa material reciente vinculado con los países de seguimiento. No se utiliza el calendario."
+  }
+},
+  {
+  "id": "no-mx-ud-news-en",
+  "name": "Regjeringen.no (English)",
+  "url": "https://www.regjeringen.no/en/rss/Rss/2006120/",
+  "discoveredFeedUrl": "https://www.regjeringen.no/en/rss/Rss/2006120/",
+  "language": "en",
+  "group": "norway",
+  "kind": "news",
+  "publication": "proposed",
+  "reviewedOn": "2026-12-01",
+  "purpose": {
+    "sv": "Officiella norska nyheter med uttrycklig koppling till bevakningsländerna.",
+    "nb": "Offisielle norske nyheter med uttrykkelig tilknytning til overvåkingslandene.",
+    "en": "Official Norwegian news with an explicit connection to monitored countries.",
+    "es": "Noticias oficiales noruegas con un vínculo explícito con los países de seguimiento."
+  },
+  "review": {
+    "sv": "Verifierat nyhetsflöde för nyheter och pressmeddelanden. Endast färskt material med koppling till bevakningsländerna importeras. Kalenderflödet används inte.",
+    "nb": "Bekreftet nyhetsstrøm for nyheter og pressemeldinger. Bare ferskt materiale knyttet til overvåkingslandene importeres. Kalenderstrømmen brukes ikke.",
+    "en": "Verified news and press-release feed. Only fresh material connected to monitored countries is imported. The calendar feed is not used.",
+    "es": "Flujo verificado de noticias y comunicados. Solo se importa material reciente vinculado con los países de seguimiento. No se utiliza el calendario."
+  }
+},
   {
     id: "no-mx-ud-advisory", name: "UD: Mexico – reiseinformasjon",
     url: "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_mexico/id2416296/",
@@ -116,14 +151,50 @@ const norwegianProposals: readonly ProfileSourceProposal[] = [
       es: "Estadísticas oficiales verificadas. Una futura conexión debe seleccionar cada país de seguimiento e indicar el periodo estadístico; los totales mundiales no son cifras bilaterales." },
   },
   {
-    id: "no-mx-efta", name: "EFTA: Mexico", url: "https://www.efta.int/trade-relations/free-trade-network/mexico",
-    language: "en", group: "norway", kind: "reference", publication: "proposed", reviewedOn,
-    purpose: { sv: "EFTA–Mexiko: handel, avtalsram och marknadstillträde.", nb: "EFTA–Mexico: handel, avtaleramme og markedsadgang.",
-      en: "EFTA–Mexico: trade, treaty framework and market access.", es: "AELC–México: comercio, marco del acuerdo y acceso al mercado." },
-    review: { sv: "Officiell Mexikosida verifierad. Referensmaterial, inte ett löpande nyhetsflöde. Avtalsdatum får inte förväxlas med publiceringsdatum för en ny signal.", nb: "Offisiell Mexico-side bekreftet. Referansemateriale, ikke en løpende nyhetsstrøm. Avtaledatoer må ikke forveksles med publiseringsdato for et nytt signal.",
-      en: "Official Mexico page verified. Reference material, not an ongoing news feed. Treaty dates must not be mistaken for the publication date of a new signal.",
-      es: "Página oficial sobre México verificada. Es material de referencia, no un flujo continuo de noticias. Las fechas de los acuerdos no deben confundirse con la fecha de publicación de una señal nueva." },
+  "id": "no-mx-efta",
+  "name": "EFTA: Mexico",
+  "url": "https://www.efta.int/media-resources/news?keyword=Mexico",
+  "language": "en",
+  "group": "norway",
+  "kind": "news",
+  "publication": "proposed",
+  "reviewedOn": "2026-12-01",
+  "evidenceUrl": "https://www.efta.int/trade-relations/free-trade-network/mexico",
+  "purpose": {
+    "sv": "Nyheter om EFTA–Mexiko och Norges intressen som EFTA-medlem.",
+    "nb": "Nyheter om EFTA–Mexico og norske interesser som EFTA-medlem.",
+    "en": "EFTA–Mexico news and Norwegian interests as an EFTA member.",
+    "es": "Noticias AELC–México e intereses noruegos como miembro de la AELC."
   },
+  "review": {
+    "sv": "Verifierad officiell nyhetslista med Mexikofilter. Artikelns publiceringsdatum används; äldre avtalsdatum behandlas som bakgrund.",
+    "nb": "Bekreftet offisiell nyhetsliste med Mexico-filter. Artikkelens publiseringsdato brukes; eldre avtaledatoer behandles som bakgrunn.",
+    "en": "Verified official news list filtered for Mexico. Article publication dates are used; historic treaty dates remain background.",
+    "es": "Lista oficial verificada con filtro para México. Se usan las fechas de publicación; las fechas históricas de los tratados son contexto."
+  }
+},
+  {
+  "id": "no-mx-ustr-news",
+  "name": "USTR – official trade news",
+  "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+  "language": "en",
+  "group": "norway",
+  "kind": "news",
+  "publication": "proposed",
+  "reviewedOn": "2026-12-01",
+  "purpose": {
+    "sv": "USA:s handelspolitik med uttrycklig koppling till Mexiko, Norge eller bevakningsländerna.",
+    "nb": "USAs handelspolitikk med uttrykkelig tilknytning til Mexico, Norge eller overvåkingslandene.",
+    "en": "US trade policy with explicit links to Mexico, Norway or monitored countries.",
+    "es": "Política comercial de EE. UU. con vínculos explícitos con México, Noruega o los países de seguimiento."
+  },
+  "review": {
+    "sv": "Verifierad officiell lista och avgränsad artikelhämtning. Kopplingen måste finnas i originaltexten. Datum utan klockslag visas som datum.",
+    "nb": "Bekreftet offisiell liste og avgrenset artikkelinnhenting. Tilknytningen må finnes i originalteksten. Datoer uten klokkeslett vises som dato.",
+    "en": "Verified official list with bounded article retrieval. Connections must appear in the original text. Day-only publication evidence is shown without an invented clock.",
+    "es": "Lista oficial verificada y consulta limitada de artículos. Los vínculos deben figurar en el texto original. Las fechas sin hora se muestran solo como fecha."
+  }
+},
   {
     id: "no-mx-innovation", name: "Innovasjon Norge", url: "https://www.innovasjonnorge.no/seksjon/nyheter",
     language: "nb", group: "norway", kind: "news", publication: "proposed", reviewedOn: "2026-10-28",

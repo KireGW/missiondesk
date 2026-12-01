@@ -1,0 +1,510 @@
+{
+  "approvedVersion": {
+    "version": "norway-selection-shadow-v2.1",
+    "mexicoMinimum": 45,
+    "regionalMinimum": 60,
+    "primaryBonus": 8,
+    "bilateralBonus": 12,
+    "limit": 30,
+    "institutionalEvidenceScore": 64
+  },
+  "sourceReportSha256": "52498306c0b32ae4b172d00e468046c5e583ee73b56b82438e332075c23e8e18",
+  "periods": [
+    {
+      "asOf": "2026-11-12T14:43:13.881Z",
+      "results": [
+        {},
+        {},
+        {
+          "items": [
+            {
+              "url": "https://www.regjeringen.no/en/whats-new/norway-seeks-to-modernise-25-year-old-trade-agreement-with-mexico/id3192252/",
+              "score": 95
+            },
+            {
+              "url": "https://www.elfinanciero.com.mx/economia/2026/11/11/inflacion-en-eu-aviva-apuestas-de-aumento-de-tasas-de-interes-de-la-fed-como-afectaria-al-peso-mexicano/",
+              "score": 68
+            },
+            {
+              "url": "https://elpais.com/mexico/2026-11-11/detenidos-dos-lideres-y-12-integrantes-del-cartel-de-sinaloa-en-chiapas.html",
+              "score": 66
+            },
+            {
+              "url": "https://www.reforma.com/duplicaria-trump-aranceles-a-mexico-si-no-detiene-caravanas/ar3313261",
+              "score": 62
+            },
+            {
+              "url": "https://lovefm.com/mexicos-cfe-assures-belize-of-continued-electricity-supply-following-high-level-talks/",
+              "score": 66
+            },
+            {
+              "url": "https://www.elfinanciero.com.mx/nacional/2026/11/12/claudia-sheinbaum-mananera-temas-hoy-12-de-noviembre-de-2026-en-vivo/",
+              "score": 58
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmvg2xdwnwezo?at_medium=RSS&at_campaign=rss",
+              "score": 64
+            },
+            {
+              "url": "https://lovefm.com/belize-deploys-additional-military-vessels-following-sarstoon-confrontation/",
+              "score": 64
+            },
+            {
+              "url": "https://elpais.com/mexico/2026-11-08/nuevo-golpe-al-cartel-jalisco-nueva-generacion-cae-en-zapopan-rafael-n-alias-r2.html",
+              "score": 70
+            },
+            {
+              "url": "https://lovefm.com/senate-approves-special-committee-to-investigate-belizes-electricity-shortages/",
+              "score": 76
+            },
+            {
+              "url": "https://elpais.com/mexico/2026-11-11/50-obras-maestras-del-thyssen-visitan-paseo-de-reforma-en-ciudad-de-mexico.html",
+              "score": 60
+            },
+            {
+              "url": "https://lovefm.com/belize-launches-project-to-strengthen-national-human-rights-protection/",
+              "score": 64
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/11/10/gina-hinojosa-texas-tmec-exportaciones-mexicanas-ia",
+              "score": 62
+            },
+            {
+              "url": "https://gatoencerrado.news/2026/11/09/medidas-para-frenar-precios-y-pobreza-extrema-en-el-salvador/",
+              "score": 60
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/mundo/nadia-beller-sale-de-bolivia-rumbo-a-mexico-recibe-asilo-diplomatico-en-medio-del-escandalo/",
+              "score": 58
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/estados/continua-la-violencia-en-sinaloa-reportan-dos-muertos-y-dos-heridos-en-culiacan-una-de-las-victimas-es-un-estudiante-del-conalep/",
+              "score": 58
+            },
+            {
+              "url": "https://www.elfinanciero.com.mx/economia/2026/11/08/banxico-evaluaba-bajar-la-tasa-desde-septiembre/",
+              "score": 70
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/10/politica/004n3pol?partner=rss",
+              "score": 62
+            },
+            {
+              "url": "https://elpais.com/mexico/2026-11-10/sheinbaum-acelera-su-reforma-anticorrupcion-en-plena-crisis-por-el-escandalo-del-ine.html",
+              "score": 64
+            },
+            {
+              "url": "https://expansion.mx/empresas/2026/11/10/pemex-deja-de-reportar-produccion-exclusiva-de-petroleo-crudo-para-elevar-cifras-con-condensados",
+              "score": 56
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/11/10/aguacate-mexicano-disputa-cosecha-california-tmec",
+              "score": 60
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/estados/alistan-operativo-de-seguridad-con-mas-de-6-mil-elementos-para-la-feria-ganadera-en-sinaloa-habra-exposiciones-de-animales-de-43-ranchos/",
+              "score": 52
+            },
+            {
+              "url": "https://confidencial.digital/noticias/corte-idh-ordeno-liberar-a-presos-politicos-condenados-por-la-masacre-del-19-de-julio-de-2014/",
+              "score": 64
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/11/11/menos-gasto-pemex-trenes-mas-imss-bienestar",
+              "score": 54
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/11/politica/008n1pol?partner=rss",
+              "score": 50
+            },
+            {
+              "url": "https://www.elfinanciero.com.mx/estados/2026/11/10/detienen-a-el-gio-presunto-segundo-al-mando-del-cartel-de-santa-rosa-de-lima-en-guanajuato/",
+              "score": 60
+            },
+            {
+              "url": "https://confidencial.digital/noticias/situacion-de-nicaragua-sigue-siendo-una-amenaza-para-ee-uu/",
+              "score": 60
+            },
+            {
+              "url": "https://lovefm.com/national-disaster-preparedness-exercise-tests-belizes-emergency-response-system/",
+              "score": 66
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/nacion/embajada-de-israel-habla-sobre-supuesta-presencia-de-exmilitares-en-chiapas-acusa-campana-alarmante-de-odio-contra-su-pais/",
+              "score": 54
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/11/politica/010n2pol?partner=rss",
+              "score": 46
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asOf": "2026-11-30T01:35:17.066Z",
+      "results": [
+        {},
+        {},
+        {
+          "items": [
+            {
+              "url": "https://www.eluniversal.com.mx/estados/delegacion-del-ezln-retoma-viaje-a-cdmx-tras-conseguir-camiones-gira-implicara-gastos-millonarios/",
+              "score": 62
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/estados/familiares-de-desaparecidos-en-jalisco-acusan-a-fiscalia-de-entorpecer-busquedas-suman-53-casos-en-noviembre/",
+              "score": 58
+            },
+            {
+              "url": "https://www.reforma.com/denuncia-hacienda-a-taddei-por-lavado/ar3323638",
+              "score": 58
+            },
+            {
+              "url": "https://confidencial.digital/mundo/relatora-onu-ira-a-mexico-tras-dos-noches-en-aeropuerto-de-costa-rica/",
+              "score": 56
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/29/politica/005n1pol?partner=rss",
+              "score": 52
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/29/politica/005n4pol?partner=rss",
+              "score": 52
+            },
+            {
+              "url": "https://lovefm.com/un-committee-questions-belize-over-detainee-rights-police-conduct-and-emergency-powers/",
+              "score": 68
+            },
+            {
+              "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+              "score": 54
+            },
+            {
+              "url": "https://www.pressoffice.gov.bz/belize-marks-commencement-of-domestic-and-intimate-partner-violence-prohibition-law/",
+              "score": 66
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/11/27/motivos-hacienda-pagos-digitales-gasolineras-casetas",
+              "score": 56
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/11/27/tendencias-globales-que-perfilan-el-futuro-de-las-inversiones-en-mexico",
+              "score": 56
+            },
+            {
+              "url": "https://lovefm.com/mexican-ambassador-highlights-potential-benefits-of-tren-maya-expansion-to-belize/",
+              "score": 54
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/29/politica/007n3pol?partner=rss",
+              "score": 48
+            },
+            {
+              "url": "https://gatoencerrado.news/2026/11/23/seguridad-justicia-regimen-excepcion-el-salvador/",
+              "score": 66
+            },
+            {
+              "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/segob-garantiza-libre-paso-al-ezln-por-que-se-retraso-la-caravana-a-la-cdmx/",
+              "score": 46
+            },
+            {
+              "url": "https://www.pressoffice.gov.bz/stakeholders-review-belizes-first-national-policy-on-migration-and-development/",
+              "score": 60
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmwy479wz91no?at_medium=RSS&at_campaign=rss",
+              "score": 64
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/11/23/pib-de-mexico-crece-0-9-tercer-trimestre-pierde-ritmo-inegi",
+              "score": 64
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/29/politica/004n1pol?partner=rss",
+              "score": 46
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/11/27/campo-mexicano-guerra-comercial-si-eu-limita-fresa",
+              "score": 48
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c5rmgkv2lk73o?at_medium=RSS&at_campaign=rss",
+              "score": 58
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/videos/cm62p9y3y04qo?at_medium=RSS&at_campaign=rss",
+              "score": 54
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/nacion/harfuch-anuncia-reforzamiento-de-seguridad-en-sinaloa-tras-captura-del-chapo-isidro-acusa-impunidad-y-omision-de-autoridades/",
+              "score": 54
+            },
+            {
+              "url": "https://www.reforma.com/permitio-corrupcion-de-autoridades-impunidad-en-sinaloa/ar3319743",
+              "score": 50
+            },
+            {
+              "url": "https://elpais.com/mexico/2026-11-23/armas-en-el-congreso-mexicano-la-sospecha-de-que-algunos-escoltas-entran-con-pistola-activa-las-alarmas.html",
+              "score": 48
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-descarta-salida-de-harfuch-al-frente-de-la-secretaria-de-seguridad-no-se-de-donde-salio-ese-rumor-dice/",
+              "score": 52
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/23/politica/008n1pol?partner=rss",
+              "score": 50
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/11/23/sheinbaum-empresas-china-filtro-inversion-extranjera",
+              "score": 46
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/23/politica/012n1pol?partner=rss",
+              "score": 46
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asOf": "2026-11-30T15:51:12.248Z",
+      "results": [
+        {},
+        {},
+        {
+          "items": [
+            {
+              "url": "https://www.eluniversal.com.mx/metropoli/se-activa-la-alerta-sismica-en-la-cdmx/",
+              "score": 64
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/estados/delegacion-del-ezln-retoma-viaje-a-cdmx-tras-conseguir-camiones-gira-implicara-gastos-millonarios/",
+              "score": 62
+            },
+            {
+              "url": "https://criterio.hn/honduras-objeta-arbitraje-de-300-millones-promovido-por-sociedades-de-grupo-emco/",
+              "score": 64
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/estados/familiares-de-desaparecidos-en-jalisco-acusan-a-fiscalia-de-entorpecer-busquedas-suman-53-casos-en-noviembre/",
+              "score": 58
+            },
+            {
+              "url": "https://www.reforma.com/denuncia-hacienda-a-taddei-por-lavado/ar3323638",
+              "score": 58
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/30/politica/004n3pol?partner=rss",
+              "score": 54
+            },
+            {
+              "url": "https://elpais.com/mexico/2026-11-30/la-industria-de-mexico-busca-su-propia-energia-ante-los-limites-de-la-red-electrica-nacional.html",
+              "score": 54
+            },
+            {
+              "url": "https://www.elfinanciero.com.mx/economia/2026/11/30/exportaciones-mexicanas-anotan-maximo-y-crecen-30-por-ciento/",
+              "score": 52
+            },
+            {
+              "url": "https://lovefm.com/un-committee-questions-belize-over-detainee-rights-police-conduct-and-emergency-powers/",
+              "score": 68
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/29/politica/005n4pol?partner=rss",
+              "score": 52
+            },
+            {
+              "url": "https://www.pressoffice.gov.bz/belize-marks-commencement-of-domestic-and-intimate-partner-violence-prohibition-law/",
+              "score": 66
+            },
+            {
+              "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+              "score": 54
+            },
+            {
+              "url": "https://confidencial.digital/mundo/relatora-onu-ira-a-mexico-tras-dos-noches-en-aeropuerto-de-costa-rica/",
+              "score": 56
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/29/politica/005n1pol?partner=rss",
+              "score": 52
+            },
+            {
+              "url": "https://gatoencerrado.news/2026/11/23/seguridad-justicia-regimen-excepcion-el-salvador/",
+              "score": 66
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/11/27/motivos-hacienda-pagos-digitales-gasolineras-casetas",
+              "score": 56
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/11/27/tendencias-globales-que-perfilan-el-futuro-de-las-inversiones-en-mexico",
+              "score": 56
+            },
+            {
+              "url": "https://lovefm.com/mexican-ambassador-highlights-potential-benefits-of-tren-maya-expansion-to-belize/",
+              "score": 54
+            },
+            {
+              "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/segob-garantiza-libre-paso-al-ezln-por-que-se-retraso-la-caravana-a-la-cdmx/",
+              "score": 46
+            },
+            {
+              "url": "https://www.pressoffice.gov.bz/stakeholders-review-belizes-first-national-policy-on-migration-and-development/",
+              "score": 60
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/29/politica/007n3pol?partner=rss",
+              "score": 48
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/11/27/campo-mexicano-guerra-comercial-si-eu-limita-fresa",
+              "score": 48
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/29/politica/004n1pol?partner=rss",
+              "score": 46
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/videos/cm62p9y3y04qo?at_medium=RSS&at_campaign=rss",
+              "score": 54
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "asOf": "2026-12-01T17:27:39.542Z",
+      "results": [
+        {},
+        {},
+        {
+          "items": [
+            {
+              "url": "https://lovefm.com/magnitude-6-8-earthquake-in-southern-mexico-sends-tremors-across-belize/",
+              "score": 78
+            },
+            {
+              "url": "https://ticotimes.net/2026/11/30/mexico-earthquake-6-8-chiapas-no-tsunami-threat-costa-rica",
+              "score": 78
+            },
+            {
+              "url": "https://lovefm.com/belizes-state-of-emergency-ends-with-no-immediate-plans-for-renewal/",
+              "score": 80
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/nacion/consulado-de-mexico-en-fresno-brinda-proteccion-a-cinco-connacionales-fueron-detenidos-en-lamont-california/",
+              "score": 70
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/12/01/deficit-agropecuario-mexico-importaciones-record",
+              "score": 68
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/nacion/amnistia-internacional-insta-al-gobierno-de-sheinbaum-a-desmilitarizar-la-seguridad-publica-pide-plan-verificable/",
+              "score": 64
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/metropoli/se-activa-la-alerta-sismica-en-la-cdmx/",
+              "score": 64
+            },
+            {
+              "url": "https://www.reforma.com/prioriza-pemex-pagos-a-la-refinacion/ar3324815",
+              "score": 60
+            },
+            {
+              "url": "https://confidencial.digital/noticias/colombia-firma-un-decreto-que-establece-sus-limites-maritimos-con-nicaragua/",
+              "score": 64
+            },
+            {
+              "url": "https://lovefm.com/ministry-of-national-security-refutes-claims-of-guatemalan-border-breach/",
+              "score": 64
+            },
+            {
+              "url": "https://criterio.hn/honduras-objeta-arbitraje-de-300-millones-promovido-por-sociedades-de-grupo-emco/",
+              "score": 64
+            },
+            {
+              "url": "https://elpais.com/mexico/2026-12-01/el-ine-ignora-a-la-oposicion-y-aprueba-un-acuerdo-de-sobrerrepresentacion-que-beneficia-al-oficialismo.html",
+              "score": 54
+            },
+            {
+              "url": "https://www.pressoffice.gov.bz/belize-champions-rights-of-migrant-and-returning-women-at-sica-regional-forum/",
+              "score": 60
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-acusa-que-la-oposicion-busca-deslegitimar-eleccion-del-2027-por-falta-de-apoyo-que-les-toca-ganar-voluntad-popular-dice/",
+              "score": 56
+            },
+            {
+              "url": "https://www.elfinanciero.com.mx/nacional/2026/11/30/ine-aprueba-criterios-para-diputaciones-plurinominales-oposicion-acusa-servilismo-a-morena/",
+              "score": 54
+            },
+            {
+              "url": "https://expansion.mx/economia/2026/11/30/isr-pemex-ieps-caen-ingresos-shcp-octubre",
+              "score": 54
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/29/politica/005n4pol?partner=rss",
+              "score": 52
+            },
+            {
+              "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+              "score": 54
+            },
+            {
+              "url": "https://www.pressoffice.gov.bz/belize-marks-commencement-of-domestic-and-intimate-partner-violence-prohibition-law/",
+              "score": 66
+            },
+            {
+              "url": "https://lovefm.com/un-committee-questions-belize-over-detainee-rights-police-conduct-and-emergency-powers/",
+              "score": 68
+            },
+            {
+              "url": "https://www.reforma.com/denuncia-hacienda-a-taddei-por-lavado/ar3323638",
+              "score": 58
+            },
+            {
+              "url": "https://www.jornada.com.mx/2026/11/30/politica/004n3pol?partner=rss",
+              "score": 54
+            },
+            {
+              "url": "https://elpais.com/mexico/2026-11-30/la-industria-de-mexico-busca-su-propia-energia-ante-los-limites-de-la-red-electrica-nacional.html",
+              "score": 54
+            },
+            {
+              "url": "https://expansion.mx/empresas/2026/11/30/walmart-tiendas-inteligencia-artificial-mexico",
+              "score": 50
+            },
+            {
+              "url": "https://www.eluniversal.com.mx/estados/delegacion-del-ezln-retoma-viaje-a-cdmx-tras-conseguir-camiones-gira-implicara-gastos-millonarios/",
+              "score": 62
+            },
+            {
+              "url": "https://elpais.com/mexico/2026-12-01/la-deuda-de-mexico-con-los-huerfanos-de-feminicidios-comienza-por-contarlos.html",
+              "score": 48
+            },
+            {
+              "url": "https://www.elfinanciero.com.mx/economia/2026/11/30/exportaciones-mexicanas-anotan-maximo-y-crecen-30-por-ciento/",
+              "score": 52
+            },
+            {
+              "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/ine-pone-sobre-la-mesa-el-reparto-de-diputados-plurinominales-que-reglas-discutira-este-lunes/",
+              "score": 54
+            },
+            {
+              "url": "https://www.reforma.com/minimiza-sheinbaum-depreciacion-del-peso-frente-al-dolar/ar3324995",
+              "score": 46
+            },
+            {
+              "url": "https://confidencial.digital/mundo/relatora-onu-ira-a-mexico-tras-dos-noches-en-aeropuerto-de-costa-rica/",
+              "score": 56
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

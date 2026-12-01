@@ -12,8 +12,8 @@ export function canonicalSignalUrl(item: IntelligenceItem) {
   } catch { return item.source_url || item.id; }
 }
 
-export function selectBalancedWorkspaceItems(items: readonly IntelligenceItem[], policy: WorkspacePolicy, limit: number, now = Date.now()) {
-  const pool = items.map(item => ({ item, rank: workspaceRank(item.workspace_relevance ?? 0, item.published_at, now),
+export function selectBalancedWorkspaceItems(items: readonly IntelligenceItem[], policy: WorkspacePolicy, limit: number, now = Date.now(), options: {rankBonus?:(item:IntelligenceItem)=>number} = {}) {
+  const pool = items.map(item => ({ item, rank: workspaceRank(item.workspace_relevance ?? 0, item.published_at, now)+(options.rankBonus?.(item)??0),
     countries: (item.geographic_tags ?? []).filter(country => policy.countries.includes(country as typeof policy.countries[number])),
     headline: normalizeWorkspaceText(item.title_original).replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim(),
   })).sort((a, b) => b.rank - a.rank || Date.parse(b.item.published_at) - Date.parse(a.item.published_at) || a.item.id.localeCompare(b.item.id));

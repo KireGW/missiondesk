@@ -1,3 +1,4 @@
+import {publicationSql} from "@/lib/product/publication-date";
 import { createHash } from "node:crypto";
 import type { Pool } from "pg";
 import type { IntelligenceItem } from "@/lib/types";
@@ -73,17 +74,17 @@ export async function searchWorkspace(accountId: string, homeCountry: HomeCountr
     const workspacePolicy={id:workspace.id,homeCountry:workspace.home_country,countries:workspace.countries};
     const policy=workspacePolicyKey(workspacePolicy);
     // Both text and home-country predicates precede LIMIT; the country comes only from the trusted profile.
-    const result=await client.query(`SELECT a.id,a.source_id,a.title,a.excerpt,a.url,a.published_at,a.countries,a.content_kind,
+    const result=await client.query(`SELECT a.id,a.source_id,a.title,a.excerpt,a.url,a.published_at,a.published_date::text,a.publication_zone,a.countries,a.content_kind,
       p.name,p.language,c.score,coalesce(c.status,'unassessed') AS selection,
-      date_trunc('milliseconds',coalesce(a.published_at,a.fetched_at)) AS sort_time
+      date_trunc('milliseconds',coalesce(${publicationSql()},a.fetched_at)) AS sort_time
       FROM product_public_articles a JOIN product_workspace_sources s ON s.source_id=a.source_id AND s.workspace_id=$1
       JOIN product_public_sources p ON p.id=a.source_id
       LEFT JOIN product_workspace_candidates c ON c.workspace_id=$1 AND c.article_id=a.id AND c.content_hash=a.content_hash AND c.policy_key=$3
       WHERE ($2::text='' OR to_tsvector('simple',coalesce(a.title,'') || ' ' || coalesce(a.excerpt,'')) @@ websearch_to_tsquery('simple',$2))
         AND ($7::text IS NULL OR to_tsvector('simple',coalesce(a.title,'') || ' ' || coalesce(a.excerpt,'')) @@ to_tsquery('simple',$7))
-        AND coalesce(a.published_at,a.fetched_at)>=now()-$4::integer*interval '1 day'
-        AND coalesce(a.published_at,a.fetched_at)<=now()+interval '5 minutes'
-        AND ($5::timestamptz IS NULL OR (date_trunc('milliseconds',coalesce(a.published_at,a.fetched_at)),a.id)<($5::timestamptz,$6::text))
+        AND coalesce(${publicationSql()},a.fetched_at)>=now()-$4::integer*interval '1 day'
+        AND coalesce(${publicationSql()},a.fetched_at)<=now()+interval '5 minutes'
+        AND ($5::timestamptz IS NULL OR (date_trunc('milliseconds',coalesce(${publicationSql()},a.fetched_at)),a.id)<($5::timestamptz,$6::text))
       ORDER BY sort_time DESC,a.id DESC LIMIT 31`,[workspace.id,input.query,policy,productPlans[plan].archiveDays,input.cursor?.time ?? null,input.cursor?.id ?? null,
         input.homeOnly ? personalProfiles[homeCountry].homeTerms.join(" | ") : null]);
     const rows=result.rows.slice(0,30);

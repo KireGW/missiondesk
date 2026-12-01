@@ -349,7 +349,7 @@ export function PersonalDashboard({ initialFeed, initialPreferences, plan, selec
           {rows.map(({ item, content, relevance },index) => <article key={item.id} className={`${view === "meeting" ? "missiondesk-print-item " : ""}grid min-w-0 gap-4 py-5 md:grid-cols-[minmax(0,1fr)_10rem]`}>
             <div className="min-w-0">
               <div className="mb-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[var(--app-muted)]">
-                <span>{item.source_name}</span><time dateTime={item.published_at}>{personalDate(item.published_at, preferences.language)}</time>
+                <span>{item.source_name}</span><time dateTime={item.published_date??item.published_at}>{personalDate(item.published_at, preferences.language,item.published_date)}</time>
                 {view==="signals" && review.newIds.has(item.id) && <span data-current-new="true" title={reviewText.help} className="font-medium text-[var(--app-positive)]">{reviewText.label}</span>}
                 <span>{item.workspace_topic_unclassified?t.topicUnclassified:t.categories[personalCategory(item.category)]}</span>
                 <span>{t.contentLanguage}: {t.sourceLanguages[content.language] ?? content.language}</span>

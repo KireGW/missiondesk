@@ -1,3 +1,4 @@
+import {publicationSql} from "@/lib/product/publication-date";
 import type { PoolClient } from "pg";
 import type { IntelligenceItem } from "@/lib/types";
 import type { PersonalPreferences } from "@/lib/product/profiles";
@@ -20,13 +21,13 @@ export async function personalSelectionMaterial(client: PoolClient, accountId: s
       JOIN product_workspace_members m ON m.workspace_id=w.id WHERE m.account_id=$1 AND w.enabled`,[accountId])).rows;
     if (memberships.length === 1 && memberships[0].home_country === preferences.homeCountry) {
       const w = memberships[0], policy = {id:w.id,homeCountry:w.home_country,countries:w.countries};
-      const rows = (await client.query(`SELECT a.id,a.source_id,a.title,a.excerpt,a.url,a.published_at,a.countries,a.content_kind,
+      const rows = (await client.query(`SELECT a.id,a.source_id,a.title,a.excerpt,a.url,a.published_at,a.published_date::text,a.publication_zone,a.countries,a.content_kind,
         c.score,coalesce(c.status,'unassessed') AS selection,p.name,p.language FROM product_public_articles a
         JOIN product_workspace_sources s ON s.source_id=a.source_id AND s.workspace_id=$1
         JOIN product_public_sources p ON p.id=a.source_id
         LEFT JOIN product_workspace_candidates c ON c.workspace_id=$1 AND c.article_id=a.id AND c.content_hash=a.content_hash AND c.policy_key=$3
-        WHERE a.id=ANY($2::text[]) AND coalesce(a.published_at,a.fetched_at)>=now()-$4::integer*interval '1 day'
-          AND coalesce(a.published_at,a.fetched_at)<=now()+interval '5 minutes'`,[w.id,workspaceIds,workspacePolicyKey(policy),productPlans[plan].archiveDays])).rows;
+        WHERE a.id=ANY($2::text[]) AND coalesce(${publicationSql()},a.fetched_at)>=now()-$4::integer*interval '1 day'
+          AND coalesce(${publicationSql()},a.fetched_at)<=now()+interval '5 minutes'`,[w.id,workspaceIds,workspacePolicyKey(policy),productPlans[plan].archiveDays])).rows;
       result.push(...rows.map(row=>workspaceArticleToItem(row,policy)));
     }
   }

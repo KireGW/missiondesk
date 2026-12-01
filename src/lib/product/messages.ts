@@ -347,7 +347,8 @@ export function workspaceRefreshMessage(language: PersonalLanguage, result: Work
   return result.partial ? t.scanPartial : t.scanComplete;
 }
 
-export function personalDate(value: string | undefined, language: PersonalLanguage) {
+export function personalDate(value: string | undefined, language: PersonalLanguage, dayOnly?:string) {
+  if(dayOnly&&/^\d{4}-\d{2}-\d{2}$/.test(dayOnly))return new Intl.DateTimeFormat({sv:"sv-SE",nb:"nb-NO",es:"es-MX",en:"en-US"}[language],{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}).format(new Date(dayOnly+"T12:00:00Z"));
   if (!value || !Number.isFinite(Date.parse(value))) return personalMessages(language).notRecorded;
   const locale = { sv: "sv-SE", nb: "nb-NO", es: "es-MX", en: "en-US" }[language];
   return new Intl.DateTimeFormat(locale, {
