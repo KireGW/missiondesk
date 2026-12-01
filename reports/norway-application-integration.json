@@ -1,0 +1,16 @@
+{
+  "isolatedSyntheticDatabase": true,
+  "actualApiSqlAndDashboard": true,
+  "currentOnlyRecoveryAndFiltering": true,
+  "originalFeedItemsAndScoresUnchanged": true,
+  "searchRetainsOriginalScoresStatusesAndDayPrecision": true,
+  "prioritizedAndMeetingPersistPerAccount": true,
+  "reloadAndNewVerifiedIdentityRequest": true,
+  "meetingTitleDateOrderAndPrintMarkup": true,
+  "noInventedClockForDayOnlySources": true,
+  "archivedBookmarkPreservesDayPrecision": true,
+  "engineFingerprintsUnchangedByApplicationReadsAndSelections": true,
+  "reviewStatePreserved": true,
+  "externalCalls": 0,
+  "manualAuth0BrowserLogin": false
+}

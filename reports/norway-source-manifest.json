@@ -1,0 +1,747 @@
+{
+  "directory": "/private/tmp/missiondesk-norway-publish",
+  "parentDeployment": "dpl_CYoDBVtTqxjXMJKgh18g9SLgkwJh",
+  "projectId": "prj_Jns4BGp9hOZlf3e4BWmCndlUJKty",
+  "files": [
+    {
+      "path": ".github/dependabot.yml",
+      "sha1": "bb35460107038c0efb4d151dc0c003935f6f618f"
+    },
+    {
+      "path": ".github/workflows/pilot-security.yml",
+      "sha1": "4efff0207bb382cbea3beb9137d431a6190ad54e"
+    },
+    {
+      "path": ".vercelignore",
+      "sha1": "d9149839b1be3a0cba81d323a07023ae82e6c725"
+    },
+    {
+      "path": "README.md",
+      "sha1": "c5403e8f1d25fa0ba65eb6e507819701c877841b"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha1": "fa2c684e9e5e1a79c889d7e69ca2a73a86c61b87"
+    },
+    {
+      "path": "design/branding/auth0-login-theme.json",
+      "sha1": "1fea2ae5975cc198b4c89fe8c2c7030b8199f44b"
+    },
+    {
+      "path": "design/branding/missiondesk-logo-generation.json",
+      "sha1": "a471b24d0c15768a18698b00ab2b49ef3d47cec2"
+    },
+    {
+      "path": "design/branding/missiondesk-logo-preview.png",
+      "sha1": "a0c0a8140ecf73e94baef13ccf5f3b0172d7e6fd"
+    },
+    {
+      "path": "design/branding/missiondesk-logo-transparent.png",
+      "sha1": "3001a3b9dd93a79ec196f46de43eaf0e92596bf0"
+    },
+    {
+      "path": "docs/norway-mexico-sources.md",
+      "sha1": "1c4bb3532b525103ecd4bc1e0c45ce36425f475a"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "sha1": "2426c7e2543466fb79cfc978728c4b76d0ec11d2"
+    },
+    {
+      "path": "next-env.d.ts",
+      "sha1": "74635f30fa3725d419ad82533d70915846aa307a"
+    },
+    {
+      "path": "next.config.ts",
+      "sha1": "b1dc1fe148c5cd20fd302026f3ca72cd705aefba"
+    },
+    {
+      "path": "package-lock.json",
+      "sha1": "9e4ceee54357b6c2b9fd12acde04fed5e5e83b13"
+    },
+    {
+      "path": "package.json",
+      "sha1": "eda7c85f22f662cb36db83ada3e940145c5b629f"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "sha1": "8f8be689e9af58f80351df6e6b551146822f42a4"
+    },
+    {
+      "path": "public/brand/missiondesk-mark-v2.png",
+      "sha1": "8d933718ad674886d5473f8c3e8151761dbe008d"
+    },
+    {
+      "path": "src/app/account/page.tsx",
+      "sha1": "d848497effd4a90a9a525a0520743252ec29efcf"
+    },
+    {
+      "path": "src/app/account/sources/page.tsx",
+      "sha1": "e4272bbda9a2c4668b6bd62e70162fcd06178b8d"
+    },
+    {
+      "path": "src/app/api/intelligence/briefings/enqueue/route.ts",
+      "sha1": "4e58b8dec1cd844c1c86943c19dc337c4bb751ae"
+    },
+    {
+      "path": "src/app/api/intelligence/briefings/route.ts",
+      "sha1": "f7ae83a1690930d335d7a319daef0b2ea9066604"
+    },
+    {
+      "path": "src/app/api/intelligence/briefings/run/route.ts",
+      "sha1": "056ff394eff9efe8df79ba313883c89d03de88ad"
+    },
+    {
+      "path": "src/app/api/intelligence/cache/refresh/route.ts",
+      "sha1": "81e49e067e2fad9a8f15ad180e902b887cca9936"
+    },
+    {
+      "path": "src/app/api/intelligence/candidates/rank/route.ts",
+      "sha1": "c8c954c4092a6a4f472b381a91c0ec82b2e8c40e"
+    },
+    {
+      "path": "src/app/api/intelligence/candidates/route.ts",
+      "sha1": "371d84cca70ab53f960bb5eeef4811cbffd5e508"
+    },
+    {
+      "path": "src/app/api/intelligence/first-run/ensure/route.ts",
+      "sha1": "e12e3add46c26a669c6d206ebfa9002a5bba3641"
+    },
+    {
+      "path": "src/app/api/intelligence/first-run/run/route.ts",
+      "sha1": "4f2b535c471ec4d63378cdeee5dd3b16fb3d88bf"
+    },
+    {
+      "path": "src/app/api/intelligence/first-run/status/route.ts",
+      "sha1": "d67f4ff55e9f46951083b45101349dbb02c498b2"
+    },
+    {
+      "path": "src/app/api/intelligence/ingest/enqueue/route.ts",
+      "sha1": "86a213e3b954812ef7a97e032d8a0aeab4aea919"
+    },
+    {
+      "path": "src/app/api/intelligence/ingest/run/route.ts",
+      "sha1": "58551f6efb68a6179f41ab3e661de39136fb41c0"
+    },
+    {
+      "path": "src/app/api/intelligence/live/route.ts",
+      "sha1": "19681f655cc4d3cea40b162db9335896f4878c20"
+    },
+    {
+      "path": "src/app/api/intelligence/process/enqueue/route.ts",
+      "sha1": "0f65f566175675caf1e2ff7d14fde34b80e6c72b"
+    },
+    {
+      "path": "src/app/api/intelligence/process/run/route.ts",
+      "sha1": "12e24901b3e54a57a699df5cc307e3140ae406dd"
+    },
+    {
+      "path": "src/app/api/intelligence/processed/route.ts",
+      "sha1": "447a7652f8fedb3b6ac842a71f6b26568956aa5d"
+    },
+    {
+      "path": "src/app/api/intelligence/regional/route.ts",
+      "sha1": "d3044856a13a8ceb4cad9055254da7e98e15992e"
+    },
+    {
+      "path": "src/app/api/intelligence/signal-tracking/route.ts",
+      "sha1": "7a433eec8548aa64f76f311f6fa46fa090609e20"
+    },
+    {
+      "path": "src/app/api/intelligence/status/route.ts",
+      "sha1": "4b5e93f089c54e4324b2ba5a258dd9e1a8d8c7ba"
+    },
+    {
+      "path": "src/app/api/intelligence/upcoming/route.ts",
+      "sha1": "b127ae7b495a6e1ccc526fe84fe13385897b30de"
+    },
+    {
+      "path": "src/app/api/personal/current-review/route.ts",
+      "sha1": "98c2bf2d6cf83ea99142bfacc91937c53b193480"
+    },
+    {
+      "path": "src/app/api/personal/feed/refresh/route.ts",
+      "sha1": "791d94c5b7cf4072613d3b376e3c2129f4cf7d00"
+    },
+    {
+      "path": "src/app/api/personal/feed/route.ts",
+      "sha1": "823154de7216af6feb95bfc701306db2a976802a"
+    },
+    {
+      "path": "src/app/api/personal/profile/route.ts",
+      "sha1": "3e408a354ddc71dc2d5e13b539fee8033ee55e85"
+    },
+    {
+      "path": "src/app/api/personal/search/route.ts",
+      "sha1": "822519ede3fa51174d0816001d43a1f24b51fd23"
+    },
+    {
+      "path": "src/app/api/personal/selections/route.ts",
+      "sha1": "dd1be0b9c11c9605061444d35fe579d0174a4ad0"
+    },
+    {
+      "path": "src/app/api/sources/[id]/route.ts",
+      "sha1": "86d36887d6c3a7667f4cb432d78fcfe9ebc64249"
+    },
+    {
+      "path": "src/app/api/sources/reset/route.ts",
+      "sha1": "c3984bc185590ddad338836433461f2a26f7ae40"
+    },
+    {
+      "path": "src/app/api/sources/route.ts",
+      "sha1": "91859042391429f8167c2665432fd6c56214f221"
+    },
+    {
+      "path": "src/app/globals.css",
+      "sha1": "45cfe32ebf6ae0d354c135f779fc85f62c5daea9"
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "sha1": "c97ef7183d66ab2c7af3492df3fe26fe2b8210d1"
+    },
+    {
+      "path": "src/app/legal/page.tsx",
+      "sha1": "34dd9ef02d719029430db04342fe20b6ddadecc5"
+    },
+    {
+      "path": "src/app/page.tsx",
+      "sha1": "1256c7741055a499cfe4f1569a23a8b2398e7b18"
+    },
+    {
+      "path": "src/app/signed-out/page.tsx",
+      "sha1": "a8e82bd36acf511e9f0d262ba26bc23b55231b39"
+    },
+    {
+      "path": "src/app/sources/page.tsx",
+      "sha1": "ff9669477888e3e6d17b48f628358a567d2c937c"
+    },
+    {
+      "path": "src/components/dashboard/MissionDashboard.tsx",
+      "sha1": "d591b1efec16a99aa833c14e32a358aedb3dba63"
+    },
+    {
+      "path": "src/components/product/BrandLogo.tsx",
+      "sha1": "fe39f339d2d1ad851e5fad5c388eda0f48533ef7"
+    },
+    {
+      "path": "src/components/product/FreePlanDialog.tsx",
+      "sha1": "75d8915e7f6e9dfee7fa9cd3a5c460766883bbf6"
+    },
+    {
+      "path": "src/components/product/PersonalDashboard.tsx",
+      "sha1": "4f3043c8f2d52bca9416b09196c62543a89e7f30"
+    },
+    {
+      "path": "src/components/product/PremiumDialog.tsx",
+      "sha1": "17b7590130c0862d541d0bf052c2a612cbc9116b"
+    },
+    {
+      "path": "src/components/product/PremiumInfo.tsx",
+      "sha1": "6711abd8c753ecd9fb6cc1385cdd09ef8dc1ba98"
+    },
+    {
+      "path": "src/components/product/ProductFooter.tsx",
+      "sha1": "bef00f8d9f64d99dca8b61c7dde8d57c0d5264d7"
+    },
+    {
+      "path": "src/components/product/ProfileSettings.tsx",
+      "sha1": "775e161e25e689376c1e817764faebda3eb7d358"
+    },
+    {
+      "path": "src/components/product/ProfileSourceCatalog.tsx",
+      "sha1": "a7f9f083786bc9c8ba080d55313326f98434c6e3"
+    },
+    {
+      "path": "src/components/product/useCurrentReview.ts",
+      "sha1": "6fa68db5f3887d0b5b66f2aa57460b64db46d0de"
+    },
+    {
+      "path": "src/components/product/usePersonalSelections.ts",
+      "sha1": "12accb1168b9ab15585c0c75718485a45c94dd4b"
+    },
+    {
+      "path": "src/components/sources/SourceManager.tsx",
+      "sha1": "dead6b8efbc34d3d4cb62e81c876edd41ae3fc45"
+    },
+    {
+      "path": "src/lib/ai/briefing-generation.ts",
+      "sha1": "3a3eb0f38cbda15f0073e03ef5b83139b3075343"
+    },
+    {
+      "path": "src/lib/ai/model-settings.ts",
+      "sha1": "c10f14e9e098e849c5d26a182604b66822a0f34d"
+    },
+    {
+      "path": "src/lib/ai/national-processing.ts",
+      "sha1": "ad18138faecfcd27ef56764a914fb53f19ea38ec"
+    },
+    {
+      "path": "src/lib/ai/pipeline.ts",
+      "sha1": "2251cca5aaddeb11a5bde6c5a6629c57ee3f236c"
+    },
+    {
+      "path": "src/lib/ai/regional-processing.ts",
+      "sha1": "1f332d168a6fe3a074664837ea9f9a5600b1109c"
+    },
+    {
+      "path": "src/lib/ai/signal-scoring.ts",
+      "sha1": "9e878235b7a398f9a1405d716b7034275fd3feb9"
+    },
+    {
+      "path": "src/lib/ai/swedish-normalization.ts",
+      "sha1": "5b650cd18551a992a480f72ea90514703c00b591"
+    },
+    {
+      "path": "src/lib/ai/title-guardrail.ts",
+      "sha1": "1d94c99f9f82bda8bc377c4cf76bef6c08febca5"
+    },
+    {
+      "path": "src/lib/config/embassies/sweden-mexico.ts",
+      "sha1": "4df1d2242bf9c336f171440c9fea6be13225403f"
+    },
+    {
+      "path": "src/lib/db/migrations/0001_source_intelligence.sql",
+      "sha1": "592e8d2a77523229e41a8cbd75a1c007ba48e7f8"
+    },
+    {
+      "path": "src/lib/db/migrations/0002_ranked_candidates.sql",
+      "sha1": "eec994edfc9f33968d5bb185f9b1fbbbab10b521"
+    },
+    {
+      "path": "src/lib/db/migrations/0003_source_intelligence_cache_indexes.sql",
+      "sha1": "b8b43ff345ceae544525fca61b9299b7486ee9ed"
+    },
+    {
+      "path": "src/lib/db/migrations/0006_processed_items_event_date.sql",
+      "sha1": "f5e347b043c95230b97a33a07c21245dd4e40d47"
+    },
+    {
+      "path": "src/lib/db/migrations/0007_normalize_event_date_nulls.sql",
+      "sha1": "b61526979de857fe74e5bcf08f2af67a90915c7f"
+    },
+    {
+      "path": "src/lib/db/migrations/0008_temporal_signals.sql",
+      "sha1": "be5d86e5ed9c02010b505dd168271afb25c9e375"
+    },
+    {
+      "path": "src/lib/db/postgres.ts",
+      "sha1": "5b49d1ed76877d23d1a711e40ce7ca0bde077b2a"
+    },
+    {
+      "path": "src/lib/i18n/countries.ts",
+      "sha1": "e31ba0064dde72a43450eda9de313789bdcc8cdd"
+    },
+    {
+      "path": "src/lib/ingestion/geography.ts",
+      "sha1": "05fa0b3ec07677349e74485c37bcde230331518b"
+    },
+    {
+      "path": "src/lib/ingestion/live-intelligence.ts",
+      "sha1": "5dcff4f1a4ac6c2b7e9055c1af81cacd709af667"
+    },
+    {
+      "path": "src/lib/ingestion/market.ts",
+      "sha1": "e578295073b45ae4951be8594ef6bb9a5a4e55e3"
+    },
+    {
+      "path": "src/lib/ingestion/published-at.ts",
+      "sha1": "fc4f3a82b194cd0cebe67836f40e8980bc750d95"
+    },
+    {
+      "path": "src/lib/ingestion/raw-source-ingestion.ts",
+      "sha1": "574f607f0c3a7189fac97e743295cdfab7d7af61"
+    },
+    {
+      "path": "src/lib/ingestion/raw-source-worker.ts",
+      "sha1": "cad31a1592f8c8cf0a94e6b057c60fdf2ab2d07d"
+    },
+    {
+      "path": "src/lib/ingestion/registry.ts",
+      "sha1": "a093ccc0165255b45fabf6ba840246cc32ad4269"
+    },
+    {
+      "path": "src/lib/ingestion/rss.ts",
+      "sha1": "3494945f93221ef3c5404255ee1b3c00ec31f3ee"
+    },
+    {
+      "path": "src/lib/ingestion/social.ts",
+      "sha1": "05eda134c1f14cd6a3393d036182b09f15a23cf6"
+    },
+    {
+      "path": "src/lib/ingestion/source-catalog.ts",
+      "sha1": "ffe05b69b74fdd35878dfdbc23ed4eb988544b8f"
+    },
+    {
+      "path": "src/lib/ingestion/types.ts",
+      "sha1": "3b520bd5f5fea7ba14fecb009e7a7400317c12bc"
+    },
+    {
+      "path": "src/lib/ingestion/website.ts",
+      "sha1": "bed6da61327b3bf948d4927589aba6a4320d606b"
+    },
+    {
+      "path": "src/lib/intelligence/briefing-worker.ts",
+      "sha1": "b4a634fdf43fa41e08a9c204f8a511086fdd7f84"
+    },
+    {
+      "path": "src/lib/intelligence/cache-policy.ts",
+      "sha1": "6257c6189538f8d7d1eb283649c37177e856cd83"
+    },
+    {
+      "path": "src/lib/intelligence/content-kind.ts",
+      "sha1": "72403bce91586c83db50f802728a7956cacbb3ee"
+    },
+    {
+      "path": "src/lib/intelligence/dashboard-status-store.ts",
+      "sha1": "2decd425beb2279a5b9b4d919324ed88d4989a32"
+    },
+    {
+      "path": "src/lib/intelligence/dashboard-status.ts",
+      "sha1": "d55bdb725a70856f4770467c41154964a7fbcfc4"
+    },
+    {
+      "path": "src/lib/intelligence/dashboard-view.ts",
+      "sha1": "288ffab481816ba39826279e1a164fd9ec8fb0da"
+    },
+    {
+      "path": "src/lib/intelligence/event-dates.ts",
+      "sha1": "5d31f9abd29f1419add7a219c69ac1144157ab6b"
+    },
+    {
+      "path": "src/lib/intelligence/first-run.ts",
+      "sha1": "cab38dcfa953c27e290bfdd24f7cd8b81730ace6"
+    },
+    {
+      "path": "src/lib/intelligence/models.ts",
+      "sha1": "ca20fe4b3550f16b206c172652cc33d4693ee95d"
+    },
+    {
+      "path": "src/lib/intelligence/national-processing-worker.ts",
+      "sha1": "970dfa268a259f6530ae283c00d9ec7f9b4a96ad"
+    },
+    {
+      "path": "src/lib/intelligence/ranking.ts",
+      "sha1": "9b67028eb88089e8d930565262c26c9554bbb39f"
+    },
+    {
+      "path": "src/lib/intelligence/regional-processing.ts",
+      "sha1": "d7dda69df55d6f177cdc77db4f490696366aee77"
+    },
+    {
+      "path": "src/lib/intelligence/relevance-score.ts",
+      "sha1": "3f128a561dc0fba4938be416ca926ca7c73de35e"
+    },
+    {
+      "path": "src/lib/intelligence/repository.ts",
+      "sha1": "c8d43a26c3e037d9afdb69a493c2e4939d891a3b"
+    },
+    {
+      "path": "src/lib/intelligence/signal-tracking.ts",
+      "sha1": "b4ca68a05dcead106b2836cf7e8ce850cb4dc845"
+    },
+    {
+      "path": "src/lib/intelligence/sweden-relevance.ts",
+      "sha1": "ccf256ada54238871d7e93384b10d0901137985e"
+    },
+    {
+      "path": "src/lib/intelligence/temporal-signals.ts",
+      "sha1": "e744f6e6e9e211413ba589ffe438488f66943c3c"
+    },
+    {
+      "path": "src/lib/intelligence/temporal-sync-worker.ts",
+      "sha1": "5b4f8d87641a7ac4ab047655eddd33bf2e50596e"
+    },
+    {
+      "path": "src/lib/product/account.ts",
+      "sha1": "602b54e60c1eede796d135c728eb49fa4a14b87d"
+    },
+    {
+      "path": "src/lib/product/api-boundary.ts",
+      "sha1": "de7ca68594b467a58b48d8b52b842e2448fedce1"
+    },
+    {
+      "path": "src/lib/product/auth.ts",
+      "sha1": "f7dba1f2e66e5e8630f717f3493aec26e54b50ce"
+    },
+    {
+      "path": "src/lib/product/config.ts",
+      "sha1": "15a9b0ace73fe16b8e1d141f2172a13208e43cde"
+    },
+    {
+      "path": "src/lib/product/current-mexico-priority.ts",
+      "sha1": "26cb0943716e8f9252ea048f5b31e0536c47ab7c"
+    },
+    {
+      "path": "src/lib/product/current-mexico-recovery.ts",
+      "sha1": "33e068a0e376d36640eee1ef74be474954ce3fa2"
+    },
+    {
+      "path": "src/lib/product/current-review-messages.ts",
+      "sha1": "f4d8a7c0bcc336d71c6aa2ce1b60f0b36ca909f2"
+    },
+    {
+      "path": "src/lib/product/current-review-schema.ts",
+      "sha1": "18b610d454d245052500999a1579b5cf3da755f5"
+    },
+    {
+      "path": "src/lib/product/current-review-store.ts",
+      "sha1": "d2619b79becf969773ca2c49decf470d3203c852"
+    },
+    {
+      "path": "src/lib/product/current-review.ts",
+      "sha1": "5ba338cc575ce848e8c18c762327eb7cf09ccff7"
+    },
+    {
+      "path": "src/lib/product/current-signal-context.ts",
+      "sha1": "78fdd6150ffef0ae3146eb3b4635a5c553c7e2d1"
+    },
+    {
+      "path": "src/lib/product/current-signal-relevance.ts",
+      "sha1": "da6c521e7db229454cfee8ae89d39261ae41eb36"
+    },
+    {
+      "path": "src/lib/product/current-signals-feed.ts",
+      "sha1": "32229e817155836dbdda648db40f6db0daf9eebe"
+    },
+    {
+      "path": "src/lib/product/current-signals-order.ts",
+      "sha1": "01b9b3a354ce25d6b8faa2c613784013e21dc0b5"
+    },
+    {
+      "path": "src/lib/product/current-signals.ts",
+      "sha1": "d6e40fdf52f2b423df98925d70dd75deb326754c"
+    },
+    {
+      "path": "src/lib/product/feed-store.ts",
+      "sha1": "df7acbdb13e0c3acbc58287be648bde40f02d080"
+    },
+    {
+      "path": "src/lib/product/feed.ts",
+      "sha1": "08e4a61917c45a727c4c3d71b656cfb450841efe"
+    },
+    {
+      "path": "src/lib/product/footer.ts",
+      "sha1": "aba9fcc8afe83c658e3efe74f52b858af99032eb"
+    },
+    {
+      "path": "src/lib/product/interface-language-migration.ts",
+      "sha1": "037eac8398ef1c258167c6c51796e0ddb38e8cc6"
+    },
+    {
+      "path": "src/lib/product/legal.ts",
+      "sha1": "ffbf42a41c4786214e69d3dce08cb90e5b7486e0"
+    },
+    {
+      "path": "src/lib/product/meeting-brief-messages.ts",
+      "sha1": "0eeddd738f23b406a5f6d89f45aecf7817043915"
+    },
+    {
+      "path": "src/lib/product/meeting-brief-schema.ts",
+      "sha1": "200185dd53ace6a33f33f24615d9225299e5ecdb"
+    },
+    {
+      "path": "src/lib/product/meeting-brief.ts",
+      "sha1": "ca5f7be5176def3198fa221590b134903ae4de69"
+    },
+    {
+      "path": "src/lib/product/messages.ts",
+      "sha1": "bd2aa21ce79ff91384fe1ba1ad3884e7b6413b0a"
+    },
+    {
+      "path": "src/lib/product/mexico-source-feeds.ts",
+      "sha1": "0a499e78778bb78c39d5f2737270581251bef2a3"
+    },
+    {
+      "path": "src/lib/product/norway-news-feed.ts",
+      "sha1": "1ed58b7570ed819a4ccbc58f9871097ee5b1fa1b"
+    },
+    {
+      "path": "src/lib/product/norway-news.ts",
+      "sha1": "c0abbd998a568dab2783f61818744d5c492fc85c"
+    },
+    {
+      "path": "src/lib/product/plans.ts",
+      "sha1": "8dc81610732bbb1c5484f3e5d28e05b9e66145b8"
+    },
+    {
+      "path": "src/lib/product/preferences-migration.ts",
+      "sha1": "b2990e08c04ef41d0d8b5125a79f06845dab2fe9"
+    },
+    {
+      "path": "src/lib/product/preferences-store.ts",
+      "sha1": "a650d946bff3bd0df07b9602b0ae2f9b66f37377"
+    },
+    {
+      "path": "src/lib/product/profiles.ts",
+      "sha1": "733f3dbf5f6806376a776a4899460987c9768a90"
+    },
+    {
+      "path": "src/lib/product/publication-date.ts",
+      "sha1": "5681117ecc873eacf352d884eed086c07049ddea"
+    },
+    {
+      "path": "src/lib/product/schema.ts",
+      "sha1": "3b1e03901c817893b55a4b9752ac8a477f7c60e6"
+    },
+    {
+      "path": "src/lib/product/security-headers.ts",
+      "sha1": "48dbd7c6fb9bfee7d6c8f44fcbe8d389f850a5ee"
+    },
+    {
+      "path": "src/lib/product/selection-material.ts",
+      "sha1": "49d961e55438d5186651161318ea0ccedafe04e3"
+    },
+    {
+      "path": "src/lib/product/selection-messages.ts",
+      "sha1": "66d0177acb4e83a59aa00cc3521b600b96bf9908"
+    },
+    {
+      "path": "src/lib/product/selections-schema.ts",
+      "sha1": "25108ae22af5adab37cd6abbf00ba3533a1c86e4"
+    },
+    {
+      "path": "src/lib/product/selections-store.ts",
+      "sha1": "d0a3faee3c95b1749653e44c8556160d4dfb7538"
+    },
+    {
+      "path": "src/lib/product/selections.ts",
+      "sha1": "b7486790934b07a8eebbc8fce441decfd3906a8f"
+    },
+    {
+      "path": "src/lib/product/source-catalog.ts",
+      "sha1": "8717ca535f92e49964604a9af254eab5a4e68d24"
+    },
+    {
+      "path": "src/lib/product/source-text.ts",
+      "sha1": "de7369b8ff2248239f33033ffa15b1d66af630db"
+    },
+    {
+      "path": "src/lib/product/store.ts",
+      "sha1": "d8675b0c6440ae74b5ce5169c2527a29c6783437"
+    },
+    {
+      "path": "src/lib/product/username-login-store.ts",
+      "sha1": "d4563c72aaf5f20c87b89d04894f8d8f10ca34de"
+    },
+    {
+      "path": "src/lib/product/username-login.ts",
+      "sha1": "181ed2a9295ed3ef76701ba84e948eedc9615cb7"
+    },
+    {
+      "path": "src/lib/product/workspace-assessment.ts",
+      "sha1": "161b6ef747d3608bfefac6b8fc01777bc9802ea5"
+    },
+    {
+      "path": "src/lib/product/workspace-candidates.ts",
+      "sha1": "0f5d80e0629827e80724eb3df55ce60561c934a6"
+    },
+    {
+      "path": "src/lib/product/workspace-feed.ts",
+      "sha1": "39df38a95589784d1ca5f0d123a3d07539144fce"
+    },
+    {
+      "path": "src/lib/product/workspace-geography.ts",
+      "sha1": "22beea6d742113f3454e2c304748310771cb9551"
+    },
+    {
+      "path": "src/lib/product/workspace-ingestion.ts",
+      "sha1": "eb738daa454341b672ec6860e8a941010c112e26"
+    },
+    {
+      "path": "src/lib/product/workspace-items.ts",
+      "sha1": "26b0d9f26b9091af399dfc03ca3c4ca04917ed46"
+    },
+    {
+      "path": "src/lib/product/workspace-pilot-sources.ts",
+      "sha1": "7bca3cd3d36556df701f4d2444b670d1508685e1"
+    },
+    {
+      "path": "src/lib/product/workspace-refresh-schema.ts",
+      "sha1": "f1e89b823c86f8d9f56b9e49a92764fa5b17e085"
+    },
+    {
+      "path": "src/lib/product/workspace-refresh.ts",
+      "sha1": "1eb118dcad888edf7edc8a11b7c842fd9286d445"
+    },
+    {
+      "path": "src/lib/product/workspace-schema.ts",
+      "sha1": "14bbba357022958c8ae8343faf45987c8372c510"
+    },
+    {
+      "path": "src/lib/product/workspace-search-schema.ts",
+      "sha1": "dc8289d3498efa985284ce16fb1519432ecda41a"
+    },
+    {
+      "path": "src/lib/product/workspace-search.ts",
+      "sha1": "7db00e54a443bcb9a91746201f77b6ab824c8567"
+    },
+    {
+      "path": "src/lib/product/workspace-selection.ts",
+      "sha1": "cf429f5985586eb05bca49261b355a811fafd428"
+    },
+    {
+      "path": "src/lib/product/workspace-source-status.ts",
+      "sha1": "fea502c43d45102ea7be5e64c981c6813c7366e4"
+    },
+    {
+      "path": "src/lib/product/workspace-text.ts",
+      "sha1": "376c14ffc82dcaf5c5d1b3f5d4850088ebcf4120"
+    },
+    {
+      "path": "src/lib/sources/audit.ts",
+      "sha1": "addbe4d5bba0fe1b8245acf8ef79874cd0a1653f"
+    },
+    {
+      "path": "src/lib/sources/content-scope.ts",
+      "sha1": "bdcd94bc98c0d1c1dd5b588fc4e57336c6c15192"
+    },
+    {
+      "path": "src/lib/sources/default-sources.ts",
+      "sha1": "0b2d2d28567bea80311b89577e2f226563d0e096"
+    },
+    {
+      "path": "src/lib/sources/rss-quality.ts",
+      "sha1": "36798932617bede34e68e719a929f84f2ebdf9f7"
+    },
+    {
+      "path": "src/lib/sources/store.ts",
+      "sha1": "59f34aa391a58ed08dd0686c6216b66aaa3517c2"
+    },
+    {
+      "path": "src/lib/types.ts",
+      "sha1": "7a89d9d46429609b9bad09e5ec01f2db87688f01"
+    },
+    {
+      "path": "src/proxy.ts",
+      "sha1": "f7e7117e3be6ae78fa5a5866bf653820fb6556c4"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha1": "47addbdc410b0731b1843fbd04fbb1e3b7993f1c"
+    },
+    {
+      "path": "vercel.json",
+      "sha1": "549fff6f0fda678fcb02124f0844d96c6b64a700"
+    }
+  ],
+  "changedPaths": [
+    "src/components/product/PersonalDashboard.tsx",
+    "src/lib/product/current-signal-context.ts",
+    "src/lib/product/current-signals-feed.ts",
+    "src/lib/product/messages.ts",
+    "src/lib/product/norway-news-feed.ts",
+    "src/lib/product/norway-news.ts",
+    "src/lib/product/publication-date.ts",
+    "src/lib/product/selection-material.ts",
+    "src/lib/product/selections-store.ts",
+    "src/lib/product/source-catalog.ts",
+    "src/lib/product/workspace-feed.ts",
+    "src/lib/product/workspace-ingestion.ts",
+    "src/lib/product/workspace-items.ts",
+    "src/lib/product/workspace-pilot-sources.ts",
+    "src/lib/product/workspace-refresh.ts",
+    "src/lib/product/workspace-search.ts",
+    "src/lib/product/workspace-selection.ts",
+    "src/lib/types.ts"
+  ]
+}

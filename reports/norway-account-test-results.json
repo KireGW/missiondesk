@@ -1,0 +1,17 @@
+[
+  {
+    "name": "verify-personal-selections",
+    "status": 0,
+    "passed": true
+  },
+  {
+    "name": "verify-current-review",
+    "status": 0,
+    "passed": true
+  },
+  {
+    "name": "verify-meeting-brief",
+    "status": 0,
+    "passed": true
+  }
+]

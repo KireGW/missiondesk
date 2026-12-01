@@ -1,0 +1,14 @@
+{
+  "isolatedSyntheticDatabase": true,
+  "actualPostgresDailyRunAndWorker": true,
+  "logicalSources": 22,
+  "initialRequests": 31,
+  "hardRedirectFailureCap": 33,
+  "mexicanFeedRequestsRetained": 12,
+  "baselineRequestsBeforeOptionalNews": 24,
+  "oneRunPerWorkspaceAndMexicoCityDay": true,
+  "sharedMembersReuseCompletedRun": true,
+  "sourceDateOnlyEvidenceStoredWithoutClock": true,
+  "externalSourceCalls": 0,
+  "modelCalls": 0
+}

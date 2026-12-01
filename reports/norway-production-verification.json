@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-01T21:46:16.394Z",
+  "productionPilotVerified": true,
+  "oldArticlesAndBaseAssessmentsUnchanged": true,
+  "searchLimitsAndUsageUnchanged": true,
+  "allAccountSelectionsRevisionMeetingAndReviewUnchanged": true,
+  "dailyRunUnchanged": true,
+  "todaysRuns": 1,
+  "sourceConfigurationOnly": true,
+  "sourceIds": [
+    "no-mx-ud-news",
+    "no-mx-ud-news-en",
+    "no-mx-efta",
+    "no-mx-ustr-news"
+  ],
+  "hardRequestBudget": 33,
+  "maxInitialRequests": 31,
+  "dayGuardPreserved": true,
+  "noForcedRefresh": true
+}

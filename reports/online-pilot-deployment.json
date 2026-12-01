@@ -1,0 +1,20 @@
+{
+  "id": "dpl_GuYfT9iN5Kf9rXYpzHp1kUjinxeW",
+  "projectId": "prj_Jns4BGp9hOZlf3e4BWmCndlUJKty",
+  "readyState": "READY",
+  "target": "production",
+  "alias": [
+    "missiondesk-pilot.vercel.app"
+  ],
+  "baseCommit": "efd7c31cc0d8d6a705a95fa0010088349e999cef",
+  "featureCommit": "ba91e1b46d21589d9ee7eab3530efc7655ddd57f",
+  "gitCommitted": true,
+  "gitPushed": true,
+  "sourceHash": "ab08683bb674eb48ea77ac387c0fea431311393d39c5b10ce18c212e885cb43f",
+  "sourceComposition": "Previous 176-file production source plus four runtime modules; 18 approved runtime paths changed. No credentials, fixtures or scripts uploaded. Current-only selection; bounded Norway news adapters and additive original-day metadata.",
+  "verifiedAt": "2026-12-01T21:47:02.163775+00:00",
+  "rollbackDeployment": "dpl_CYoDBVtTqxjXMJKgh18g9SLgkwJh",
+  "verificationReport": "reports/norway-release-verification.json",
+  "sourceManifest": "reports/norway-source-manifest.json",
+  "sourceDirectory": "/private/tmp/missiondesk-norway-publish"
+}

@@ -104,6 +104,17 @@ if (process.argv.includes("--before")) {
   const before = JSON.parse(readFileSync(file, "utf8")),
     current = await snapshot();
   assert.equal(current.workspace.id, before.workspace.id);
+  for (const table of tables)
+    assert.deepEqual(
+      current.fingerprints[table],
+      before.fingerprints[table],
+      "Production changed since the reviewed baseline: " + table,
+    );
+  assert.deepEqual(
+    current.runs,
+    before.runs,
+    "Daily run changed since the reviewed baseline",
+  );
   const active = workspaceSources.filter((s) => s.mode !== "paused");
   assert.equal(
     active.reduce((n, s) => n + sourceInitialRequestCost(s), 0),
